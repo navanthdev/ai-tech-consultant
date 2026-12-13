@@ -1,0 +1,95 @@
+{
+    "evaluation_type": "Saved-output deterministic checks",
+    "total_checks": 20,
+    "passed": 20,
+    "failed": 0,
+    "pass_rate": 1.0,
+    "limitations": [
+        "Checks reuse existing generated meeting outputs.",
+        "These are not 20 independent meeting scenarios.",
+        "Keyword checks do not establish semantic accuracy.",
+        "No new model latency or cost measurements."
+    ],
+    "results": [
+        {
+            "test": "A01 - Project identified",
+            "passed": true
+        },
+        {
+            "test": "A02 - Functional requirements extracted",
+            "passed": true
+        },
+        {
+            "test": "A03 - Order history and invoices included",
+            "passed": true
+        },
+        {
+            "test": "A04 - Mobile application excluded",
+            "passed": true
+        },
+        {
+            "test": "A05 - Positive developer task estimates",
+            "passed": true
+        },
+        {
+            "test": "A06 - Correct total estimated hours",
+            "passed": true
+        },
+        {
+            "test": "A07 - Correct estimation buffer",
+            "passed": true
+        },
+        {
+            "test": "A08 - Human approval required",
+            "passed": true
+        },
+        {
+            "test": "B01 - Clinic project identified",
+            "passed": true
+        },
+        {
+            "test": "B02 - Appointment reminders included",
+            "passed": true
+        },
+        {
+            "test": "B03 - Staff scheduling included",
+            "passed": true
+        },
+        {
+            "test": "B04 - Positive and consistent estimates",
+            "passed": true
+        },
+        {
+            "test": "B05 - Proposal requires human approval",
+            "passed": true
+        },
+        {
+            "test": "C01 - CSV export detected as new requirement",
+            "passed": true
+        },
+        {
+            "test": "C02 - Support feature removal detected",
+            "passed": true
+        },
+        {
+            "test": "C03 - Revised scope version incremented",
+            "passed": true
+        },
+        {
+            "test": "C04 - Revised estimates are consistent",
+            "passed": true
+        },
+        {
+            "test": "C05 - Revised proposal requires approval",
+            "passed": true
+        },
+        {
+            "test": "L01 - Long transcript project identified",
+            "passed": true
+        },
+        {
+            "test": "L02 - Long transcript requirements extracted",
+            "passed": true
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "question": "Where are email accounts managed?",
+        "old_chunk_count": 1,
+        "new_chunk_count": 1,
+        "old_total_words": 16,
+        "new_total_words": 16
+    },
+    {
+        "id": 2,
+        "question": "How do I access the Mailboxes tab?",
+        "old_chunk_count": 1,
+        "new_chunk_count": 1,
+        "old_total_words": 17,
+        "new_total_words": 17
+    },
+    {
+        "id": 3,
+        "question": "Can I create a mailbox without a custom domain?",
+        "old_chunk_count": 1,
+        "new_chunk_count": 1,
+        "old_total_words": 18,
+        "new_total_words": 18
+    }
+]

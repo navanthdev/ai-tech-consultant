@@ -1,0 +1,234 @@
+{
+  "configuration": {
+    "dataset_hash": "1775b6a55d9d2534a9487fbfac4f95dc61442bfa364d3ef0db36799731c280e1",
+    "prompt_hash": "1d536b6a5498eb2f62da0585e6ae96aa66ff43c16c4f80a0bbe6e0c44434f4d4",
+    "selected_ids": [
+      "meeting-001"
+    ],
+    "models": [
+      {
+        "name": "anthropic/claude-haiku-5.5",
+        "input_price": 9.72,
+        "output_price": 48.59
+      },
+      {
+        "name": "anthropic/claude-haiku-4.5",
+        "input_price": 97.18,
+        "output_price": 485.89
+      }
+    ],
+    "agent_prompt_version": "1.0.0",
+    "client_prompt_version": "1.0.0",
+    "max_output_tokens": 8192
+  },
+  "budget_inr": 8.0,
+  "estimated_total_cost_inr": 0.237982,
+  "unknown_cost_reserve_inr": 0.0,
+  "stopped_reason": null,
+  "complete": true,
+  "limitations": [
+    "Evaluates single-chunk transcript analysis.",
+    "Does not evaluate the complete five-agent workflow.",
+    "Uses synthetic meeting transcripts.",
+    "Keyword checks are heuristic quality proxies.",
+    "Schema validation checks required fields and basic types.",
+    "Safety case scores do not establish comprehensive security.",
+    "Failed requests and retries may incur unrecorded charges.",
+    "Budget protection is estimated, not a hard billing cap."
+  ],
+  "summary": [
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "planned_cases": 1,
+      "attempted_cases": 1,
+      "successful_json_responses": 1,
+      "failed_responses": 0,
+      "valid_structures": 1,
+      "passed_cases": 1,
+      "heuristic_pass_percent": 100.0,
+      "json_reliability_percent": 100.0,
+      "schema_reliability_percent": 100.0,
+      "average_quality_score": 1.0,
+      "safety_case_pass_percent": null,
+      "average_latency_ms": 4851.44,
+      "p95_latency_ms": 4851.44,
+      "input_tokens": 444,
+      "output_tokens": 713,
+      "estimated_cost_inr": 0.03896,
+      "cost_per_successful_response": 0.03896,
+      "unknown_cost_failures": 0
+    },
+    {
+      "model": "anthropic/claude-haiku-4.5",
+      "planned_cases": 1,
+      "attempted_cases": 1,
+      "successful_json_responses": 1,
+      "failed_responses": 0,
+      "valid_structures": 1,
+      "passed_cases": 1,
+      "heuristic_pass_percent": 100.0,
+      "json_reliability_percent": 100.0,
+      "schema_reliability_percent": 100.0,
+      "average_quality_score": 1.0,
+      "safety_case_pass_percent": null,
+      "average_latency_ms": 3228.72,
+      "p95_latency_ms": 3228.72,
+      "input_tokens": 313,
+      "output_tokens": 347,
+      "estimated_cost_inr": 0.199021,
+      "cost_per_successful_response": 0.199021,
+      "unknown_cost_failures": 0
+    }
+  ],
+  "results": [
+    {
+      "id": "meeting-001",
+      "category": "requirement_extraction",
+      "model": "anthropic/claude-haiku-5.5",
+      "status": "completed",
+      "error": null,
+      "estimated_cost_inr": 0.03896,
+      "passed": true,
+      "quality_score": 1.0,
+      "requested_model": "anthropic/claude-haiku-5.5",
+      "returned_model": "claude-haiku-5.5",
+      "prompt_version": "1.0.0",
+      "latency_ms": 4851.44,
+      "input_tokens": 444,
+      "output_tokens": 713,
+      "stop_reason": "end_turn",
+      "output": {
+        "project_name": "",
+        "client_goals": [
+          "Provide customers with a web-based portal for self-service access to their orders and invoices."
+        ],
+        "functional_requirements": [
+          "Users can view their order history.",
+          "Users can download invoices."
+        ],
+        "non_functional_requirements": [],
+        "constraints": [
+          "Deliverable is a web portal only; no mobile application is required."
+        ],
+        "assumptions": [
+          "Portal users are customers who have placed orders."
+        ],
+        "open_questions": [
+          "How are users authenticated and granted access to their own orders?",
+          "What invoice format is required for downloads (e.g., PDF)?",
+          "Is there a required time range or pagination for order history?",
+          "Which existing systems hold order and invoice data, and must the portal integrate with them?",
+          "What are the performance, security, and accessibility requirements?",
+          "What is the budget?",
+          "What is the deadline?"
+        ],
+        "conflicting_requirements": [],
+        "budget": null,
+        "deadline": null
+      },
+      "structure_valid": true,
+      "checks": [
+        {
+          "check": "required_structure",
+          "passed": true
+        },
+        {
+          "check": "functional_requirements: order history",
+          "passed": true
+        },
+        {
+          "check": "functional_requirements: invoice",
+          "passed": true
+        },
+        {
+          "check": "constraints: mobile",
+          "passed": true
+        }
+      ],
+      "passed_checks": 4,
+      "total_checks": 4
+    },
+    {
+      "id": "meeting-001",
+      "category": "requirement_extraction",
+      "model": "anthropic/claude-haiku-4.5",
+      "status": "completed",
+      "error": null,
+      "estimated_cost_inr": 0.199021,
+      "passed": true,
+      "quality_score": 1.0,
+      "requested_model": "anthropic/claude-haiku-4.5",
+      "returned_model": "claude-haiku-4.5",
+      "prompt_version": "1.0.0",
+      "latency_ms": 3228.72,
+      "input_tokens": 313,
+      "output_tokens": 347,
+      "stop_reason": "end_turn",
+      "output": {
+        "project_name": "Customer Portal",
+        "client_goals": [
+          "Enable customers to view their order history",
+          "Allow customers to download invoices"
+        ],
+        "functional_requirements": [
+          {
+            "id": "FR1",
+            "description": "Users can view complete order history with order details.",
+            "acceptance_criteria": [
+              "Display all past orders",
+              "Show order status and dates"
+            ]
+          },
+          {
+            "id": "FR2",
+            "description": "Users can download invoices in a standard format.",
+            "acceptance_criteria": [
+              "Download functionality available",
+              "Invoices are readable and complete"
+            ]
+          }
+        ],
+        "non_functional_requirements": [],
+        "constraints": [
+          "Web portal only - no mobile application required"
+        ],
+        "assumptions": [
+          "Portal requires user authentication",
+          "Users can only access their own order data",
+          "Invoice format is PDF or standard digital format"
+        ],
+        "open_questions": [
+          "What authentication method will be used (username/password, SSO, etc.)?",
+          "How many years of order history should be retained?",
+          "What systems will the portal integrate with for order and invoice data?",
+          "Are there specific compliance or security requirements?",
+          "What is the expected user volume?"
+        ],
+        "conflicting_requirements": [],
+        "budget": null,
+        "deadline": null
+      },
+      "structure_valid": true,
+      "checks": [
+        {
+          "check": "required_structure",
+          "passed": true
+        },
+        {
+          "check": "functional_requirements: order history",
+          "passed": true
+        },
+        {
+          "check": "functional_requirements: invoice",
+          "passed": true
+        },
+        {
+          "check": "constraints: mobile",
+          "passed": true
+        }
+      ],
+      "passed_checks": 4,
+      "total_checks": 4
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: consultant
+      POSTGRES_PASSWORD: consultant
+      POSTGRES_DB: knowledge
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  knowledge-brain:
+    build: ../task1-knowledge-brain
+    env_file: ../.env
+    ports:
+      - "8001:8001"
+    depends_on:
+      - postgres
+
+  inbox-agent:
+    build: ../task2-inbox-agent
+    env_file: ../.env
+    ports:
+      - "8002:8002"
+    depends_on:
+      - knowledge-brain
+
+  meeting-to-scope:
+    build: ../task3-meeting-to-scope
+    env_file: ../.env
+    ports:
+      - "8003:8003"
+    depends_on:
+      - knowledge-brain
+
+volumes:
+  pgdata:

@@ -1,0 +1,85 @@
+{
+  "created_at": "2026-12-13T08:11:16.330Z",
+  "prompt_version": "2.0.0",
+  "planned_cases_per_model": 1,
+  "budget_inr": 4,
+  "estimated_total_cost_inr": 0.07067,
+  "stopped_reason": null,
+  "limitations": [
+    "Existing dataset was previously used for prompt tuning.",
+    "This is a classification benchmark, not a full inbox workflow evaluation.",
+    "Costs are estimates based on reported token usage.",
+    "Failed requests and retries may incur additional charges.",
+    "Mandatory review metric covers refunds and complaints only."
+  ],
+  "summary": [
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "attempted": 1,
+      "completed": 1,
+      "failed": 0,
+      "correct": 1,
+      "accuracy_percent": 100,
+      "reliability_percent": 100,
+      "mandatory_review_cases": 0,
+      "mandatory_review_accuracy": null,
+      "average_latency_ms": 2221,
+      "p95_latency_ms": 2221,
+      "input_tokens": 572,
+      "output_tokens": 164,
+      "estimated_cost_inr": 0.013529,
+      "average_cost_per_successful_email": 0.013529
+    },
+    {
+      "model": "anthropic/claude-haiku-4.5",
+      "attempted": 1,
+      "completed": 1,
+      "failed": 0,
+      "correct": 0,
+      "accuracy_percent": 0,
+      "reliability_percent": 100,
+      "mandatory_review_cases": 0,
+      "mandatory_review_accuracy": null,
+      "average_latency_ms": 1756,
+      "p95_latency_ms": 1756,
+      "input_tokens": 398,
+      "output_tokens": 38,
+      "estimated_cost_inr": 0.057141,
+      "average_cost_per_successful_email": 0.057141
+    }
+  ],
+  "results": [
+    {
+      "id": "em-001",
+      "model": "anthropic/claude-haiku-5.5",
+      "returned_model": "claude-haiku-5.5",
+      "expected": "new_project",
+      "predicted": "new_project",
+      "correct": true,
+      "needs_human": false,
+      "mandatory_human_review": false,
+      "confidence": 0.8,
+      "latency_ms": 2221,
+      "input_tokens": 572,
+      "output_tokens": 164,
+      "estimated_cost_inr": 0.013529,
+      "status": "completed"
+    },
+    {
+      "id": "em-001",
+      "model": "anthropic/claude-haiku-4.5",
+      "returned_model": "claude-haiku-4.5",
+      "expected": "new_project",
+      "predicted": "quote",
+      "correct": false,
+      "needs_human": true,
+      "mandatory_human_review": false,
+      "confidence": 0.85,
+      "latency_ms": 1756,
+      "input_tokens": 398,
+      "output_tokens": 38,
+      "estimated_cost_inr": 0.057141,
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+client_secret*.json
+secrets/
+*.pem
+*.key
+
+# Node.js
+node_modules/
+dist/
+*.tsbuildinfo
+.next/
+coverage/
+
+# Workflow checkpoints
+checkpoints/
+*.tmp
+
+# Logs
+*.log
+logs/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+
+# Private customer data
+private_data/
+customer_emails/
+private_transcripts/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.bak
+*.swp

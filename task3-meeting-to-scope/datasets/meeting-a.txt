@@ -1,0 +1,7 @@
+Discovery call — Northwind Retail
+
+Client wants a customer portal: order history, invoice download, and a way to ask support questions.
+They already run a custom CRM. Authentication should use their existing SSO.
+Out of this phase: mobile app, warehouse integration.
+Timeline they mentioned: pilot in eight weeks.
+Open: which CRM objects are in scope, and who approves production access.

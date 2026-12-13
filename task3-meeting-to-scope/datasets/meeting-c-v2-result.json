@@ -1,0 +1,870 @@
+{
+  "original_scope": {
+    "project_name": "Northwind Retail Customer Portal",
+    "project_objective": "Deliver a customer portal pilot within eight weeks that lets customers view order history, download invoices, and submit support questions, authenticated via the client's existing SSO and integrated with the client's custom CRM.",
+    "in_scope": [
+      {
+        "id": "IN-01",
+        "feature": "Order history viewing",
+        "description": "Authenticated customers can view their own order history. Data source depends on CRM access, which is pending verification.",
+        "implementation_type": "Integration with custom CRM (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "An authenticated customer sees only orders linked to their own account in 100% of test cases across at least 3 test accounts.",
+          "Order list loads within 3 seconds for a test account with 100 orders."
+        ],
+        "citations": []
+      },
+      {
+        "id": "IN-02",
+        "feature": "Invoice download",
+        "description": "Authenticated customers can download their own invoices. Invoice data availability and document storage method are pending verification.",
+        "implementation_type": "Integration with custom CRM document retrieval (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "Each test invoice downloads as a file whose content matches the CRM source record in 100% of sampled cases.",
+          "A customer cannot download an invoice belonging to another account (0 successful cross-account attempts in testing)."
+        ],
+        "citations": []
+      },
+      {
+        "id": "IN-03",
+        "feature": "Support question submission",
+        "description": "Authenticated customers can submit support questions through the portal. The receiving support system is unspecified and must be confirmed before routing is built.",
+        "implementation_type": "Routing to existing support process or system (target pending confirmation)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "A submitted question is delivered to the confirmed support system with customer ID and message content in 100% of test submissions.",
+          "The customer receives a submission confirmation displayed on screen after a successful submit."
+        ],
+        "citations": []
+      },
+      {
+        "id": "IN-04",
+        "feature": "SSO authentication",
+        "description": "Portal login uses the client's existing SSO for all customer access. SSO protocol and integration options are pending verification.",
+        "implementation_type": "SSO configuration/integration (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "100% of pilot test users authenticate through the client's SSO; no local portal credentials are created.",
+          "Unauthenticated requests to order, invoice, and support pages are redirected to SSO login in 100% of test cases."
+        ],
+        "citations": []
+      }
+    ],
+    "out_of_scope": [
+      "Mobile app (excluded by client constraint for this phase)",
+      "Warehouse integration (excluded by client constraint for this phase)",
+      "Any functionality not listed in the client's functional requirements"
+    ],
+    "deliverables": [
+      "Pilot customer portal supporting IN-01 to IN-04",
+      "CRM integration for order and invoice data (subject to verification)",
+      "Support routing to confirmed support system",
+      "SSO integration with client's existing SSO",
+      "Pilot test results against acceptance criteria"
+    ],
+    "dependencies": [
+      "Client custom CRM API or data access, including CRM object definitions",
+      "Client existing SSO configuration and integration details",
+      "Existing support process or system that receives portal questions",
+      "Approval of production access",
+      "Confirmed pilot start date"
+    ],
+    "constraints": [
+      "Pilot must be delivered within eight weeks",
+      "Mobile app is out of scope for this phase",
+      "Warehouse integration is out of scope for this phase",
+      "Solution must work with the client's custom CRM"
+    ],
+    "assumptions": [
+      "Order history and invoice data are sourced from the client's custom CRM (not explicitly confirmed)",
+      "Support questions are routed to an existing support process or system (target not specified)"
+    ],
+    "risks": [
+      "CRM data access, structure, and API availability are unknown and could block IN-01 and IN-02",
+      "Eight-week timeline is tight if CRM or SSO integration requires custom development",
+      "Unspecified support routing target may cause late rework on IN-03",
+      "Undefined production access approval process could delay pilot go-live"
+    ],
+    "open_questions": [
+      "Which CRM objects are in scope for order history and invoices?",
+      "Is order and invoice data sourced from the custom CRM?",
+      "Which support process or system receives customer questions?",
+      "Who approves production access?",
+      "What is the pilot start date?"
+    ],
+    "deadline": "Pilot delivered within eight weeks of the confirmed start date (start date pending)",
+    "approval_status": "pending_approval"
+  },
+  "comparison": {
+    "project_name": "Northwind Retail Customer Portal",
+    "meeting_summary": "Client confirmed SSO (IN-04) and invoice download (IN-02) remain in the pilot. They requested CSV export of orders, dropped the in-portal support form in favor of email support, left CRM write-back undecided, and accepted read-only customer lookup for the pilot.",
+    "new_requirements": [
+      {
+        "request_id": "NEW-01",
+        "feature": "CSV export of orders",
+        "description": "Authenticated customers can export their orders as a CSV file. This capability is not listed in the original functional requirements.",
+        "reason": "Requested by the client in the follow-up meeting.",
+        "request_status": "requested",
+        "approval_status": "pending_approval"
+      }
+    ],
+    "changed_requirements": [
+      {
+        "feature_id": "IN-01",
+        "previous_requirement": "Authenticated customers can view their own order history; data source depends on CRM access, pending verification.",
+        "requested_change": "Use read-only CRM access for the pilot.",
+        "reason": "Client stated read-only customer lookup is acceptable for the pilot.",
+        "impact": "CRM write-back is not required for the pilot. The write-back decision remains open.",
+        "change_type": "clarification",
+        "additional_work_description": "",
+        "approval_status": "pending_approval"
+      }
+    ],
+    "removed_requirements": [
+      "IN-03: In-portal support question submission removed. Reason: client stated email support is sufficient for phase one."
+    ],
+    "out_of_scope_requests": [
+      {
+        "request_id": "NEW-01",
+        "request": "CSV export of orders.",
+        "reason": "Not listed in the client's functional requirements, so it falls under the out-of-scope rule for unlisted functionality.",
+        "recommended_action": "Confirm whether CSV export is required for the pilot and assess it as a formal change request before any commitment."
+      }
+    ],
+    "unchanged_requirements": [
+      "IN-02: Invoice download remains in the pilot (confirmed by client).",
+      "IN-04: SSO authentication remains in the pilot (confirmed by client)."
+    ],
+    "timeline_impact": "No timeline change is confirmed. The CSV export request, if approved, may affect the eight-week deadline and has not been assessed.",
+    "effort_impact": "Not estimated. No savings are claimed from the removed in-portal support form.",
+    "new_dependencies": [
+      "Confirmed email support channel for phase one."
+    ],
+    "risks": [
+      "Unassessed CSV export request could extend scope within the eight-week constraint.",
+      "Undecided CRM write-back could cause rework if it is required later."
+    ],
+    "open_questions": [
+      "Is CRM write-back required for the pilot?",
+      "Is CSV order export required for the pilot, and has it been approved?",
+      "Which email support address or process will receive customer questions?"
+    ],
+    "recommended_scope_updates": [
+      "Record IN-02 and IN-04 as confirmed for the pilot.",
+      "Record IN-01 as read-only CRM access for the pilot, with write-back still open.",
+      "Remove the in-portal support form from IN-03 and confirm the email support channel.",
+      "Keep NEW-01 (CSV export) as a pending request until it is assessed and approved."
+    ],
+    "approval_status": "pending_approval"
+  },
+  "revised_scope": {
+    "project_name": "Northwind Retail Customer Portal",
+    "project_objective": "Deliver a customer portal pilot within eight weeks that lets authenticated customers view order history and download invoices, using the client's existing SSO and read-only access to the client's custom CRM. Support questions are handled by email outside the portal.",
+    "in_scope": [
+      {
+        "id": "IN-01",
+        "feature": "Order history viewing",
+        "description": "Authenticated customers can view their own order history using read-only CRM access for the pilot. CRM access is pending verification.",
+        "implementation_type": "Read-only integration with custom CRM (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "An authenticated customer sees only orders linked to their own account in 100% of test cases across at least 3 test accounts.",
+          "Order list loads within 3 seconds for a test account with 100 orders."
+        ],
+        "acceptance_criteria_status": "unapproved",
+        "citations": []
+      },
+      {
+        "id": "IN-02",
+        "feature": "Invoice download",
+        "description": "Authenticated customers can download their own invoices. Invoice data availability and document storage method are pending verification.",
+        "implementation_type": "Integration with custom CRM document retrieval (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "Each test invoice downloads as a file whose content matches the CRM source record in 100% of sampled cases.",
+          "A customer cannot download an invoice belonging to another account (0 successful cross-account attempts in testing)."
+        ],
+        "acceptance_criteria_status": "unapproved",
+        "citations": []
+      },
+      {
+        "id": "IN-04",
+        "feature": "SSO authentication",
+        "description": "Portal login uses the client's existing SSO for all customer access. SSO protocol and integration options are pending verification.",
+        "implementation_type": "SSO configuration/integration (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "100% of pilot test users authenticate through the client's SSO; no local portal credentials are created.",
+          "Unauthenticated requests to order and invoice pages are redirected to SSO login in 100% of test cases."
+        ],
+        "acceptance_criteria_status": "unapproved",
+        "citations": []
+      }
+    ],
+    "out_of_scope": [
+      "Mobile app (excluded by client constraint for this phase)",
+      "Warehouse integration (excluded by client constraint for this phase)",
+      "Any functionality not listed in the client's functional requirements"
+    ],
+    "removed_features": [
+      {
+        "id": "IN-03",
+        "feature": "Support question submission (in-portal form)",
+        "reason": "Client stated email support is sufficient for phase one."
+      }
+    ],
+    "pending_changes": [
+      {
+        "request_id": "NEW-01",
+        "feature": "CSV export of orders",
+        "status": "requested, pending assessment and approval",
+        "note": "Not in original functional requirements; may affect the eight-week deadline if approved."
+      },
+      {
+        "request_id": "CHG-IN-01",
+        "feature": "Read-only CRM access for IN-01",
+        "status": "pending_approval",
+        "note": "Clarification requested by client; CRM write-back remains deferred."
+      }
+    ],
+    "deferred_requirements": [
+      {
+        "feature": "CRM write-back",
+        "status": "undecided",
+        "note": "Not required for the pilot per client; decision remains open and may cause rework if required later."
+      }
+    ],
+    "deliverables": [
+      "Pilot customer portal supporting IN-01, IN-02 and IN-04",
+      "Read-only CRM integration for order and invoice data (subject to verification)",
+      "SSO integration with client's existing SSO",
+      "Pilot test results against acceptance criteria"
+    ],
+    "dependencies": [
+      "Client custom CRM API or data access, including CRM object definitions",
+      "Client existing SSO configuration and integration details",
+      "Confirmed email support channel for phase one (address or process not yet specified)",
+      "Approval of production access",
+      "Confirmed pilot start date"
+    ],
+    "constraints": [
+      "Pilot must be delivered within eight weeks",
+      "Mobile app is out of scope for this phase",
+      "Warehouse integration is out of scope for this phase",
+      "Solution must work with the client's custom CRM"
+    ],
+    "assumptions": [
+      "Order history and invoice data are sourced from the client's custom CRM (not explicitly confirmed)",
+      "Email support is sufficient for phase one (client statement)"
+    ],
+    "risks": [
+      "CRM data access, structure, and API availability are unknown and could block IN-01 and IN-02",
+      "Eight-week timeline is tight if CRM or SSO integration requires custom development",
+      "Unassessed CSV export request (NEW-01) could extend scope within the eight-week constraint",
+      "Undecided CRM write-back could cause rework if it is required later",
+      "Undefined production access approval process could delay pilot go-live"
+    ],
+    "open_questions": [
+      "Which CRM objects are in scope for order history and invoices?",
+      "Is order and invoice data sourced from the custom CRM?",
+      "Is CRM write-back required for the pilot?",
+      "Is CSV order export (NEW-01) required for the pilot, and has it been approved?",
+      "Which email address or process will receive customer questions?",
+      "Who approves production access?",
+      "What is the pilot start date?"
+    ],
+    "deadline": "Pilot delivered within eight weeks of the confirmed start date (start date pending)",
+    "change_summary": "IN-03 in-portal support form removed; email support to be confirmed. IN-01 updated to read-only CRM access (pending approval). IN-02 and IN-04 unchanged and confirmed for pilot. NEW-01 CSV export and CRM write-back held as pending or deferred items. Timeline and effort impact not assessed.",
+    "version": 2,
+    "approval_status": "pending_approval"
+  },
+  "estimate": {
+    "tasks": [
+      {
+        "task_id": "T-01",
+        "feature_id": "IN-04",
+        "title": "SSO protocol discovery and integration design",
+        "description": "Confirm the client's SSO protocol and integration options, then document the portal login design. Output is a design note for review.",
+        "assigned_role": "Solution Architect",
+        "estimated_hours": 4,
+        "dependencies": [],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "SSO details are supplied by the client in time for the design."
+        ]
+      },
+      {
+        "task_id": "T-02",
+        "feature_id": "IN-04",
+        "title": "Implement SSO login and session handling",
+        "description": "Integrate the portal with the client's existing SSO for login, logout and session management. Do not create local portal credentials.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-01"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "high",
+        "assumptions": [
+          "Client SSO supports standard federation and a test tenant is available."
+        ]
+      },
+      {
+        "task_id": "T-03",
+        "feature_id": "IN-04",
+        "title": "Redirect unauthenticated access to SSO",
+        "description": "Enforce authentication on order and invoice pages so unauthenticated requests redirect to SSO login.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-02"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "low",
+        "assumptions": [
+          "Order and invoice routes are the only protected pages for the pilot."
+        ]
+      },
+      {
+        "task_id": "T-04",
+        "feature_id": "IN-04",
+        "title": "SSO and redirect test execution",
+        "description": "Test SSO login for pilot users and redirect behaviour for unauthenticated requests against acceptance criteria.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-03"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "low",
+        "assumptions": [
+          "Pilot test users are provisioned in the client's SSO."
+        ]
+      },
+      {
+        "task_id": "T-05",
+        "feature_id": "IN-01",
+        "title": "CRM read-only access verification and order object mapping",
+        "description": "Verify read-only CRM API access and map the order and account objects needed for order history. Access is pending approval (CHG-IN-01).",
+        "assigned_role": "Integration Developer",
+        "estimated_hours": 8,
+        "dependencies": [],
+        "priority": "pending_confirmation",
+        "complexity": "high",
+        "assumptions": [
+          "CRM API or data access and object definitions are provided by the client."
+        ]
+      },
+      {
+        "task_id": "T-06",
+        "feature_id": "IN-01",
+        "title": "Read-only order retrieval service with account scoping",
+        "description": "Build a read-only service that retrieves orders and restricts results to the authenticated customer's account.",
+        "assigned_role": "Integration Developer",
+        "estimated_hours": 14,
+        "dependencies": [
+          "T-05"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "high",
+        "assumptions": [
+          "No CRM write-back is required (deferred)."
+        ]
+      },
+      {
+        "task_id": "T-07",
+        "feature_id": "IN-01",
+        "title": "Order history list page",
+        "description": "Build the portal page that displays the customer's order history from the order retrieval service.",
+        "assigned_role": "Frontend Developer",
+        "estimated_hours": 12,
+        "dependencies": [
+          "T-03",
+          "T-06"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "Pilot UI follows basic list design; no CSV export (NEW-01 not approved)."
+        ]
+      },
+      {
+        "task_id": "T-08",
+        "feature_id": "IN-01",
+        "title": "Order history account isolation and performance testing",
+        "description": "Test account isolation across three accounts and confirm a 100-order account loads within 3 seconds. Tune queries if needed.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-07"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "Test accounts with 100 orders can be created in the CRM test environment."
+        ]
+      },
+      {
+        "task_id": "T-09",
+        "feature_id": "IN-02",
+        "title": "CRM invoice data and document storage verification",
+        "description": "Verify where invoice data and documents are stored in the CRM and map the invoice objects needed for download.",
+        "assigned_role": "Integration Developer",
+        "estimated_hours": 6,
+        "dependencies": [],
+        "priority": "pending_confirmation",
+        "complexity": "high",
+        "assumptions": [
+          "Invoice storage method is confirmed by the client during this task."
+        ]
+      },
+      {
+        "task_id": "T-10",
+        "feature_id": "IN-02",
+        "title": "Invoice retrieval and download endpoint",
+        "description": "Build a read-only endpoint that retrieves the requested invoice file from CRM storage and streams it to the customer.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 14,
+        "dependencies": [
+          "T-09",
+          "T-03"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "high",
+        "assumptions": [
+          "Invoice files are retrievable through the CRM API or a supported storage location."
+        ]
+      },
+      {
+        "task_id": "T-11",
+        "feature_id": "IN-02",
+        "title": "Account-scoped authorization for invoice downloads",
+        "description": "Enforce that customers download only invoices linked to their own account and reject other requests.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-10"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "Invoices link to accounts in the CRM data model."
+        ]
+      },
+      {
+        "task_id": "T-12",
+        "feature_id": "IN-02",
+        "title": "Invoice download UI and content validation tests",
+        "description": "Add invoice download links to the portal and test that downloaded files match CRM source records in sampled cases.",
+        "assigned_role": "Frontend Developer",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-11"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "Sampled invoices and CRM source records are accessible to testers."
+        ]
+      },
+      {
+        "task_id": "T-13",
+        "feature_id": "IN-04",
+        "title": "Pilot deployment and production SSO registration",
+        "description": "Deploy the pilot portal and register it with the client's SSO for pilot users. Production access approval is required first.",
+        "assigned_role": "DevOps Engineer",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-04",
+          "T-08",
+          "T-12"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "Production access approval and pilot start date are confirmed before deployment."
+        ]
+      }
+    ],
+    "estimation_assumptions": [
+      "Estimates cover IN-01, IN-02 and IN-04 only; IN-03 (removed) and NEW-01 (CSV export) are excluded.",
+      "CRM write-back is excluded as deferred.",
+      "CRM API access, object definitions and invoice storage method are unverified; estimates assume they are workable.",
+      "SSO protocol and integration options are unverified; estimates assume standard federation.",
+      "Estimates are preliminary and do not guarantee delivery dates.",
+      "Acceptance criteria are unapproved; testing effort may change once approved."
+    ],
+    "estimation_risks": [
+      "CRM access or data structure may require custom development, increasing IN-01 and IN-02 effort.",
+      "SSO integration complexity is unknown and may extend T-02 and T-03.",
+      "Production access approval delays could push T-13 and the eight-week timeline.",
+      "Pending approval of CHG-IN-01 may delay T-05 and T-06.",
+      "Possible CRM write-back requirement could cause rework in order and invoice services.",
+      "Unapproved NEW-01 CSV export could add scope if approved later."
+    ],
+    "total_estimated_hours": 116,
+    "buffer_percentage": 20,
+    "buffer_hours": 23.2,
+    "total_hours_with_buffer": 139.2,
+    "approval_status": "pending_approval"
+  },
+  "additional_work_quote": {
+    "quote_version": "2.0.0",
+    "currency": "INR",
+    "approval_status": "pending_approval",
+    "features": [
+      {
+        "id": "NEW-01",
+        "feature": "CSV export of orders",
+        "description": "Authenticated customers can export their orders as a CSV file. This capability is not listed in the original functional requirements.",
+        "implementation_type": "needs_verification",
+        "priority": "pending_confirmation",
+        "acceptance_criteria": [],
+        "citations": []
+      }
+    ],
+    "tasks": [
+      {
+        "task_id": "EST-001",
+        "feature_id": "NEW-01",
+        "title": "Verify CSV export scope and field list",
+        "description": "Confirm required order fields, date range handling, and file naming with stakeholders. Record outcomes before development starts.",
+        "assigned_role": "Business Analyst",
+        "estimated_hours": 2,
+        "dependencies": [],
+        "priority": "pending_confirmation",
+        "complexity": "low",
+        "assumptions": [
+          "Requirements are not yet defined; acceptance criteria are empty."
+        ]
+      },
+      {
+        "task_id": "EST-002",
+        "feature_id": "NEW-01",
+        "title": "Build authenticated order export endpoint",
+        "description": "Create a backend endpoint that returns only the authenticated customer's orders. Enforce existing authentication and ownership checks.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 4,
+        "dependencies": [
+          "EST-001"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "Existing order data model and authentication service are reusable."
+        ]
+      },
+      {
+        "task_id": "EST-003",
+        "feature_id": "NEW-01",
+        "title": "Implement CSV serialization of orders",
+        "description": "Convert the customer's order records into a CSV file with the confirmed fields. Handle empty result sets and standard CSV escaping.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 4,
+        "dependencies": [
+          "EST-002"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "Field list from EST-001 is limited to existing order data."
+        ]
+      },
+      {
+        "task_id": "EST-004",
+        "feature_id": "NEW-01",
+        "title": "Add export action to customer portal",
+        "description": "Add an export control to the orders page that triggers file download from the endpoint. Show a basic error message on failure.",
+        "assigned_role": "Frontend Developer",
+        "estimated_hours": 3,
+        "dependencies": [
+          "EST-002"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "low",
+        "assumptions": [
+          "Existing orders page is available for extension."
+        ]
+      },
+      {
+        "task_id": "EST-005",
+        "feature_id": "NEW-01",
+        "title": "Test export functionality and authorization",
+        "description": "Write unit and integration tests for CSV content, empty results, and cross-customer access denial. Run end-to-end download validation.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 4,
+        "dependencies": [
+          "EST-003",
+          "EST-004"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "medium",
+        "assumptions": [
+          "Test data for multiple customers is available."
+        ]
+      },
+      {
+        "task_id": "EST-006",
+        "feature_id": "NEW-01",
+        "title": "Deploy and verify export feature",
+        "description": "Deploy the endpoint and UI change to the target environment and verify the download in production-like conditions.",
+        "assigned_role": "DevOps Engineer",
+        "estimated_hours": 2,
+        "dependencies": [
+          "EST-005"
+        ],
+        "priority": "pending_confirmation",
+        "complexity": "low",
+        "assumptions": [
+          "Existing deployment pipeline is used without changes."
+        ]
+      }
+    ],
+    "total_estimated_hours": 19.0,
+    "buffer_hours": 3.8,
+    "total_hours_with_buffer": 22.8,
+    "hourly_rate": 1000.0,
+    "estimated_amount": 22800.0,
+    "pricing_status": "estimated",
+    "assumptions": [
+      "Additional work is not approved.",
+      "Unchanged existing work is excluded from this quote.",
+      "Modified features include incremental effort only.",
+      "Modification estimates may overlap revised project hours.",
+      "Do not add quotation hours to revised project totals automatically.",
+      "Exploratory requests are excluded.",
+      "Estimates require human verification."
+    ],
+    "buffer_percentage": 20
+  },
+  "proposal": {
+    "proposal_title": "Northwind Retail Customer Portal: Pilot Proposal",
+    "executive_summary": "This proposal covers a pilot customer portal that lets authenticated customers view their order history and download their invoices. The portal uses the client's existing SSO and read-only access to the client's custom CRM. Customer questions are handled by email outside the portal. The pilot targets delivery within eight weeks of a confirmed start date, which is not yet set. Several items remain pending verification or approval, and the timeline is not yet committed.",
+    "project_objectives": [
+      "Provide authenticated customers with secure access to their own order history.",
+      "Provide authenticated customers with downloads of their own invoices.",
+      "Authenticate all customer access through the client's existing SSO.",
+      "Deliver the pilot within eight weeks of a confirmed start date."
+    ],
+    "proposed_solution": "A pilot web portal that authenticates users through the client's existing SSO and retrieves order and invoice data from the client's custom CRM using read-only access. Order history and invoice download are enforced to the customer's own account. CRM write-back is deferred.",
+    "scope_of_work": [
+      "IN-01 Order history viewing: authenticated customers view their own orders via read-only CRM access (pending approval of CHG-IN-01). Acceptance: customers see only their own orders across at least 3 test accounts; 100-order list loads within 3 seconds (acceptance criteria unapproved).",
+      "IN-02 Invoice download: authenticated customers download their own invoices from CRM data. Acceptance: downloaded files match CRM source records in sampled cases; cross-account downloads are blocked (acceptance criteria unapproved).",
+      "IN-04 SSO authentication: login through the client's existing SSO; unauthenticated requests to order and invoice pages redirect to SSO login (acceptance criteria unapproved)."
+    ],
+    "excluded_features": [
+      "IN-03 in-portal support form (removed; email support instead)",
+      "NEW-01 CSV export of orders (requested, not approved, not estimated)",
+      "CRM write-back (deferred, undecided)",
+      "Mobile app (out of scope for this phase)",
+      "Warehouse integration (out of scope for this phase)",
+      "Any functionality not listed in the client's functional requirements"
+    ],
+    "deliverables": [
+      "Pilot customer portal supporting IN-01, IN-02 and IN-04",
+      "Read-only CRM integration for order and invoice data (subject to verification)",
+      "SSO integration with the client's existing SSO",
+      "Pilot test results against acceptance criteria",
+      "Pilot deployment and SSO registration for pilot users"
+    ],
+    "implementation_phases": [
+      "Phase 1 - Discovery and verification: confirm SSO protocol (T-01), verify CRM order access and object mapping (T-05), verify invoice data and storage (T-09).",
+      "Phase 2 - Build: SSO login and redirects (T-02, T-03); order retrieval and list page (T-06, T-07); invoice retrieval, authorization and download UI (T-10, T-11, T-12).",
+      "Phase 3 - Testing: SSO and redirect testing (T-04); order isolation and performance testing (T-08); invoice content validation within T-12.",
+      "Phase 4 - Deployment: pilot deployment and production SSO registration (T-13), subject to production access approval and confirmed start date.",
+      "Sequencing is indicative. Durations are not committed until the start date and dependencies are confirmed."
+    ],
+    "dependencies": [
+      "Client CRM API or data access, including object definitions",
+      "Client SSO configuration and integration details, plus a test tenant",
+      "Approval of CHG-IN-01 (read-only CRM access for IN-01)",
+      "Confirmed email support channel for phase one",
+      "Approval of production access",
+      "Confirmed pilot start date"
+    ],
+    "assumptions": [
+      "Order and invoice data are sourced from the client's custom CRM (not yet confirmed).",
+      "The client's SSO supports standard federation.",
+      "Invoice files are retrievable through the CRM API or a supported storage location.",
+      "Order and invoice routes are the only protected pages for the pilot.",
+      "Estimated effort is 116 hours, or 139.2 hours with a 20% buffer. Estimates are preliminary and assume no CRM write-back and no CSV export.",
+      "Acceptance criteria remain unapproved and may change testing effort."
+    ],
+    "risks": [
+      "CRM data access, structure or API availability is unknown and could block IN-01 and IN-02.",
+      "SSO integration complexity is unknown and could extend login and redirect work.",
+      "The eight-week timeline is tight if CRM or SSO integration requires custom development.",
+      "Pending approval of CHG-IN-01 could delay order retrieval work.",
+      "Production access approval is undefined and could delay go-live.",
+      "CRM write-back, if required later, could cause rework.",
+      "CSV export (NEW-01), if approved, could extend scope and the timeline."
+    ],
+    "client_responsibilities": [
+      "Provide CRM API access, object definitions and invoice storage details.",
+      "Provide SSO configuration, a test tenant and pilot test users.",
+      "Provide test accounts, including one with 100 orders, in the CRM test environment.",
+      "Approve CHG-IN-01, the acceptance criteria and IN-01 to IN-04 priorities.",
+      "Confirm the email support channel and the production access approver.",
+      "Confirm the pilot start date and decisions on NEW-01 and CRM write-back."
+    ],
+    "open_questions": [
+      "Which CRM objects are in scope for order history and invoices?",
+      "Is order and invoice data sourced from the custom CRM?",
+      "Is CRM write-back required for the pilot?",
+      "Is CSV export (NEW-01) required, and has it been approved?",
+      "Which email address or process will receive customer questions?",
+      "Who approves production access?",
+      "What is the pilot start date?"
+    ],
+    "next_steps": [
+      "Client confirms the pilot start date and the open questions above.",
+      "Client approves CHG-IN-01 and the acceptance criteria.",
+      "Client provides CRM and SSO access for discovery tasks (T-01, T-05, T-09).",
+      "Team reviews the discovery outputs and confirms the detailed timeline before build begins.",
+      "Client decides on NEW-01 so any impact can be assessed."
+    ],
+    "citations": [
+      "Project scope: project_objective; in_scope IN-01, IN-02, IN-04; removed_features IN-03",
+      "Project scope: out_of_scope; pending_changes NEW-01 and CHG-IN-01; deferred_requirements CRM write-back",
+      "Project scope: dependencies; constraints; risks; open_questions; deadline",
+      "Developer estimates: tasks T-01 to T-13; total_estimated_hours 116; buffer_hours 23.2; total_hours_with_buffer 139.2",
+      "Developer estimates: estimation_assumptions; estimation_risks"
+    ],
+    "total_estimated_hours": 116,
+    "total_hours_with_buffer": 139.2,
+    "approval_status": "pending_approval",
+    "additional_work_quote": {
+      "quote_version": "2.0.0",
+      "currency": "INR",
+      "approval_status": "pending_approval",
+      "features": [
+        {
+          "id": "NEW-01",
+          "feature": "CSV export of orders",
+          "description": "Authenticated customers can export their orders as a CSV file. This capability is not listed in the original functional requirements.",
+          "implementation_type": "needs_verification",
+          "priority": "pending_confirmation",
+          "acceptance_criteria": [],
+          "citations": []
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "EST-001",
+          "feature_id": "NEW-01",
+          "title": "Verify CSV export scope and field list",
+          "description": "Confirm required order fields, date range handling, and file naming with stakeholders. Record outcomes before development starts.",
+          "assigned_role": "Business Analyst",
+          "estimated_hours": 2,
+          "dependencies": [],
+          "priority": "pending_confirmation",
+          "complexity": "low",
+          "assumptions": [
+            "Requirements are not yet defined; acceptance criteria are empty."
+          ]
+        },
+        {
+          "task_id": "EST-002",
+          "feature_id": "NEW-01",
+          "title": "Build authenticated order export endpoint",
+          "description": "Create a backend endpoint that returns only the authenticated customer's orders. Enforce existing authentication and ownership checks.",
+          "assigned_role": "Backend Developer",
+          "estimated_hours": 4,
+          "dependencies": [
+            "EST-001"
+          ],
+          "priority": "pending_confirmation",
+          "complexity": "medium",
+          "assumptions": [
+            "Existing order data model and authentication service are reusable."
+          ]
+        },
+        {
+          "task_id": "EST-003",
+          "feature_id": "NEW-01",
+          "title": "Implement CSV serialization of orders",
+          "description": "Convert the customer's order records into a CSV file with the confirmed fields. Handle empty result sets and standard CSV escaping.",
+          "assigned_role": "Backend Developer",
+          "estimated_hours": 4,
+          "dependencies": [
+            "EST-002"
+          ],
+          "priority": "pending_confirmation",
+          "complexity": "medium",
+          "assumptions": [
+            "Field list from EST-001 is limited to existing order data."
+          ]
+        },
+        {
+          "task_id": "EST-004",
+          "feature_id": "NEW-01",
+          "title": "Add export action to customer portal",
+          "description": "Add an export control to the orders page that triggers file download from the endpoint. Show a basic error message on failure.",
+          "assigned_role": "Frontend Developer",
+          "estimated_hours": 3,
+          "dependencies": [
+            "EST-002"
+          ],
+          "priority": "pending_confirmation",
+          "complexity": "low",
+          "assumptions": [
+            "Existing orders page is available for extension."
+          ]
+        },
+        {
+          "task_id": "EST-005",
+          "feature_id": "NEW-01",
+          "title": "Test export functionality and authorization",
+          "description": "Write unit and integration tests for CSV content, empty results, and cross-customer access denial. Run end-to-end download validation.",
+          "assigned_role": "QA Engineer",
+          "estimated_hours": 4,
+          "dependencies": [
+            "EST-003",
+            "EST-004"
+          ],
+          "priority": "pending_confirmation",
+          "complexity": "medium",
+          "assumptions": [
+            "Test data for multiple customers is available."
+          ]
+        },
+        {
+          "task_id": "EST-006",
+          "feature_id": "NEW-01",
+          "title": "Deploy and verify export feature",
+          "description": "Deploy the endpoint and UI change to the target environment and verify the download in production-like conditions.",
+          "assigned_role": "DevOps Engineer",
+          "estimated_hours": 2,
+          "dependencies": [
+            "EST-005"
+          ],
+          "priority": "pending_confirmation",
+          "complexity": "low",
+          "assumptions": [
+            "Existing deployment pipeline is used without changes."
+          ]
+        }
+      ],
+      "total_estimated_hours": 19.0,
+      "buffer_hours": 3.8,
+      "total_hours_with_buffer": 22.8,
+      "hourly_rate": 1000.0,
+      "estimated_amount": 22800.0,
+      "pricing_status": "estimated",
+      "assumptions": [
+        "Additional work is not approved.",
+        "Unchanged existing work is excluded from this quote.",
+        "Modified features include incremental effort only.",
+        "Modification estimates may overlap revised project hours.",
+        "Do not add quotation hours to revised project totals automatically.",
+        "Exploratory requests are excluded.",
+        "Estimates require human verification."
+      ],
+      "buffer_percentage": 20
+    }
+  },
+  "approval_status": "pending_approval"
+}

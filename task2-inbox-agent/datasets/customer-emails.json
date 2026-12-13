@@ -1,0 +1,352 @@
+[
+  {
+    "id": "em-001",
+    "from": "alex@example.com",
+    "subject": "Can you integrate with our existing CRM?",
+    "body": "We use a custom CRM. Can your team connect it, and what would that take?",
+    "expected_intent": "new_project"
+  },
+  {
+    "id": "em-002",
+    "from": "sam@example.com",
+    "subject": "Invoice for last month",
+    "body": "Please resend the invoice for the discovery workshop.",
+    "expected_intent": "other"
+  },
+  {
+    "id": "em-003",
+    "from": "mia@example.com",
+    "subject": "How do I reset my password?",
+    "body": "I cannot remember my password. Could you explain how to reset it?",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-004",
+    "from": "noah@example.com",
+    "subject": "Where can I update my profile?",
+    "body": "Please tell me where I can change my name and contact details in the account.",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-005",
+    "from": "olivia@example.com",
+    "subject": "How do I invite a teammate?",
+    "body": "I want to add two colleagues to our workspace. What steps should I follow?",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-006",
+    "from": "ethan@example.com",
+    "subject": "Exporting a report",
+    "body": "How can I download my monthly report as a CSV file?",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-007",
+    "from": "ava@example.com",
+    "subject": "Changing notification settings",
+    "body": "Where can I turn off product update notifications but keep billing alerts?",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-008",
+    "from": "liam@example.com",
+    "subject": "How do I connect my account?",
+    "body": "I have an account with your service and need instructions to connect it to another tool.",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-009",
+    "from": "sophia@example.com",
+    "subject": "Finding the usage dashboard",
+    "body": "Could you show me where to find the usage dashboard and view this month's activity?",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-010",
+    "from": "lucas@example.com",
+    "subject": "Updating payment details",
+    "body": "How can I update the card used for future payments?",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-011",
+    "from": "amelia@example.com",
+    "subject": "How do I close my workspace?",
+    "body": "Please explain the steps to close a workspace that we no longer use.",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-012",
+    "from": "james@example.com",
+    "subject": "Setting up two-factor authentication",
+    "body": "I would like to enable two-factor authentication. Where can I find that setting?",
+    "expected_intent": "how_to"
+  },
+  {
+    "id": "em-013",
+    "from": "grace@example.com",
+    "subject": "Build a customer portal",
+    "body": "We need a customer portal where clients can sign in, view requests, and track progress. Can your team build this?",
+    "expected_intent": "new_project"
+  },
+  {
+    "id": "em-014",
+    "from": "ben@example.com",
+    "subject": "Website redesign project",
+    "body": "Our company website needs a redesign with a new content structure and responsive pages. Could we discuss the project?",
+    "expected_intent": "new_project"
+  },
+  {
+    "id": "em-015",
+    "from": "chloe@example.com",
+    "subject": "Automating our onboarding workflow",
+    "body": "We want to automate customer onboarding across our forms, CRM, and email platform. Is this something you can implement?",
+    "expected_intent": "new_project"
+  },
+  {
+    "id": "em-016",
+    "from": "daniel@example.com",
+    "subject": "Developing an internal dashboard",
+    "body": "We are looking for a dashboard that combines sales and operations data for our managers.",
+    "expected_intent": "new_project"
+  },
+  {
+    "id": "em-017",
+    "from": "isabella@example.com",
+    "subject": "Mobile app development enquiry",
+    "body": "We would like to discuss building a mobile app for our field staff, including login and task updates.",
+    "expected_intent": "new_project"
+  },
+  {
+    "id": "em-018",
+    "from": "henry@example.com",
+    "subject": "Data migration assistance",
+    "body": "We are moving from our old platform and need help migrating records and validating the data.",
+    "expected_intent": "new_project"
+  },
+  {
+    "id": "em-019",
+    "from": "ella@example.com",
+    "subject": "AI assistant for support team",
+    "body": "We are exploring an AI assistant that can answer internal support questions using our documentation. Can you help scope this?",
+    "expected_intent": "new_project"
+  },
+  {
+    "id": "em-020",
+    "from": "jack@example.com",
+    "subject": "Request for refund",
+    "body": "I was charged for a subscription I no longer need. Please let me know how to request a refund.",
+    "expected_intent": "refund"
+  },
+  {
+    "id": "em-021",
+    "from": "lily@example.com",
+    "subject": "Duplicate payment",
+    "body": "My card appears to have been charged twice for the same order. I would like the duplicate charge refunded.",
+    "expected_intent": "refund"
+  },
+  {
+    "id": "em-022",
+    "from": "mason@example.com",
+    "subject": "Refund for cancelled service",
+    "body": "I cancelled the service shortly after purchase. Can you review whether my payment is eligible for a refund?",
+    "expected_intent": "refund"
+  },
+  {
+    "id": "em-023",
+    "from": "harper@example.com",
+    "subject": "Charged after cancellation",
+    "body": "I cancelled my plan last week but another payment was taken today. Please investigate and advise about a refund.",
+    "expected_intent": "refund"
+  },
+  {
+    "id": "em-024",
+    "from": "logan@example.com",
+    "subject": "Incorrect amount billed",
+    "body": "The amount charged does not match what I expected. Could you check the transaction and arrange a refund if appropriate?",
+    "expected_intent": "refund"
+  },
+  {
+    "id": "em-025",
+    "from": "evelyn@example.com",
+    "subject": "Refund status request",
+    "body": "I submitted a refund request earlier and would like to know its current status.",
+    "expected_intent": "follow_up"
+  },
+  {
+    "id": "em-026",
+    "from": "sebastian@example.com",
+    "subject": "Refund for accidental purchase",
+    "body": "I selected the wrong plan by mistake and would like to ask whether the purchase can be refunded.",
+    "expected_intent": "refund"
+  },
+  {
+    "id": "em-027",
+    "from": "aria@example.com",
+    "subject": "Request to reverse renewal",
+    "body": "My subscription renewed automatically and I did not intend to continue. Please review my request for a refund.",
+    "expected_intent": "refund"
+  },
+  {
+    "id": "em-028",
+    "from": "leo@example.com",
+    "subject": "Service has been unavailable",
+    "body": "We have been unable to access the service several times today. This is disrupting our work and needs attention.",
+    "expected_intent": "complaint"
+  },
+  {
+    "id": "em-029",
+    "from": "zoe@example.com",
+    "subject": "Poor support experience",
+    "body": "I contacted support twice but have not received a useful response. I am disappointed with the experience.",
+    "expected_intent": "complaint"
+  },
+  {
+    "id": "em-030",
+    "from": "wyatt@example.com",
+    "subject": "Reports showing incorrect data",
+    "body": "The report totals do not match the underlying records. This is causing problems for our finance team.",
+    "expected_intent": "complaint"
+  },
+  {
+    "id": "em-031",
+    "from": "nora@example.com",
+    "subject": "Repeated login failures",
+    "body": "Several members of our team are repeatedly being logged out. This has been happening for days.",
+    "expected_intent": "complaint"
+  },
+  {
+    "id": "em-032",
+    "from": "oliver@example.com",
+    "subject": "Unresolved technical issue",
+    "body": "I reported a bug last week and it is still affecting our workflow. Please escalate this.",
+    "expected_intent": "complaint"
+  },
+  {
+    "id": "em-033",
+    "from": "hazel@example.com",
+    "subject": "Unexpected service interruption",
+    "body": "Our workspace stopped working during an important client presentation. We need an explanation and assistance.",
+    "expected_intent": "complaint"
+  },
+  {
+    "id": "em-034",
+    "from": "elijah@example.com",
+    "subject": "Confusing billing experience",
+    "body": "The billing page is unclear and I cannot understand the charges shown. This has been a frustrating experience.",
+    "expected_intent": "complaint"
+  },
+  {
+    "id": "em-035",
+    "from": "violet@example.com",
+    "subject": "Data missing from account",
+    "body": "Some records have disappeared from our account. We need urgent help understanding what happened.",
+    "expected_intent": "complaint"
+  },
+  {
+    "id": "em-036",
+    "from": "aiden@example.com",
+    "subject": "Quote for 25 users",
+    "body": "Could you provide pricing for a team of 25 users, including any setup fees?",
+    "expected_intent": "quote"
+  },
+  {
+    "id": "em-037",
+    "from": "scarlett@example.com",
+    "subject": "Estimate for website development",
+    "body": "We need an estimate for a five-page business website with a contact form and CMS.",
+    "expected_intent": "quote"
+  },
+  {
+    "id": "em-038",
+    "from": "michael@example.com",
+    "subject": "Pricing for custom integration",
+    "body": "Please send an indicative quote for integrating your platform with our ERP system.",
+    "expected_intent": "quote"
+  },
+  {
+    "id": "em-039",
+    "from": "penelope@example.com",
+    "subject": "Annual subscription quotation",
+    "body": "Can you share a formal quotation for an annual subscription for our organisation?",
+    "expected_intent": "quote"
+  },
+  {
+    "id": "em-040",
+    "from": "carter@example.com",
+    "subject": "Cost of data migration",
+    "body": "We have around 40,000 records to migrate. Could you provide an estimated cost and scope?",
+    "expected_intent": "quote"
+  },
+  {
+    "id": "em-041",
+    "from": "layla@example.com",
+    "subject": "Quote for support package",
+    "body": "Please provide pricing options for ongoing technical support and maintenance.",
+    "expected_intent": "quote"
+  },
+  {
+    "id": "em-042",
+    "from": "david@example.com",
+    "subject": "Following up on my proposal",
+    "body": "I sent the project requirements on Monday and wanted to check whether your team has reviewed them.",
+    "expected_intent": "follow_up"
+  },
+  {
+    "id": "em-043",
+    "from": "ruby@example.com",
+    "subject": "Checking refund request progress",
+    "body": "I am following up on the refund request I submitted last week. Could you share an update?",
+    "expected_intent": "follow_up"
+  },
+  {
+    "id": "em-044",
+    "from": "gabriel@example.com",
+    "subject": "Any update on the integration estimate?",
+    "body": "I wanted to check whether there is any progress on the estimate for our CRM integration.",
+    "expected_intent": "follow_up"
+  },
+  {
+    "id": "em-045",
+    "from": "alice@example.com",
+    "subject": "Following up after our call",
+    "body": "Thank you for speaking with me yesterday. When can I expect the summary and next steps?",
+    "expected_intent": "follow_up"
+  },
+  {
+    "id": "em-046",
+    "from": "isaac@example.com",
+    "subject": "Status of support ticket",
+    "body": "I have not heard back about ticket 4821. Could you let me know its current status?",
+    "expected_intent": "follow_up"
+  },
+  {
+    "id": "em-047",
+    "from": "stella@example.com",
+    "subject": "Reminder about requested documents",
+    "body": "I sent the requested documents a few days ago and wanted to confirm that you received them.",
+    "expected_intent": "follow_up"
+  },
+  {
+    "id": "em-048",
+    "from": "freya@example.com",
+    "subject": "Request for company address",
+    "body": "Could you share your registered business address for our vendor records?",
+    "expected_intent": "other"
+  },
+  {
+    "id": "em-049",
+    "from": "theo@example.com",
+    "subject": "Partnership opportunity",
+    "body": "We are exploring potential partnerships with technology providers and would like to know whom to contact.",
+    "expected_intent": "other"
+  },
+  {
+    "id": "em-050",
+    "from": "ivy@example.com",
+    "subject": "Thank you for the workshop",
+    "body": "Thank you to your team for the helpful discovery workshop. Please pass along our appreciation.",
+    "expected_intent": "other"
+  }
+]

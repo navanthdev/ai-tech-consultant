@@ -1,0 +1,66 @@
+{
+  "configuration": {
+    "dataset_hash": "5be1c94a8b7d4ecfe5f7e02a6f05716f0bd2fac5f7611b966f4f9cee05147944",
+    "selected_ids": [
+      "1"
+    ],
+    "prompt_version": "1.0.0",
+    "models": [
+      {
+        "name": "anthropic/claude-haiku-5.5",
+        "input_price": 9.72,
+        "output_price": 48.59
+      },
+      {
+        "name": "anthropic/claude-haiku-4.5",
+        "input_price": 97.18,
+        "output_price": 485.89
+      }
+    ],
+    "top_k": 5,
+    "confidence_threshold": 0.3
+  },
+  "evidence": {
+    "1": {
+      "chunks": [
+        {
+          "content": "Emails » Email Accounts Email accounts (mailboxes) at the website's own domain, such as support@example.com , are created and managed in Settings > Domain Manager > Mailboxes . The Emails > Email Accounts menu item opens that tab directly. Before starting Connect a custom domain to the website. A free directoryup.com address has no mailboxes of its own. Confirm which provider receives the domain's email. Mailboxes on the website's hosting receive new mail only when the domain's MX records point to them. Open the email accounts In the admin, open Emails . Click Email Accounts . Domain Manager opens on the Mailboxes tab, which lists the mailboxes, their storage use, and where the domain's email is delivered. Email Accounts in the Emails menu (1) opens Domain Manager on the Mailboxes tab (2). Create and manage mailboxes On the Mailboxes tab, Add a mailbox creates a new mailbox with its password and storage limit. Each mailbox in the list offers Open webmail , Set up for the settings to enter in Outlook, Apple Mail, or a phone, and More for changing the password or storage limit or deleting the mailbox. The full steps are in Settings » Domain Manager » Mailboxes and Email Routing . Generic addresses such as info@ are more often treated as spam by receiving mail systems. Addresses such as support@ , admin@ , or contact@ are usually a better choice. When the previous Email Accounts page appears The previous Manage Email Accounts page still opens in two cases: The website uses a free directoryup.com address. The page explains that a live domain name must be connected before email accounts can be set up, and offers Connect Live Domain . See How to Connect a Domain to a Brilliant Directories Website . The administrator's role does not include access to the Domain Manager's Mailboxes tab. On a free directoryup.com address, Email Accounts shows the previous page with Connect Live Domain (1). Additional notes Email replies do not have a separate reply-to address. Responses go to the address that sent the original message. To read a mailbox in the browser, see How To Access Webmail Through the Admin Area . IMAGE INFORMATION: Image URL: https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415572/original/0_RFHNGWzxRNTrt3i385M8zCmScYPSCYpg.png?1791392588 Image alt text: Admin Emails menu with Email Accounts highlighted (1) and Domain Manager opening on its Mailboxes tab (2).",
+          "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails » Email Accounts",
+          "chunk_id": 29,
+          "chunk_type": "article_text"
+        },
+        {
+          "content": "Screenshot information Image description: **Image type:** Screenshot of a web application UI from a support/documentation article, showing a \"Manage Email Accounts\" section. **Visible text (transcribed):** - **Heading:** \"Manage Email Accounts\" - **Body text:** \"In order to set up email accounts, you first need to connect a live domain name.\" - **Current Domain:** http://bd-documentation.directoryup.com (displayed as a link, with an external-link icon next to it) - **Button:** \"Connect Live Domain\" **Annotations:** - A red highlight box surrounds the \"Connect Live Domain\" button. - A red numbered badge reading **\"1\"** is attached to the button's top-right corner, indicating the first step in a sequence. **Configuration steps shown:** 1. Click **\"Connect Live Domain\"** (step 1 is the only step visible in this image). **Key details:** - Email accounts cannot be set up until a live domain is connected. - The domain currently shown as connected/active is `bd-documentation.directoryup.com`. **Error messages:** None visible. **Unreadable or absent information:** No further steps, additional fields, or follow-up instructions appear in this image, so I cannot describe what happens after clicking the button. Image alt text: Manage Email Accounts message saying a live domain must be connected first, with the Connect Live Domain button highlighted. Image URL: https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186358595/original/8ZBIk7xdczVdG2JjzsZeChbSSdKHPbks4Q.png?1791318600",
+          "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails » Email Accounts",
+          "chunk_id": 32,
+          "chunk_type": "image_description"
+        },
+        {
+          "content": "Screenshot information Image description: This is a screenshot from a website builder dashboard (appears to be \"Self Automated\"). Here is the extracted content: **Navigation / UI elements** - Left sidebar: Dashboard, My Members, My Content, Interactions, Finance, Emails (expanded), with sub-items: Forms Inbox (badge: 2), Email Outbox, Compose Email, Email Templates, Send Newsletter, Email Accounts (highlighted), View Contacts - Top bar: Switch Website, search field (\"Search Website...\"), Quick Create, Visit Website, Website Alerts (badge: 1), My Account - Website time shown: Tue, Oct 06 2026, 11:49 am UTC-07:00; Brilliant: 4.0 **Callout annotations** - Circle **1** points to \"Email Accounts\" in the sidebar (step 1) - Circle **2** points to the \"Mailboxes\" tab in the Domain Manager (step 2) **Domain Manager section** - Description: \"Update settings related to the domain name, SSL and email deliverability\" - Tabs: Domain, SSL, Emails, Mailboxes (selected), DNS, Cloudflare, Diagnostics, Speed, Usage **\"Who handles your email\" panel** - Email provider: Our mail servers (status: \"All good\") - Mail servers: `selfautomated.com`. Described as the MX records the domain publishes. **\"Email accounts\" panel** - Text: \"Every mailbox on www.selfautomated.com, how full it is, and the settings to put into Outlook, Apple Mail or a phone.\" - Mailboxes count: 1 - Button: Refresh (status: \"Checked just now\") **Right-side status panel** - \"Everything looks good\" - Domain: www.selfautomated.com, with the note that the domain, security certificate, and email are set up correctly - Button: \"Check again now\"; HTTPS badge visible on the preview - Power Ups: VIP Add-Ons (Active) **Configuration steps shown** 1. Go to **Emails → Email Accounts** in the left sidebar. 2. Select the **Mailboxes** tab in the Domain Manager. **Error messages:** None visible. **Not clearly readable:** Any text in the website preview thumbnail beyond the headline, and the exact mailbox address (not shown in the visible portion). Image alt text: Admin Emails menu with Email Accounts highlighted (1) and Domain Manager opening on its Mailboxes tab (2). Image URL: https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415572/original/0_RFHNGWzxRNTrt3i385M8zCmScYPSCYpg.png?1791392588",
+          "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails » Email Accounts",
+          "chunk_id": 31,
+          "chunk_type": "image_description"
+        },
+        {
+          "content": "Responses go to the address that sent the original message. To read a mailbox in the browser, see How To Access Webmail Through the Admin Area . IMAGE INFORMATION: Image URL: https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415572/original/0_RFHNGWzxRNTrt3i385M8zCmScYPSCYpg.png?1791392588 Image alt text: Admin Emails menu with Email Accounts highlighted (1) and Domain Manager opening on its Mailboxes tab (2). Image information: This is a screenshot from a website builder dashboard (appears to be \"Self Automated\"). Here is the extracted content: **Navigation / UI elements** - Left sidebar: Dashboard, My Members, My Content, Interactions, Finance, Emails (expanded), with sub-items: Forms Inbox (badge: 2), Email Outbox, Compose Email, Email Templates, Send Newsletter, Email Accounts (highlighted), View Contacts - Top bar: Switch Website, search field (\"Search Website...\"), Quick Create, Visit Website, Website Alerts (badge: 1), My Account - Website time shown: Tue, Oct 06 2026, 11:49 am UTC-07:00; Brilliant: 4.0 **Callout annotations** - Circle **1** points to \"Email Accounts\" in the sidebar (step 1) - Circle **2** points to the \"Mailboxes\" tab in the Domain Manager (step 2) **Domain Manager section** - Description: \"Update settings related to the domain name, SSL and email deliverability\" - Tabs: Domain, SSL, Emails, Mailboxes (selected), DNS, Cloudflare, Diagnostics, Speed, Usage **\"Who handles your email\" panel** - Email provider: Our mail servers (status: \"All good\") - Mail servers: `selfautomated.com`. Described as the MX records the domain publishes. **\"Email accounts\" panel** - Text: \"Every mailbox on www.selfautomated.com, how full it is, and the settings to put into Outlook, Apple Mail or a phone.\" - Mailboxes count: 1 - Button: Refresh (status: \"Checked just now\") **Right-side status panel** - \"Everything looks good\" - Domain: www.selfautomated.com, with the note that the domain, security certificate, and email are set up correctly - Button: \"Check again now\"; HTTPS badge visible on the preview - Power Ups: VIP Add-Ons (Active) **Configuration steps shown** 1. Go to **Emails → Email Accounts** in the left sidebar. 2. Select the **Mailboxes** tab in the Domain Manager. **Error messages:** None visible. **Not clearly readable:** Any text in the website preview thumbnail beyond the headline, and the exact mailbox address (not shown in the visible portion).",
+          "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails » Email Accounts",
+          "chunk_id": 30,
+          "chunk_type": "article_text"
+        },
+        {
+          "content": "Email Forwarders Email Forwarders Not Supported IMPORTANT: The Email Forwarders functionality has been removed from our implementation of cPanel as of June, 2024. Due to the way this functionality works in cPanel, it caused several issues for users. Some of these issue included: Not all emails being forwarded properly based on the domain settings of the email sender and the receiver of the forwarded email Sendgrid blocking emails from being sent to accounts hosted in cPanel, preventing the Admins of sites from getting notification emails The domain reputation and reputation of the server being harmed when SPAM emails are forwarded through this system While email forwarders can no longer be added or modified, any existing email forwarders will remain in place. If an email forwarder needs to be removed from a site, please submit a ticket to our Support Team for assistance. Recommendations to Replace Email Forwarders The recommended alternative for using email forwarders is to use an email app that can send and receive emails from multiple email accounts in one place: Gmail Paid Google Workspace email accounts can connect to 3rd party email accounts to send and receive emails. For this, the MX record would need to be pointed to Google workspace, for more information: How To Change Email MX Records Thunderbird This is a free desktop email application from Mozilla, the makers of the FireFox browser. Thunderbird offers an app for Windows, MacOS, and Linux operating systems. Apple Mail Apple includes a free email client that can connect to 3rd party email accounts for all of their devices and operating systems. Microsoft Windows Mail and Microsoft Outlook - Microsoft includes the Windows Mail and Outlook for Windows applications for free on devices using Windows 10 or newer. Both of these applications can connect to 3rd party email accounts.",
+          "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+          "title": "Email Forwarders",
+          "chunk_id": 33,
+          "chunk_type": "article_text"
+        }
+      ],
+      "confidence": 0.612535,
+      "retrieval_latency_ms": 27735.53
+    }
+  }
+}

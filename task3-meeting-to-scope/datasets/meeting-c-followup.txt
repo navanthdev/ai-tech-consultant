@@ -1,0 +1,6 @@
+Follow-up — Northwind Retail
+
+Client confirmed SSO and invoice download stay in the pilot.
+They added a request to export orders as CSV.
+They dropped the in-portal support form; email support is enough for phase one.
+CRM write-back is still undecided. Read-only customer lookup is acceptable for the pilot.

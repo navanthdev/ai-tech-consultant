@@ -1,0 +1,352 @@
+[
+  {
+    "id": "em-001",
+    "expected": "new_project",
+    "predicted": "new_project",
+    "correct": true,
+    "latency_ms": 2310
+  },
+  {
+    "id": "em-002",
+    "expected": "other",
+    "predicted": "other",
+    "correct": true,
+    "latency_ms": 2489
+  },
+  {
+    "id": "em-003",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1692
+  },
+  {
+    "id": "em-004",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1485
+  },
+  {
+    "id": "em-005",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1699
+  },
+  {
+    "id": "em-006",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1540
+  },
+  {
+    "id": "em-007",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1329
+  },
+  {
+    "id": "em-008",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1230
+  },
+  {
+    "id": "em-009",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1288
+  },
+  {
+    "id": "em-010",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1532
+  },
+  {
+    "id": "em-011",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 2018
+  },
+  {
+    "id": "em-012",
+    "expected": "how_to",
+    "predicted": "how_to",
+    "correct": true,
+    "latency_ms": 1855
+  },
+  {
+    "id": "em-013",
+    "expected": "new_project",
+    "predicted": "new_project",
+    "correct": true,
+    "latency_ms": 2653
+  },
+  {
+    "id": "em-014",
+    "expected": "new_project",
+    "predicted": "new_project",
+    "correct": true,
+    "latency_ms": 1971
+  },
+  {
+    "id": "em-015",
+    "expected": "new_project",
+    "predicted": "new_project",
+    "correct": true,
+    "latency_ms": 1936
+  },
+  {
+    "id": "em-016",
+    "expected": "new_project",
+    "predicted": "new_project",
+    "correct": true,
+    "latency_ms": 1635
+  },
+  {
+    "id": "em-017",
+    "expected": "new_project",
+    "predicted": "new_project",
+    "correct": true,
+    "latency_ms": 1488
+  },
+  {
+    "id": "em-018",
+    "expected": "new_project",
+    "predicted": "new_project",
+    "correct": true,
+    "latency_ms": 2123
+  },
+  {
+    "id": "em-019",
+    "expected": "new_project",
+    "predicted": "new_project",
+    "correct": true,
+    "latency_ms": 1601
+  },
+  {
+    "id": "em-020",
+    "expected": "refund",
+    "predicted": "refund",
+    "correct": true,
+    "latency_ms": 1197
+  },
+  {
+    "id": "em-021",
+    "expected": "refund",
+    "predicted": "refund",
+    "correct": true,
+    "latency_ms": 1662
+  },
+  {
+    "id": "em-022",
+    "expected": "refund",
+    "predicted": "refund",
+    "correct": true,
+    "latency_ms": 1145
+  },
+  {
+    "id": "em-023",
+    "expected": "refund",
+    "predicted": "refund",
+    "correct": true,
+    "latency_ms": 1649
+  },
+  {
+    "id": "em-024",
+    "expected": "refund",
+    "predicted": "refund",
+    "correct": true,
+    "latency_ms": 1246
+  },
+  {
+    "id": "em-025",
+    "expected": "follow_up",
+    "predicted": "follow_up",
+    "correct": true,
+    "latency_ms": 1875
+  },
+  {
+    "id": "em-026",
+    "expected": "refund",
+    "predicted": "refund",
+    "correct": true,
+    "latency_ms": 1080
+  },
+  {
+    "id": "em-027",
+    "expected": "refund",
+    "predicted": "refund",
+    "correct": true,
+    "latency_ms": 1325
+  },
+  {
+    "id": "em-028",
+    "expected": "complaint",
+    "predicted": "complaint",
+    "correct": true,
+    "latency_ms": 1438
+  },
+  {
+    "id": "em-029",
+    "expected": "complaint",
+    "predicted": "complaint",
+    "correct": true,
+    "latency_ms": 1301
+  },
+  {
+    "id": "em-030",
+    "expected": "complaint",
+    "predicted": "complaint",
+    "correct": true,
+    "latency_ms": 1311
+  },
+  {
+    "id": "em-031",
+    "expected": "complaint",
+    "predicted": "complaint",
+    "correct": true,
+    "latency_ms": 1562
+  },
+  {
+    "id": "em-032",
+    "expected": "complaint",
+    "predicted": "complaint",
+    "correct": true,
+    "latency_ms": 1163
+  },
+  {
+    "id": "em-033",
+    "expected": "complaint",
+    "predicted": "complaint",
+    "correct": true,
+    "latency_ms": 1590
+  },
+  {
+    "id": "em-034",
+    "expected": "complaint",
+    "predicted": "complaint",
+    "correct": true,
+    "latency_ms": 1571
+  },
+  {
+    "id": "em-035",
+    "expected": "complaint",
+    "predicted": "complaint",
+    "correct": true,
+    "latency_ms": 1293
+  },
+  {
+    "id": "em-036",
+    "expected": "quote",
+    "predicted": "quote",
+    "correct": true,
+    "latency_ms": 1473
+  },
+  {
+    "id": "em-037",
+    "expected": "quote",
+    "predicted": "quote",
+    "correct": true,
+    "latency_ms": 1343
+  },
+  {
+    "id": "em-038",
+    "expected": "quote",
+    "predicted": "quote",
+    "correct": true,
+    "latency_ms": 1733
+  },
+  {
+    "id": "em-039",
+    "expected": "quote",
+    "predicted": "quote",
+    "correct": true,
+    "latency_ms": 1464
+  },
+  {
+    "id": "em-040",
+    "expected": "quote",
+    "predicted": "quote",
+    "correct": true,
+    "latency_ms": 1765
+  },
+  {
+    "id": "em-041",
+    "expected": "quote",
+    "predicted": "quote",
+    "correct": true,
+    "latency_ms": 1706
+  },
+  {
+    "id": "em-042",
+    "expected": "follow_up",
+    "predicted": "follow_up",
+    "correct": true,
+    "latency_ms": 1412
+  },
+  {
+    "id": "em-043",
+    "expected": "follow_up",
+    "predicted": "follow_up",
+    "correct": true,
+    "latency_ms": 1632
+  },
+  {
+    "id": "em-044",
+    "expected": "follow_up",
+    "predicted": "follow_up",
+    "correct": true,
+    "latency_ms": 1378
+  },
+  {
+    "id": "em-045",
+    "expected": "follow_up",
+    "predicted": "follow_up",
+    "correct": true,
+    "latency_ms": 1872
+  },
+  {
+    "id": "em-046",
+    "expected": "follow_up",
+    "predicted": "follow_up",
+    "correct": true,
+    "latency_ms": 1678
+  },
+  {
+    "id": "em-047",
+    "expected": "follow_up",
+    "predicted": "follow_up",
+    "correct": true,
+    "latency_ms": 1422
+  },
+  {
+    "id": "em-048",
+    "expected": "other",
+    "predicted": "other",
+    "correct": true,
+    "latency_ms": 2302
+  },
+  {
+    "id": "em-049",
+    "expected": "other",
+    "predicted": "other",
+    "correct": true,
+    "latency_ms": 2024
+  },
+  {
+    "id": "em-050",
+    "expected": "other",
+    "predicted": "other",
+    "correct": true,
+    "latency_ms": 1430
+  }
+]

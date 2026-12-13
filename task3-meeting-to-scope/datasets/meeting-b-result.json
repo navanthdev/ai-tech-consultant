@@ -1,0 +1,595 @@
+{
+  "requirements": {
+    "project_name": "Harbor Clinic",
+    "client_goals": [
+      "Send appointment reminders to patients by email",
+      "Provide staff with a simple view of today's schedule",
+      "Explore patient chat (requested, scope not defined)"
+    ],
+    "functional_requirements": [
+      "Send appointment reminders by email",
+      "Display today's schedule to staff in a simple view"
+    ],
+    "non_functional_requirements": [],
+    "constraints": [
+      "Clinical data must remain in the client's current records system",
+      "Diagnosis text must not be stored in the new app",
+      "First clinic must go live next quarter"
+    ],
+    "assumptions": [
+      "Schedule data for the staff view comes from the current records system (implied, not stated)"
+    ],
+    "open_questions": [
+      "What is the reminder lead time?",
+      "Is SMS required, or is email sufficient?",
+      "What is the scope of patient chat, and is it required for launch?",
+      "How will the app access appointment data without storing clinical data?",
+      "What is the exact go-live date?",
+      "What is the budget?"
+    ],
+    "conflicting_requirements": [
+      "Patient chat is requested, but if it requires clinical context, it may conflict with the requirement that clinical data stay in the records system and that diagnosis text not be stored"
+    ],
+    "budget": null,
+    "deadline": "First clinic live next quarter (exact date not stated)"
+  },
+  "feasibility": {
+    "assessments": [
+      {
+        "requirement": "Send appointment reminders by email",
+        "status": "needs_verification",
+        "explanation": "No verified knowledge was supplied for this capability, so it cannot be confirmed as an existing feature. Missing documentation does not make it infeasible, and lead time and appointment data source remain undefined.",
+        "citations": []
+      },
+      {
+        "requirement": "Display today's schedule to staff in a simple view",
+        "status": "needs_verification",
+        "explanation": "No verified knowledge was supplied. Feasibility depends on read access to schedule data in the records system without storing clinical data in the new app, which is an unconfirmed assumption.",
+        "citations": []
+      },
+      {
+        "requirement": "Explore patient chat (client goal, scope not defined)",
+        "status": "needs_verification",
+        "explanation": "Scope is undefined and it is not a confirmed functional requirement. If chat needs clinical context, it conflicts with the constraints on clinical data and diagnosis text.",
+        "citations": []
+      }
+    ],
+    "technical_risks": [
+      "Accessing appointment data without storing clinical data may require a read-only integration with the records system that is not yet confirmed.",
+      "Patient chat may require clinical context, conflicting with the constraint that clinical data stay in the records system and diagnosis text is not stored.",
+      "Email reminders may expose appointment details to unintended recipients, requiring privacy controls.",
+      "Reminder lead time and SMS versus email are undefined, so channel and scheduling design may change.",
+      "The go-live date is not specified, so the quarter-based deadline may be too tight for integration and verification work."
+    ],
+    "dependencies": [
+      "Read access to appointment and schedule data in the client's current records system, with its integration method confirmed.",
+      "An email delivery service that meets the client's privacy and compliance requirements.",
+      "Staff authentication and role-based access for the schedule view.",
+      "Client decisions on reminder lead time, channels, and patient chat scope.",
+      "Privacy or compliance review of data flows that involve patient appointment information."
+    ],
+    "open_questions": [
+      "What is the reminder lead time?",
+      "Is SMS required, or is email sufficient?",
+      "What is the scope of patient chat, and is it required for launch?",
+      "How will the app access appointment data without storing clinical data?",
+      "What is the exact go-live date?",
+      "What is the budget?"
+    ],
+    "overall_feasibility": "Not yet determinable. Email reminders and the staff schedule view are plausible but unverified, pending confirmation of records system access and integration method. Patient chat is undefined and conflicts with current constraints unless its scope is clarified.",
+    "knowledge_findings": [
+      {
+        "requirement": "Send appointment reminders by email",
+        "knowledge_verified": false,
+        "knowledge": "",
+        "citations": []
+      },
+      {
+        "requirement": "Display today's schedule to staff in a simple view",
+        "knowledge_verified": false,
+        "knowledge": "",
+        "citations": []
+      }
+    ]
+  },
+  "scope": {
+    "project_name": "Harbor Clinic",
+    "project_objective": "Deliver email appointment reminders to patients and a simple staff view of today's schedule, with clinical data remaining in the client's records system, for the first clinic's go-live next quarter.",
+    "in_scope": [
+      {
+        "id": "IS-01",
+        "feature": "Email appointment reminders",
+        "description": "Send appointment reminder emails to patients using appointment data read from the client's records system. Reminder content excludes diagnosis text and clinical details.",
+        "implementation_type": "Integration and new build (integration method pending verification)",
+        "priority": "High (proposed; client to confirm)",
+        "acceptance_criteria": [
+          "Reminder is sent by email for 100% of test appointments in the agreed test set, using the lead time confirmed by the client.",
+          "Reminder content contains zero diagnosis text fields in UAT review.",
+          "Every send attempt is logged with timestamp, recipient reference, and delivery status.",
+          "Reminder lead time is configurable and its default value is set only after client confirmation."
+        ],
+        "citations": []
+      },
+      {
+        "id": "IS-02",
+        "feature": "Staff view of today's schedule",
+        "description": "Display today's appointments to authenticated staff in a simple list view. Data is read from the records system and is not persisted in the new app.",
+        "implementation_type": "Integration and new build (read-only access pending verification)",
+        "priority": "High (proposed; client to confirm)",
+        "acceptance_criteria": [
+          "Only authenticated staff with an assigned role can access the view; unauthenticated requests are denied in 100% of test cases.",
+          "View shows all of today's appointments returned by the records system for the test clinic, with zero mismatches in UAT reconciliation.",
+          "No diagnosis text or clinical fields are stored in the new app's database, verified by schema review.",
+          "Performance target for page load is to be defined by the client (not yet provided)."
+        ],
+        "citations": []
+      }
+    ],
+    "out_of_scope": [
+      "Patient chat (scope undefined; pending client decision and conflict review with clinical data constraints)",
+      "SMS reminders (pending client decision; email assumed sufficient only if confirmed)",
+      "Storage of clinical data or diagnosis text in the new app",
+      "Changes to or replacement of the client's current records system",
+      "Clinics beyond the first clinic",
+      "Budget-dependent features (budget not provided)"
+    ],
+    "deliverables": [
+      "Email reminder module with configurable lead time (pending client input)",
+      "Staff schedule view with role-based access",
+      "Read-only integration specification with the records system (pending verification)",
+      "Data flow and privacy review document for appointment data",
+      "UAT test results against acceptance criteria",
+      "Go-live readiness checklist for the first clinic"
+    ],
+    "dependencies": [
+      "Read access to appointment and schedule data in the records system, with integration method confirmed (pending verification)",
+      "Email delivery service meeting the client's privacy and compliance requirements (not yet selected)",
+      "Staff authentication and role-based access definitions from the client",
+      "Client decisions on reminder lead time, channels (email vs. SMS), and patient chat scope",
+      "Privacy or compliance review of appointment data flows"
+    ],
+    "constraints": [
+      "Clinical data must remain in the client's current records system",
+      "Diagnosis text must not be stored in the new app",
+      "First clinic must go live next quarter"
+    ],
+    "assumptions": [
+      "Schedule data for the staff view comes from the current records system (implied, not confirmed by client)",
+      "Email is sufficient for reminders until the client confirms otherwise"
+    ],
+    "risks": [
+      "Read-only access to appointment data without clinical storage may not be supported by the records system (pending verification)",
+      "Patient chat may require clinical context, conflicting with data constraints; excluded until clarified",
+      "Reminder emails may expose appointment details to unintended recipients; privacy controls required",
+      "Undefined lead time and channel may change reminder design and testing effort",
+      "Undefined go-live date may make the quarter deadline too tight for integration and verification"
+    ],
+    "open_questions": [
+      "What is the reminder lead time?",
+      "Is SMS required, or is email sufficient?",
+      "What is the scope of patient chat, and is it required for launch?",
+      "How will the app access appointment data without storing clinical data?",
+      "What is the exact go-live date?",
+      "What is the budget?",
+      "What performance target applies to the staff schedule view?"
+    ],
+    "deadline": "First clinic live next quarter (exact date not stated)",
+    "approval_status": "pending_approval"
+  },
+  "estimate": {
+    "tasks": [
+      {
+        "task_id": "T-01",
+        "feature_id": "PROJ",
+        "title": "Confirm open decisions and records system integration method",
+        "description": "Obtain client decisions on reminder lead time, channel, and read-only integration method with the records system. Document outcomes as inputs to design.",
+        "assigned_role": "Tech Lead / Business Analyst",
+        "estimated_hours": 12,
+        "dependencies": [],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": [
+          "Client responds within a reasonable window"
+        ]
+      },
+      {
+        "task_id": "T-02",
+        "feature_id": "PROJ",
+        "title": "Privacy and data flow review for appointment data",
+        "description": "Document data flows, minimum fields, and recipient controls for reminders and the staff view. Obtain client privacy or compliance sign-off.",
+        "assigned_role": "Solution Architect / Compliance Liaison",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-01"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Client compliance team is available for review"
+        ]
+      },
+      {
+        "task_id": "T-03",
+        "feature_id": "PROJ",
+        "title": "Select email delivery service and confirm compliance",
+        "description": "Evaluate and select an email provider that meets the client's privacy requirements. Confirm contractual and configuration constraints.",
+        "assigned_role": "Solution Architect",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-02"
+        ],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": [
+          "Provider selection is not blocked by procurement"
+        ]
+      },
+      {
+        "task_id": "T-04",
+        "feature_id": "PROJ",
+        "title": "Write read-only integration specification",
+        "description": "Specify the read-only query contract, fields, authentication, and error handling for the records system. Validate feasibility with the records system vendor.",
+        "assigned_role": "Integration Developer",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-01"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Records system exposes a usable read interface"
+        ]
+      },
+      {
+        "task_id": "T-05",
+        "feature_id": "IS-01",
+        "title": "Build records system read adapter for appointments",
+        "description": "Implement a read-only adapter that retrieves upcoming appointment data needed for reminders. Map only required non-clinical fields.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 24,
+        "dependencies": [
+          "T-04"
+        ],
+        "priority": "High",
+        "complexity": "High",
+        "assumptions": [
+          "Integration method is confirmed as API or database view"
+        ]
+      },
+      {
+        "task_id": "T-06",
+        "feature_id": "IS-01",
+        "title": "Implement configurable reminder scheduler",
+        "description": "Build a scheduler that selects appointments based on a configurable lead time and avoids duplicate sends. Default value is set only after client confirmation.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 20,
+        "dependencies": [
+          "T-01",
+          "T-05"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Lead time is configurable at runtime or by deployment"
+        ]
+      },
+      {
+        "task_id": "T-07",
+        "feature_id": "IS-01",
+        "title": "Build reminder email template and sender",
+        "description": "Create an email template without diagnosis or clinical fields and integrate with the chosen email provider. Include minimal appointment details only.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-02",
+          "T-03",
+          "T-06"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Template wording is approved by client"
+        ]
+      },
+      {
+        "task_id": "T-08",
+        "feature_id": "IS-01",
+        "title": "Implement send logging",
+        "description": "Log each send attempt with timestamp, recipient reference, and delivery status. Ensure logs contain no clinical content.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-07"
+        ],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": [
+          "Provider delivery callbacks or status polling are available"
+        ]
+      },
+      {
+        "task_id": "T-09",
+        "feature_id": "IS-02",
+        "title": "Implement authentication and role-based access control",
+        "description": "Integrate with client staff authentication and enforce role checks for the schedule view. Deny all unauthenticated requests.",
+        "assigned_role": "Backend Developer / Security Engineer",
+        "estimated_hours": 20,
+        "dependencies": [
+          "T-01"
+        ],
+        "priority": "High",
+        "complexity": "High",
+        "assumptions": [
+          "Client provides an identity provider and role definitions"
+        ]
+      },
+      {
+        "task_id": "T-10",
+        "feature_id": "IS-02",
+        "title": "Build today's schedule read service",
+        "description": "Retrieve today's appointments for the test clinic from the records system without persisting them. Apply role-based filtering on the server side.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-05",
+          "T-09"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Records system supports same-day queries"
+        ]
+      },
+      {
+        "task_id": "T-11",
+        "feature_id": "IS-02",
+        "title": "Build staff schedule list view",
+        "description": "Create a simple list UI showing today's appointments for authorised staff. Keep the view limited to non-clinical fields.",
+        "assigned_role": "Frontend Developer",
+        "estimated_hours": 14,
+        "dependencies": [
+          "T-10"
+        ],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": [
+          "No page load target applied until client defines it"
+        ]
+      },
+      {
+        "task_id": "T-12",
+        "feature_id": "IS-02",
+        "title": "Verify no clinical data persistence",
+        "description": "Review the database schema and runtime storage to confirm no diagnosis or clinical fields are stored. Document results for sign-off.",
+        "assigned_role": "Backend Developer / QA",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-10",
+          "T-11"
+        ],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-13",
+        "feature_id": "IS-01",
+        "title": "Unit and integration tests for reminder flow",
+        "description": "Test lead time logic, duplicate prevention, template content, and send logging against the agreed test set. Confirm zero diagnosis text in output.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-08"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Agreed test appointment set is provided"
+        ]
+      },
+      {
+        "task_id": "T-14",
+        "feature_id": "IS-02",
+        "title": "Unit, access control, and reconciliation tests for staff view",
+        "description": "Test denial of unauthenticated requests, role enforcement, and reconciliation against records system appointments for the test clinic.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 14,
+        "dependencies": [
+          "T-11",
+          "T-12"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Test clinic data and staff accounts are available"
+        ]
+      },
+      {
+        "task_id": "T-15",
+        "feature_id": "PROJ",
+        "title": "UAT execution and results report",
+        "description": "Run UAT against all acceptance criteria for IS-01 and IS-02 and document results. Track any defects to closure.",
+        "assigned_role": "QA Lead / Client Representative",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-13",
+          "T-14"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Client staff are available for UAT sessions"
+        ]
+      },
+      {
+        "task_id": "T-16",
+        "feature_id": "PROJ",
+        "title": "Deployment environment and CI/CD setup",
+        "description": "Provision hosted environments and pipelines for test and production. Configure secrets and access controls for integration credentials.",
+        "assigned_role": "DevOps Engineer",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-03",
+          "T-09"
+        ],
+        "priority": "Medium",
+        "complexity": "Medium",
+        "assumptions": [
+          "Client hosting or cloud constraints are known"
+        ]
+      },
+      {
+        "task_id": "T-17",
+        "feature_id": "PROJ",
+        "title": "Production deployment and go-live support",
+        "description": "Deploy to production, execute smoke tests, and support the first clinic's go-live. Confirm reminder scheduling and staff access.",
+        "assigned_role": "DevOps Engineer / Tech Lead",
+        "estimated_hours": 12,
+        "dependencies": [
+          "T-15",
+          "T-16"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Go-live date is confirmed by client"
+        ]
+      },
+      {
+        "task_id": "T-18",
+        "feature_id": "PROJ",
+        "title": "Go-live readiness checklist",
+        "description": "Compile the go-live readiness checklist covering privacy sign-off, UAT results, access controls, and monitoring. Obtain client approval.",
+        "assigned_role": "Tech Lead / Project Manager",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-15",
+          "T-02"
+        ],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": []
+      }
+    ],
+    "estimation_assumptions": [
+      "Estimates cover in-scope features IS-01 and IS-02 only; SMS, patient chat, and other clinics are excluded.",
+      "Records system exposes a read interface suitable for appointment queries without clinical storage.",
+      "Client provides staff identity provider, role definitions, and test data in a timely manner.",
+      "Estimates are in developer hours and exclude contingency unless stated.",
+      "Staff view performance target is not applied; no load testing is included."
+    ],
+    "estimation_risks": [
+      "Records system may not support read-only access without clinical data exposure (uncertain; affects T-04, T-05, T-10, possibly +40 to +80 hours).",
+      "Lead time and channel decisions unresolved; may change T-06 and T-07 (uncertain).",
+      "Privacy or compliance review may extend T-02 and delay T-03 and T-07 (uncertain).",
+      "Undefined go-live date may compress T-15 to T-17 and reduce testing time.",
+      "Email provider selection not yet made; compliance constraints may require additional configuration (uncertain, affects T-03 and T-07).",
+      "Staff authentication integration with client identity provider is undefined; T-09 estimate may increase significantly.",
+      "Reminder misdelivery risk may require additional privacy controls not yet estimated.",
+      "No budget provided; estimates do not reflect cost constraints or scope reduction options."
+    ],
+    "total_estimated_hours": 256,
+    "buffer_percentage": 20,
+    "buffer_hours": 51.2,
+    "total_hours_with_buffer": 307.2,
+    "approval_status": "pending_approval"
+  },
+  "proposal": {
+    "proposal_title": "Harbor Clinic: Appointment Email Reminders and Staff Schedule View",
+    "executive_summary": "This proposal covers a new application that sends email appointment reminders to patients and gives authenticated staff a read-only list of today's appointments for the first Harbor Clinic site. Appointment data is read from the client's existing records system, and no clinical data or diagnosis text is stored in the new app. The work is planned for go-live next quarter, subject to the open decisions and dependencies listed below.",
+    "project_objectives": [
+      "Send email appointment reminders to patients without diagnosis or clinical details.",
+      "Provide authenticated, role-based staff access to today's schedule.",
+      "Keep all clinical data in the client's records system.",
+      "Deliver a go-live-ready solution for the first clinic next quarter, with the exact date to be confirmed."
+    ],
+    "proposed_solution": "A new application with a read-only adapter to the records system, a configurable reminder scheduler, an email reminder sender with send logging, and a staff schedule view with role-based access. The app reads appointment data on demand and does not persist it or any clinical fields.",
+    "scope_of_work": [
+      "IS-01 Email appointment reminders: send reminder emails using records system appointment data, with lead time confirmed by the client, zero diagnosis text, and logging of every send attempt (timestamp, recipient reference, delivery status).",
+      "IS-02 Staff view of today's schedule: list of today's appointments for authenticated staff with an assigned role, limited to non-clinical fields, with unauthenticated requests denied and no clinical data stored in the new app.",
+      "Read-only integration specification with the records system, pending verification of the integration method."
+    ],
+    "excluded_features": [
+      "Patient chat (scope undefined and subject to clinical data constraints).",
+      "SMS reminders (pending client decision).",
+      "Storage of clinical data or diagnosis text in the new app.",
+      "Changes to or replacement of the current records system.",
+      "Clinics beyond the first clinic.",
+      "Budget-dependent features.",
+      "Staff view performance targets and load testing (target to be defined by the client)."
+    ],
+    "deliverables": [
+      "Email reminder module with configurable lead time.",
+      "Staff schedule view with role-based access.",
+      "Read-only records system integration specification.",
+      "Data flow and privacy review document for appointment data.",
+      "UAT test results against acceptance criteria.",
+      "Go-live readiness checklist for the first clinic."
+    ],
+    "implementation_phases": [
+      "Phase 1 - Decisions and design: confirm lead time, channel, and integration method; complete privacy review; select email provider; write integration specification.",
+      "Phase 2 - Build: records system read adapter, reminder scheduler, email template and sender, send logging, authentication and role-based access, schedule read service, staff list view, and schema verification.",
+      "Phase 3 - Testing and UAT: reminder flow tests, staff view access and reconciliation tests, UAT execution, and defect closure.",
+      "Phase 4 - Deployment and go-live: test and production environments, CI/CD, production deployment, smoke tests, go-live support, and readiness checklist approval.",
+      "Estimated effort: 256 developer hours, plus a 20% buffer (51.2 hours), totaling 307.2 hours. Estimates exclude cost and are not a delivery date commitment."
+    ],
+    "dependencies": [
+      "Read access to appointment and schedule data in the records system, with the integration method confirmed.",
+      "An email delivery service that meets the client's privacy and compliance requirements (not yet selected).",
+      "Staff authentication and role-based access definitions, including an identity provider, from the client.",
+      "Client decisions on reminder lead time, channel (email or SMS), and patient chat scope.",
+      "Privacy or compliance review and sign-off of appointment data flows.",
+      "Test data, test clinic setup, and staff accounts, provided in time for testing and UAT."
+    ],
+    "assumptions": [
+      "Staff view schedule data comes from the current records system (implied, not yet confirmed).",
+      "Email is sufficient for reminders until the client confirms otherwise.",
+      "The records system provides a read interface suitable for appointment queries without clinical storage.",
+      "Client hosting and cloud constraints are known before environment setup.",
+      "Reminder template wording is approved by the client."
+    ],
+    "risks": [
+      "The records system may not support read-only access without exposing clinical data. This could add an estimated 40 to 80 hours.",
+      "Unresolved lead time and channel decisions may change reminder design and testing effort.",
+      "Privacy or compliance review may extend the schedule and delay email provider selection and template build.",
+      "Authentication integration with the client's identity provider is undefined and may increase staff access effort.",
+      "Reminder emails may reach unintended recipients, requiring additional privacy controls not yet estimated.",
+      "The go-live date is not yet confirmed; a tight deadline may reduce testing and UAT time.",
+      "Patient chat may require clinical context, conflicting with data constraints."
+    ],
+    "client_responsibilities": [
+      "Confirm reminder lead time, channel (email or SMS), and patient chat scope.",
+      "Provide read access and confirm the records system integration method.",
+      "Provide staff identity provider details and role definitions.",
+      "Complete privacy or compliance review and sign-off.",
+      "Provide test appointments, test clinic data, and staff accounts.",
+      "Make staff available for UAT sessions.",
+      "Confirm the exact go-live date and approve the readiness checklist.",
+      "Define the staff view performance target, if required."
+    ],
+    "open_questions": [
+      "What is the reminder lead time?",
+      "Is SMS required, or is email sufficient?",
+      "What is the scope of patient chat, and is it required for launch?",
+      "How will the app access appointment data without storing clinical data?",
+      "What is the exact go-live date?",
+      "What is the budget?",
+      "What performance target applies to the staff schedule view?"
+    ],
+    "next_steps": [
+      "Client confirms open decisions and integration approach.",
+      "Begin privacy and data flow review and records system specification.",
+      "Select email provider once compliance requirements are confirmed.",
+      "Agree on go-live date and a revised schedule based on confirmed inputs.",
+      "Client review and approval of this proposal (currently pending approval)."
+    ],
+    "citations": [
+      "Project scope: project_objective, in_scope IS-01 and IS-02, out_of_scope, dependencies, constraints, assumptions, risks, open_questions, deadline, approval_status.",
+      "Developer estimates: tasks T-01 to T-18, total_estimated_hours 256, buffer_percentage 20, buffer_hours 51.2, total_hours_with_buffer 307.2, estimation_risks."
+    ],
+    "total_estimated_hours": 256,
+    "total_hours_with_buffer": 307.2,
+    "approval_status": "pending_approval"
+  },
+  "approval_status": "pending_approval"
+}

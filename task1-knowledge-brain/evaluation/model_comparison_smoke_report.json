@@ -1,0 +1,175 @@
+{
+  "configuration": {
+    "dataset_hash": "5be1c94a8b7d4ecfe5f7e02a6f05716f0bd2fac5f7611b966f4f9cee05147944",
+    "selected_ids": [
+      "1"
+    ],
+    "prompt_version": "1.0.0",
+    "models": [
+      {
+        "name": "anthropic/claude-haiku-5.5",
+        "input_price": 9.72,
+        "output_price": 48.59
+      },
+      {
+        "name": "anthropic/claude-haiku-4.5",
+        "input_price": 97.18,
+        "output_price": 485.89
+      }
+    ],
+    "top_k": 5,
+    "confidence_threshold": 0.3
+  },
+  "budget_inr": 5.0,
+  "estimated_total_cost_inr": 0.411372,
+  "unknown_cost_reserve_inr": 0.0,
+  "stopped_reason": null,
+  "complete": true,
+  "limitations": [
+    "Keyword coverage is a heuristic, not factual accuracy.",
+    "Citation validation does not prove factual entailment.",
+    "Both models receive identical retrieved evidence.",
+    "Retrieval-only escalations are not model generations.",
+    "Claude costs exclude embedding and infrastructure costs.",
+    "Failed requests and SDK retries may incur extra charges.",
+    "Budget protection is estimated, not a hard billing cap.",
+    "Evaluation bypasses API escalation database writes.",
+    "Existing dataset is not an independent held-out benchmark."
+  ],
+  "summary": [
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "planned_questions": 1,
+      "attempted_questions": 1,
+      "completed_questions": 1,
+      "failed_questions": 0,
+      "model_calls": 1,
+      "retrieval_only_escalations": 0,
+      "valid_generations": 1,
+      "generation_reliability_percent": 100.0,
+      "heuristic_pass_percent": 100.0,
+      "keyword_coverage": 1.0,
+      "citation_presence": 1.0,
+      "escalation_accuracy_percent": 100.0,
+      "unsupported_escalation_percent": null,
+      "average_generation_latency_ms": 3090.01,
+      "p95_generation_latency_ms": 3090.01,
+      "average_retrieval_latency_ms": 27735.53,
+      "input_tokens": 4705,
+      "output_tokens": 411,
+      "estimated_cost_inr": 0.065703,
+      "average_cost_per_model_call": 0.065703,
+      "unknown_cost_failures": 0
+    },
+    {
+      "model": "anthropic/claude-haiku-4.5",
+      "planned_questions": 1,
+      "attempted_questions": 1,
+      "completed_questions": 1,
+      "failed_questions": 0,
+      "model_calls": 1,
+      "retrieval_only_escalations": 0,
+      "valid_generations": 1,
+      "generation_reliability_percent": 100.0,
+      "heuristic_pass_percent": 100.0,
+      "keyword_coverage": 1.0,
+      "citation_presence": 1.0,
+      "escalation_accuracy_percent": 100.0,
+      "unsupported_escalation_percent": null,
+      "average_generation_latency_ms": 2236.94,
+      "p95_generation_latency_ms": 2236.94,
+      "average_retrieval_latency_ms": 27735.53,
+      "input_tokens": 3192,
+      "output_tokens": 73,
+      "estimated_cost_inr": 0.345669,
+      "average_cost_per_model_call": 0.345669,
+      "unknown_cost_failures": 0
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "question": "Where are email accounts managed?",
+      "model": "anthropic/claude-haiku-5.5",
+      "expected_answer": "Settings > Domain Manager > Mailboxes.",
+      "expected_escalation": false,
+      "confidence": 0.612535,
+      "retrieval_latency_ms": 27735.53,
+      "model_called": true,
+      "estimated_cost_inr": 0.065703,
+      "returned_model": "claude-haiku-5.5",
+      "input_tokens": 4705,
+      "output_tokens": 411,
+      "generation_latency_ms": 3090.01,
+      "stop_reason": "end_turn",
+      "answer": "Email accounts are managed in **Settings > Domain Manager > Mailboxes** [1]. The **Emails > Email Accounts** menu item opens Domain Manager directly on the Mailboxes tab [1].\n\nIn the admin, go to **Emails**, then click **Email Accounts** [1]. A screenshot example shows the same path: the **Email Accounts** item is highlighted in the left sidebar under Emails, and the Mailboxes tab is selected in the Domain Manager [3].\n\nIf the website uses a free directoryup.com address, the older Manage Email Accounts page may appear instead. It asks you to connect a live domain first and offers a **Connect Live Domain** button [1][2].",
+      "citations": [
+        {
+          "citation_id": 1,
+          "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails » Email Accounts",
+          "chunk_id": 29,
+          "chunk_type": "article_text",
+          "excerpt": "Emails » Email Accounts Email accounts (mailboxes) at the website's own domain, such as support@example.com , are created and managed in Settings > Domain Manager > Mailboxes . The Emails > Email Accounts menu item opens that tab directly. Before starting Connect a custom domain to the website. A free directoryup.com address has no mailboxes of its own. Confirm which provider receives the domain's email. Mailboxes on the website's hosting receive new mail only when the domain's MX records point to them. Open the email accounts In the admin, open Emails . Click Email Accounts . Domain Manager opens on the Mailboxes tab, which lists the mailboxes, their storage use, and where the domain's email is delivered. Email Accounts in the Emails menu (1) opens Domain Manager on the Mailboxes tab (2). Create and manage mailboxes On the Mailboxes tab, Add a mailbox creates a new mailbox with its password and storage limit. Each mailbox in the list offers Open webmail , Set up for the settings to en"
+        },
+        {
+          "citation_id": 2,
+          "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails » Email Accounts",
+          "chunk_id": 32,
+          "chunk_type": "image_description",
+          "excerpt": "Screenshot information Image description: **Image type:** Screenshot of a web application UI from a support/documentation article, showing a \"Manage Email Accounts\" section. **Visible text (transcribed):** - **Heading:** \"Manage Email Accounts\" - **Body text:** \"In order to set up email accounts, you first need to connect a live domain name.\" - **Current Domain:** http://bd-documentation.directoryup.com (displayed as a link, with an external-link icon next to it) - **Button:** \"Connect Live Domain\" **Annotations:** - A red highlight box surrounds the \"Connect Live Domain\" button. - A red numbered badge reading **\"1\"** is attached to the button's top-right corner, indicating the first step in a sequence. **Configuration steps shown:** 1. Click **\"Connect Live Domain\"** (step 1 is the only step visible in this image). **Key details:** - Email accounts cannot be set up until a live domain is connected. - The domain currently shown as connected/active is `bd-documentation.directoryup.com`."
+        },
+        {
+          "citation_id": 3,
+          "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails » Email Accounts",
+          "chunk_id": 31,
+          "chunk_type": "image_description",
+          "excerpt": "Screenshot information Image description: This is a screenshot from a website builder dashboard (appears to be \"Self Automated\"). Here is the extracted content: **Navigation / UI elements** - Left sidebar: Dashboard, My Members, My Content, Interactions, Finance, Emails (expanded), with sub-items: Forms Inbox (badge: 2), Email Outbox, Compose Email, Email Templates, Send Newsletter, Email Accounts (highlighted), View Contacts - Top bar: Switch Website, search field (\"Search Website...\"), Quick Create, Visit Website, Website Alerts (badge: 1), My Account - Website time shown: Tue, Oct 06 2026, 11:49 am UTC-07:00; Brilliant: 4.0 **Callout annotations** - Circle **1** points to \"Email Accounts\" in the sidebar (step 1) - Circle **2** points to the \"Mailboxes\" tab in the Domain Manager (step 2) **Domain Manager section** - Description: \"Update settings related to the domain name, SSL and email deliverability\" - Tabs: Domain, SSL, Emails, Mailboxes (selected), DNS, Cloudflare, Diagnostics, S"
+        }
+      ],
+      "generation_status": "completed",
+      "actual_escalation": false,
+      "escalation_correct": true,
+      "keyword_coverage": 1.0,
+      "citation_presence": 1,
+      "passed": true,
+      "status": "completed"
+    },
+    {
+      "id": 1,
+      "question": "Where are email accounts managed?",
+      "model": "anthropic/claude-haiku-4.5",
+      "expected_answer": "Settings > Domain Manager > Mailboxes.",
+      "expected_escalation": false,
+      "confidence": 0.612535,
+      "retrieval_latency_ms": 27735.53,
+      "model_called": true,
+      "estimated_cost_inr": 0.345669,
+      "returned_model": "claude-haiku-4.5",
+      "input_tokens": 3192,
+      "output_tokens": 73,
+      "generation_latency_ms": 2236.94,
+      "stop_reason": "end_turn",
+      "answer": "Email accounts (mailboxes) at your website's own domain are created and managed in **Settings > Domain Manager > Mailboxes** [1]. \n\nYou can also access this directly through the admin menu by going to **Emails > Email Accounts**, which opens the Domain Manager on the Mailboxes tab [1].",
+      "citations": [
+        {
+          "citation_id": 1,
+          "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails » Email Accounts",
+          "chunk_id": 29,
+          "chunk_type": "article_text",
+          "excerpt": "Emails » Email Accounts Email accounts (mailboxes) at the website's own domain, such as support@example.com , are created and managed in Settings > Domain Manager > Mailboxes . The Emails > Email Accounts menu item opens that tab directly. Before starting Connect a custom domain to the website. A free directoryup.com address has no mailboxes of its own. Confirm which provider receives the domain's email. Mailboxes on the website's hosting receive new mail only when the domain's MX records point to them. Open the email accounts In the admin, open Emails . Click Email Accounts . Domain Manager opens on the Mailboxes tab, which lists the mailboxes, their storage use, and where the domain's email is delivered. Email Accounts in the Emails menu (1) opens Domain Manager on the Mailboxes tab (2). Create and manage mailboxes On the Mailboxes tab, Add a mailbox creates a new mailbox with its password and storage limit. Each mailbox in the list offers Open webmail , Set up for the settings to en"
+        }
+      ],
+      "generation_status": "completed",
+      "actual_escalation": false,
+      "escalation_correct": true,
+      "keyword_coverage": 1.0,
+      "citation_presence": 1,
+      "passed": true,
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "requirements": {
+    "project_name": "Northwind Retail Customer Portal",
+    "client_goals": [
+      "Provide customers with a customer portal",
+      "Launch a pilot within eight weeks"
+    ],
+    "functional_requirements": [
+      "Customers can view order history",
+      "Customers can download invoices",
+      "Customers can submit support questions through the portal"
+    ],
+    "non_functional_requirements": [
+      "Authentication must use the client's existing SSO"
+    ],
+    "constraints": [
+      "Mobile app is out of scope for this phase",
+      "Warehouse integration is out of scope for this phase",
+      "Client runs a custom CRM that the solution must work with",
+      "Pilot must be delivered within eight weeks"
+    ],
+    "assumptions": [
+      "Order history and invoice data will be sourced from the client's custom CRM (not explicitly confirmed)",
+      "Support questions will be routed to an existing support process or system (not specified)"
+    ],
+    "open_questions": [
+      "Which CRM objects are in scope?",
+      "Who approves production access?"
+    ],
+    "conflicting_requirements": [],
+    "budget": null,
+    "deadline": "Pilot in eight weeks (start date not specified)"
+  },
+  "feasibility": {
+    "assessments": [
+      {
+        "requirement": "Customers can view order history",
+        "status": "needs_verification",
+        "explanation": "No verified knowledge was supplied for this capability. Feasibility depends on whether the custom CRM exposes order data and which CRM objects are in scope.",
+        "citations": []
+      },
+      {
+        "requirement": "Customers can download invoices",
+        "status": "needs_verification",
+        "explanation": "No verified knowledge was supplied. Feasibility depends on CRM invoice data availability and on how invoice documents are stored and retrieved.",
+        "citations": []
+      },
+      {
+        "requirement": "Customers can submit support questions through the portal",
+        "status": "needs_verification",
+        "explanation": "No verified knowledge was supplied. The receiving support system is unspecified, so routing must be confirmed before estimating effort.",
+        "citations": []
+      },
+      {
+        "requirement": "Authentication must use the client's existing SSO",
+        "status": "needs_verification",
+        "explanation": "No verified knowledge was supplied about the client's SSO protocol or integration options. Integration with an existing SSO is commonly a configuration task, but this must be confirmed.",
+        "citations": []
+      }
+    ],
+    "technical_risks": [
+      "Custom CRM data access, structure, and API availability are unknown, which could block order history and invoice features.",
+      "Eight-week pilot timeline is tight if CRM integration or SSO integration requires custom development.",
+      "Support question routing target is unspecified, creating risk of late rework.",
+      "Production access approval process is undefined, which could delay pilot go-live."
+    ],
+    "dependencies": [
+      "Client custom CRM API or data access, including CRM object definitions.",
+      "Client existing SSO configuration and integration details.",
+      "Existing support process or system that receives portal questions.",
+      "Approval of production access.",
+      "Confirmed pilot start date."
+    ],
+    "open_questions": [
+      "Which CRM objects are in scope for order history and invoices?",
+      "Is order and invoice data sourced from the custom CRM (currently an unconfirmed assumption)?",
+      "Which support process or system will receive customer questions?",
+      "Who approves production access?",
+      "What is the pilot start date, which determines the eight-week deadline?"
+    ],
+    "overall_feasibility": "Not determinable from supplied knowledge. No functional or SSO capability was verified, so all requirements are marked needs_verification. This is not an infeasibility finding. Feasibility within eight weeks depends on confirming CRM data access, SSO integration options, and the support routing target.",
+    "knowledge_findings": [
+      {
+        "requirement": "Customers can view order history",
+        "knowledge_verified": false,
+        "knowledge": "",
+        "citations": []
+      },
+      {
+        "requirement": "Customers can download invoices",
+        "knowledge_verified": false,
+        "knowledge": "",
+        "citations": []
+      },
+      {
+        "requirement": "Customers can submit support questions through the portal",
+        "knowledge_verified": false,
+        "knowledge": "",
+        "citations": []
+      }
+    ]
+  },
+  "scope": {
+    "project_name": "Northwind Retail Customer Portal",
+    "project_objective": "Deliver a customer portal pilot within eight weeks that lets customers view order history, download invoices, and submit support questions, authenticated via the client's existing SSO and integrated with the client's custom CRM.",
+    "in_scope": [
+      {
+        "id": "IN-01",
+        "feature": "Order history viewing",
+        "description": "Authenticated customers can view their own order history. Data source depends on CRM access, which is pending verification.",
+        "implementation_type": "Integration with custom CRM (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "An authenticated customer sees only orders linked to their own account in 100% of test cases across at least 3 test accounts.",
+          "Order list loads within 3 seconds for a test account with 100 orders."
+        ],
+        "citations": []
+      },
+      {
+        "id": "IN-02",
+        "feature": "Invoice download",
+        "description": "Authenticated customers can download their own invoices. Invoice data availability and document storage method are pending verification.",
+        "implementation_type": "Integration with custom CRM document retrieval (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "Each test invoice downloads as a file whose content matches the CRM source record in 100% of sampled cases.",
+          "A customer cannot download an invoice belonging to another account (0 successful cross-account attempts in testing)."
+        ],
+        "citations": []
+      },
+      {
+        "id": "IN-03",
+        "feature": "Support question submission",
+        "description": "Authenticated customers can submit support questions through the portal. The receiving support system is unspecified and must be confirmed before routing is built.",
+        "implementation_type": "Routing to existing support process or system (target pending confirmation)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "A submitted question is delivered to the confirmed support system with customer ID and message content in 100% of test submissions.",
+          "The customer receives a submission confirmation displayed on screen after a successful submit."
+        ],
+        "citations": []
+      },
+      {
+        "id": "IN-04",
+        "feature": "SSO authentication",
+        "description": "Portal login uses the client's existing SSO for all customer access. SSO protocol and integration options are pending verification.",
+        "implementation_type": "SSO configuration/integration (pending verification)",
+        "priority": "To be confirmed by client",
+        "acceptance_criteria": [
+          "100% of pilot test users authenticate through the client's SSO; no local portal credentials are created.",
+          "Unauthenticated requests to order, invoice, and support pages are redirected to SSO login in 100% of test cases."
+        ],
+        "citations": []
+      }
+    ],
+    "out_of_scope": [
+      "Mobile app (excluded by client constraint for this phase)",
+      "Warehouse integration (excluded by client constraint for this phase)",
+      "Any functionality not listed in the client's functional requirements"
+    ],
+    "deliverables": [
+      "Pilot customer portal supporting IN-01 to IN-04",
+      "CRM integration for order and invoice data (subject to verification)",
+      "Support routing to confirmed support system",
+      "SSO integration with client's existing SSO",
+      "Pilot test results against acceptance criteria"
+    ],
+    "dependencies": [
+      "Client custom CRM API or data access, including CRM object definitions",
+      "Client existing SSO configuration and integration details",
+      "Existing support process or system that receives portal questions",
+      "Approval of production access",
+      "Confirmed pilot start date"
+    ],
+    "constraints": [
+      "Pilot must be delivered within eight weeks",
+      "Mobile app is out of scope for this phase",
+      "Warehouse integration is out of scope for this phase",
+      "Solution must work with the client's custom CRM"
+    ],
+    "assumptions": [
+      "Order history and invoice data are sourced from the client's custom CRM (not explicitly confirmed)",
+      "Support questions are routed to an existing support process or system (target not specified)"
+    ],
+    "risks": [
+      "CRM data access, structure, and API availability are unknown and could block IN-01 and IN-02",
+      "Eight-week timeline is tight if CRM or SSO integration requires custom development",
+      "Unspecified support routing target may cause late rework on IN-03",
+      "Undefined production access approval process could delay pilot go-live"
+    ],
+    "open_questions": [
+      "Which CRM objects are in scope for order history and invoices?",
+      "Is order and invoice data sourced from the custom CRM?",
+      "Which support process or system receives customer questions?",
+      "Who approves production access?",
+      "What is the pilot start date?"
+    ],
+    "deadline": "Pilot delivered within eight weeks of the confirmed start date (start date pending)",
+    "approval_status": "pending_approval"
+  },
+  "estimate": {
+    "tasks": [
+      {
+        "task_id": "T-01",
+        "feature_id": "IN-ALL",
+        "title": "Project setup and CI pipeline",
+        "description": "Create the portal repository, base application shell, and dev/test environments. Configure CI build and test pipelines.",
+        "assigned_role": "DevOps Engineer",
+        "estimated_hours": 8,
+        "dependencies": [],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-02",
+        "feature_id": "IN-ALL",
+        "title": "Resolve open questions and access dependencies",
+        "description": "Obtain answers on CRM objects, support target, production access approver, and pilot start date. Log outcomes to unblock IN-01 to IN-04.",
+        "assigned_role": "Project Lead",
+        "estimated_hours": 4,
+        "dependencies": [],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": [
+          "Client responds within an agreed window; delays here push the critical path."
+        ]
+      },
+      {
+        "task_id": "T-03",
+        "feature_id": "IN-04",
+        "title": "SSO protocol discovery and configuration",
+        "description": "Confirm the client's SSO protocol (e.g., SAML or OIDC) and obtain test-tenant configuration. Register the portal as a relying party.",
+        "assigned_role": "Integration Engineer",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-02"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": [
+          "Uncertain: SSO protocol and integration options are pending verification; estimate may change significantly."
+        ]
+      },
+      {
+        "task_id": "T-04",
+        "feature_id": "IN-04",
+        "title": "SSO login integration",
+        "description": "Implement SSO sign-in and callback handling. Map SSO identity to a portal session without creating local credentials.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-01",
+          "T-03"
+        ],
+        "priority": "TBC",
+        "complexity": "High",
+        "assumptions": [
+          "Uncertain: depends on SSO protocol and client SSO requirements."
+        ]
+      },
+      {
+        "task_id": "T-05",
+        "feature_id": "IN-04",
+        "title": "Authentication guard and session handling",
+        "description": "Redirect unauthenticated requests for order, invoice, and support pages to SSO login. Implement session expiry and logout.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-04"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-06",
+        "feature_id": "IN-01",
+        "title": "Account-scoped authorization model",
+        "description": "Map authenticated identity to the customer account ID. Enforce account scoping on all data-access paths.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-04"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": [
+          "Identity-to-CRM account mapping rules are assumed; confirm with client."
+        ]
+      },
+      {
+        "task_id": "T-07",
+        "feature_id": "IN-01",
+        "title": "CRM API discovery and object mapping",
+        "description": "Identify CRM objects and fields for orders and invoices. Document API endpoints, authentication, and rate limits.",
+        "assigned_role": "Integration Engineer",
+        "estimated_hours": 12,
+        "dependencies": [
+          "T-02"
+        ],
+        "priority": "TBC",
+        "complexity": "High",
+        "assumptions": [
+          "Uncertain: CRM API availability, structure, and access are unverified; this is the highest-risk estimate."
+        ]
+      },
+      {
+        "task_id": "T-08",
+        "feature_id": "IN-01",
+        "title": "CRM integration client",
+        "description": "Build a CRM client with authentication, retries, and error handling. Isolate CRM calls behind a service interface.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 16,
+        "dependencies": [
+          "T-07"
+        ],
+        "priority": "TBC",
+        "complexity": "High",
+        "assumptions": [
+          "Uncertain: estimate rises if CRM requires custom development or middleware."
+        ]
+      },
+      {
+        "task_id": "T-09",
+        "feature_id": "IN-01",
+        "title": "Order history data service",
+        "description": "Retrieve and map orders for the authenticated account. Return paginated results.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 10,
+        "dependencies": [
+          "T-06",
+          "T-08"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-10",
+        "feature_id": "IN-01",
+        "title": "Order history UI",
+        "description": "Build the order list page with pagination and empty/error states. Connect it to the order data service.",
+        "assigned_role": "Frontend Developer",
+        "estimated_hours": 10,
+        "dependencies": [
+          "T-05",
+          "T-09"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-11",
+        "feature_id": "IN-01",
+        "title": "Order list performance tuning",
+        "description": "Optimize retrieval and caching to meet the 3-second load target for 100 orders. Verify with load tests.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-10"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": [
+          "Uncertain: depends on CRM response times, which are unknown."
+        ]
+      },
+      {
+        "task_id": "T-12",
+        "feature_id": "IN-02",
+        "title": "Invoice data and storage method decision",
+        "description": "Confirm whether invoices are stored as CRM documents or referenced records. Define the retrieval approach.",
+        "assigned_role": "Integration Engineer",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-07"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": [
+          "Uncertain: invoice storage method is pending verification."
+        ]
+      },
+      {
+        "task_id": "T-13",
+        "feature_id": "IN-02",
+        "title": "Invoice download endpoint",
+        "description": "Implement a secure endpoint that streams invoice files after checking account ownership. Return content matching the CRM source.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 10,
+        "dependencies": [
+          "T-06",
+          "T-12"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-14",
+        "feature_id": "IN-02",
+        "title": "Invoice list and download UI",
+        "description": "Build the invoice list with download actions. Handle missing or failed documents gracefully.",
+        "assigned_role": "Frontend Developer",
+        "estimated_hours": 6,
+        "dependencies": [
+          "T-05",
+          "T-13"
+        ],
+        "priority": "TBC",
+        "complexity": "Low",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-15",
+        "feature_id": "IN-03",
+        "title": "Support target discovery",
+        "description": "Confirm the receiving support system and its intake method (API, email, or ticketing). Obtain credentials and format details.",
+        "assigned_role": "Integration Engineer",
+        "estimated_hours": 4,
+        "dependencies": [
+          "T-02"
+        ],
+        "priority": "TBC",
+        "complexity": "Low",
+        "assumptions": [
+          "Uncertain: target is unspecified; rework risk remains if it changes after build."
+        ]
+      },
+      {
+        "task_id": "T-16",
+        "feature_id": "IN-03",
+        "title": "Support question form",
+        "description": "Build the question submission form with input validation. Capture message content linked to the customer ID.",
+        "assigned_role": "Frontend Developer",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-05"
+        ],
+        "priority": "TBC",
+        "complexity": "Low",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-17",
+        "feature_id": "IN-03",
+        "title": "Support routing integration",
+        "description": "Send submissions with customer ID and message to the confirmed support system. Add retry and failure logging.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 12,
+        "dependencies": [
+          "T-06",
+          "T-15",
+          "T-16"
+        ],
+        "priority": "TBC",
+        "complexity": "Medium",
+        "assumptions": [
+          "Uncertain: estimate depends on the support system's API maturity."
+        ]
+      },
+      {
+        "task_id": "T-18",
+        "feature_id": "IN-03",
+        "title": "Submission confirmation display",
+        "description": "Show an on-screen confirmation after successful submission. Display a clear error message on failure.",
+        "assigned_role": "Frontend Developer",
+        "estimated_hours": 3,
+        "dependencies": [
+          "T-17"
+        ],
+        "priority": "TBC",
+        "complexity": "Low",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-19",
+        "feature_id": "IN-ALL",
+        "title": "Automated test suite",
+        "description": "Write unit and integration tests for SSO, CRM, order, invoice, and support flows. Integrate tests into CI.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 12,
+        "dependencies": [
+          "T-09",
+          "T-13",
+          "T-17"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-20",
+        "feature_id": "IN-01",
+        "title": "Cross-account security testing",
+        "description": "Test order and invoice access across at least 3 accounts, including attempted cross-account downloads. Record results against acceptance criteria.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-09",
+          "T-13"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-21",
+        "feature_id": "IN-04",
+        "title": "SSO and redirect test execution",
+        "description": "Verify SSO-only login and redirects for all protected pages. Confirm no local credentials are created.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 4,
+        "dependencies": [
+          "T-05"
+        ],
+        "priority": "High",
+        "complexity": "Low",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-22",
+        "feature_id": "IN-ALL",
+        "title": "Pilot acceptance testing and results report",
+        "description": "Execute pilot acceptance tests for IN-01 to IN-04 and document results. Share the report with the client.",
+        "assigned_role": "QA Engineer",
+        "estimated_hours": 10,
+        "dependencies": [
+          "T-10",
+          "T-11",
+          "T-14",
+          "T-18",
+          "T-19",
+          "T-20",
+          "T-21"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-23",
+        "feature_id": "IN-ALL",
+        "title": "Production deployment and access setup",
+        "description": "Deploy the portal to production and configure SSO, CRM, and support connections. Complete the production access approval process.",
+        "assigned_role": "DevOps Engineer",
+        "estimated_hours": 8,
+        "dependencies": [
+          "T-22",
+          "T-02"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Uncertain: production access approval process is undefined and may add elapsed time not captured here."
+        ]
+      },
+      {
+        "task_id": "T-24",
+        "feature_id": "IN-ALL",
+        "title": "Pilot user onboarding and handover",
+        "description": "Provide pilot user onboarding and a brief operations handover. Document support procedures for the pilot.",
+        "assigned_role": "Project Lead",
+        "estimated_hours": 4,
+        "dependencies": [
+          "T-23"
+        ],
+        "priority": "Medium",
+        "complexity": "Low",
+        "assumptions": []
+      },
+      {
+        "task_id": "T-25",
+        "feature_id": "IN-ALL",
+        "title": "Pilot go-live support and defect buffer",
+        "description": "Support the pilot launch and fix defects found in the first week. Covers unplanned rework from pilot feedback.",
+        "assigned_role": "Backend Developer",
+        "estimated_hours": 12,
+        "dependencies": [
+          "T-24"
+        ],
+        "priority": "High",
+        "complexity": "Medium",
+        "assumptions": [
+          "Uncertain: buffer size depends on pilot defect rate."
+        ]
+      }
+    ],
+    "estimation_assumptions": [
+      "Estimates cover only IN-01 to IN-04 and their deliverables.",
+      "Estimates assume CRM and SSO offer standard APIs or protocols; custom development is not included.",
+      "Estimates assume a single development team and existing test accounts in the client's non-production environment.",
+      "Feature priorities are TBC pending client confirmation.",
+      "Hours are effort estimates, not calendar durations or delivery dates."
+    ],
+    "estimation_risks": [
+      "CRM API access, structure, and availability are unverified and may change T-07, T-08, T-09, T-12, and T-13 substantially.",
+      "SSO protocol and integration options are unknown and may affect T-03 to T-06.",
+      "The unspecified support target may cause rework in T-15 and T-17.",
+      "Production access approval process is undefined and may delay T-23 and the pilot go-live.",
+      "The eight-week timeline may be insufficient if CRM or SSO requires custom development.",
+      "Pilot start date is unconfirmed, so no schedule can be committed."
+    ],
+    "total_estimated_hours": 209,
+    "buffer_percentage": 20,
+    "buffer_hours": 41.8,
+    "total_hours_with_buffer": 250.8,
+    "approval_status": "pending_approval"
+  },
+  "proposal": {
+    "proposal_title": "Northwind Retail Customer Portal: Pilot Proposal",
+    "executive_summary": "This proposal outlines a pilot customer portal that lets authenticated customers view order history, download invoices, and submit support questions, using the client's existing SSO and custom CRM. Delivery is planned within eight weeks of a confirmed start date, which remains pending, and several dependencies must be resolved before the schedule can be committed.",
+    "project_objectives": [
+      "Deliver a customer portal pilot within eight weeks of the confirmed start date.",
+      "Enable customers to view order history and download invoices from the custom CRM.",
+      "Enable customers to submit support questions to a confirmed support process or system.",
+      "Authenticate all portal access through the client's existing SSO."
+    ],
+    "proposed_solution": "A web-based pilot portal with an SSO-based login, a CRM integration layer that isolates CRM calls behind a service interface, account-scoped data access, and a support routing integration. The solution contains no local credentials and no mobile or warehouse components.",
+    "scope_of_work": [
+      "IN-01 Order history viewing: authenticated customers see only their own orders; list loads within 3 seconds for 100 orders (source: CRM, pending verification).",
+      "IN-02 Invoice download: authenticated customers download only their own invoices; file content matches the CRM source record (storage method pending verification).",
+      "IN-03 Support question submission: customers submit questions with customer ID and message; on-screen confirmation is shown (receiving system pending confirmation).",
+      "IN-04 SSO authentication: all access uses the client's SSO; unauthenticated requests to protected pages redirect to SSO login."
+    ],
+    "excluded_features": [
+      "Mobile app (excluded by client constraint for this phase).",
+      "Warehouse integration (excluded by client constraint for this phase).",
+      "Any functionality not listed in the client's functional requirements."
+    ],
+    "deliverables": [
+      "Pilot customer portal supporting IN-01 to IN-04.",
+      "CRM integration for order and invoice data (subject to verification).",
+      "Support routing to the confirmed support system.",
+      "SSO integration with the client's existing SSO.",
+      "Pilot test results against acceptance criteria."
+    ],
+    "implementation_phases": [
+      "Phase 1 \u2013 Mobilization and discovery (approx. 40 effort hours): environment setup, resolve open questions, SSO protocol discovery, CRM API and object mapping, invoice storage decision, support target confirmation.",
+      "Phase 2 \u2013 Authentication and access control (approx. 30 effort hours): SSO login integration, authentication guard and session handling, account-scoped authorization.",
+      "Phase 3 \u2013 Feature build (approx. 81 effort hours): CRM client, order data service and UI, performance tuning, invoice endpoint and UI, support form, routing integration, confirmation display.",
+      "Phase 4 \u2013 Testing and acceptance (approx. 34 effort hours): automated tests, cross-account security testing, SSO and redirect testing, acceptance testing and results report.",
+      "Phase 5 \u2013 Deployment and pilot launch (approx. 24 effort hours): production deployment and access setup, user onboarding and handover, go-live support and defect buffer.",
+      "Estimated total: 209 effort hours, plus a 20% contingency (41.8 hours), for 250.8 hours. Hours are effort estimates, not calendar durations or delivery dates."
+    ],
+    "dependencies": [
+      "Client CRM API or data access, including CRM object definitions.",
+      "Client SSO configuration and integration details.",
+      "Identified support process or system that receives portal questions.",
+      "Approved production access process and approver.",
+      "Confirmed pilot start date."
+    ],
+    "assumptions": [
+      "Order and invoice data are sourced from the client's custom CRM (not yet confirmed).",
+      "CRM and SSO provide standard APIs or protocols; custom development is not included.",
+      "A single development team and existing test accounts in the client's non-production environment are available.",
+      "Feature priorities are to be confirmed by the client.",
+      "Identity-to-CRM account mapping rules will be confirmed by the client."
+    ],
+    "risks": [
+      "CRM API access, structure, and availability are unverified and could block IN-01 and IN-02 or require custom middleware.",
+      "SSO protocol and integration options are unknown and could affect authentication work.",
+      "The unspecified support target may cause late rework on IN-03.",
+      "The production access approval process is undefined and could delay go-live.",
+      "The eight-week timeline may be insufficient if CRM or SSO integration requires custom development.",
+      "The pilot start date is unconfirmed, so no delivery schedule can be committed."
+    ],
+    "client_responsibilities": [
+      "Provide CRM API access, documentation, and object definitions.",
+      "Provide SSO configuration and test-tenant details.",
+      "Confirm the support system and intake method.",
+      "Name the approver for production access and begin the approval process.",
+      "Confirm the pilot start date and feature priorities.",
+      "Provide test accounts in the non-production environment.",
+      "Respond to open questions within an agreed timeframe."
+    ],
+    "open_questions": [
+      "Which CRM objects are in scope for order history and invoices?",
+      "Is order and invoice data sourced from the custom CRM?",
+      "Which support process or system receives customer questions?",
+      "Who approves production access?",
+      "What is the pilot start date?"
+    ],
+    "next_steps": [
+      "Client confirms answers to the open questions and the pilot start date.",
+      "Team completes SSO and CRM discovery to validate the timeline and effort estimates.",
+      "Proposal is reviewed and approved by the client (current status: pending approval).",
+      "Schedule is re-baselined once the start date and dependencies are confirmed."
+    ],
+    "citations": [
+      "Source: Northwind Retail Customer Portal project scope (project_name, in_scope, out_of_scope, dependencies, risks, open_questions).",
+      "Source: Developer estimates (tasks T-01 to T-25, estimation_assumptions, estimation_risks, total_estimated_hours 209, buffer 20%).",
+      "No in-scope item citations were supplied in the source scope; IN-01 to IN-04 citations are empty."
+    ],
+    "total_estimated_hours": 209,
+    "total_hours_with_buffer": 250.8,
+    "approval_status": "pending_approval"
+  },
+  "approval_status": "pending_approval"
+}

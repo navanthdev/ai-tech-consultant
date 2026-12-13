@@ -1,0 +1,121 @@
+[
+    {
+        "question_id": 1,
+        "relevant_chunk_ids": [
+            29
+        ]
+    },
+    {
+        "question_id": 2,
+        "relevant_chunk_ids": [
+            29,
+            31
+        ]
+    },
+    {
+        "question_id": 3,
+        "relevant_chunk_ids": [
+            29,
+            32
+        ]
+    },
+    {
+        "question_id": 4,
+        "relevant_chunk_ids": [
+            72
+        ]
+    },
+    {
+        "question_id": 5,
+        "relevant_chunk_ids": [
+            72
+        ]
+    },
+    {
+        "question_id": 6,
+        "relevant_chunk_ids": [
+            73
+        ]
+    },
+    {
+        "question_id": 7,
+        "relevant_chunk_ids": [
+            73
+        ]
+    },
+    {
+        "question_id": 8,
+        "relevant_chunk_ids": [
+            73
+        ]
+    },
+    {
+        "question_id": 9,
+        "relevant_chunk_ids": [
+            74
+        ]
+    },
+    {
+        "question_id": 10,
+        "relevant_chunk_ids": [
+            74
+        ]
+    },
+    {
+        "question_id": 11,
+        "relevant_chunk_ids": [
+            75,
+            78
+        ]
+    },
+    {
+        "question_id": 12,
+        "relevant_chunk_ids": [
+            75
+        ]
+    },
+    {
+        "question_id": 13,
+        "relevant_chunk_ids": [
+            75
+        ]
+    },
+    {
+        "question_id": 14,
+        "relevant_chunk_ids": [
+            75
+        ]
+    },
+    {
+        "question_id": 15,
+        "relevant_chunk_ids": [
+            76,
+            80,
+            85
+        ]
+    },
+    {
+        "question_id": 16,
+        "relevant_chunk_ids": [
+            76,
+            86
+        ]
+    },
+    {
+        "question_id": 17,
+        "relevant_chunk_ids": [
+            76,
+            79,
+            83
+        ]
+    },
+    {
+        "question_id": 18,
+        "relevant_chunk_ids": [
+            75,
+            77,
+            78,
+            82
+        ]
+    }
+]

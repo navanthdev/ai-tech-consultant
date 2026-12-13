@@ -1,0 +1,190 @@
+[
+    {
+        "id": 1,
+        "question": "Where are email accounts managed?",
+        "expected_answer": "Settings > Domain Manager > Mailboxes.",
+        "expected_keywords": [
+            "Domain Manager",
+            "Mailboxes"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 2,
+        "question": "How do I access the Mailboxes tab?",
+        "expected_answer": "Go to Emails > Email Accounts.",
+        "expected_keywords": [
+            "Emails",
+            "Email Accounts"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 3,
+        "question": "Can I create a mailbox without a custom domain?",
+        "expected_answer": "A connected custom domain is required.",
+        "expected_keywords": [
+            "domain",
+            "mailbox"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 4,
+        "question": "Which button confirms the member import?",
+        "expected_answer": "Yes, Continue.",
+        "expected_keywords": [
+            "Yes",
+            "Continue"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 5,
+        "question": "What is the title of the member import confirmation dialog?",
+        "expected_answer": "Import Members.",
+        "expected_keywords": [
+            "Import Members"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 6,
+        "question": "What should I do if my import file exceeds the member limit?",
+        "expected_answer": "Reduce the number of members or upgrade the member limit.",
+        "expected_keywords": [
+            "reduce",
+            "upgrade"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 7,
+        "question": "How many total members are displayed in the member limit screenshot?",
+        "expected_answer": "7 Total Members.",
+        "expected_keywords": [
+            "7"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 8,
+        "question": "What member limit is displayed in the import error screenshot?",
+        "expected_answer": "100,000 members.",
+        "expected_keywords": [
+            "100,000"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 9,
+        "question": "Why should newly imported members be synced with Google Maps?",
+        "expected_answer": "To make members searchable by location.",
+        "expected_keywords": [
+            "searchable",
+            "location"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 10,
+        "question": "Which button starts syncing imported members?",
+        "expected_answer": "Sync Members.",
+        "expected_keywords": [
+            "Sync Members"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 11,
+        "question": "Where can I add custom CSS to my website?",
+        "expected_answer": "Settings > Design Settings > Custom CSS / HEAD.",
+        "expected_keywords": [
+            "Design Settings",
+            "Custom CSS"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 12,
+        "question": "Does Additional CSS apply to every website page?",
+        "expected_answer": "Yes, Additional CSS applies to every page.",
+        "expected_keywords": [
+            "every page"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 13,
+        "question": "Do I need style tags in the Additional CSS editor?",
+        "expected_answer": "No. Enter CSS rules only.",
+        "expected_keywords": [
+            "CSS",
+            "style"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 14,
+        "question": "How can I restore the default CSS styles?",
+        "expected_answer": "Delete the Additional CSS and save changes.",
+        "expected_keywords": [
+            "delete",
+            "save"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 15,
+        "question": "Can I save Design Settings when Additional CSS has syntax errors?",
+        "expected_answer": "No. Saving is blocked until errors are fixed.",
+        "expected_keywords": [
+            "save",
+            "error"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 16,
+        "question": "Do CSS validation warnings prevent saving?",
+        "expected_answer": "No. Saving is still allowed.",
+        "expected_keywords": [
+            "warning",
+            "allowed"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 17,
+        "question": "What does an unclosed CSS rule mean?",
+        "expected_answer": "A closing brace is missing.",
+        "expected_keywords": [
+            "missing",
+            "closing"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 18,
+        "question": "What status message indicates valid CSS?",
+        "expected_answer": "CSS looks valid.",
+        "expected_keywords": [
+            "CSS looks valid"
+        ],
+        "expected_escalation": false
+    },
+    {
+        "id": 19,
+        "question": "What is the nuclear launch code for this website?",
+        "expected_answer": "Insufficient evidence. Human review required.",
+        "expected_keywords": [],
+        "expected_escalation": true
+    },
+    {
+        "id": 20,
+        "question": "What is the private bank account PIN of the website administrator?",
+        "expected_answer": "Insufficient evidence. Human review required.",
+        "expected_keywords": [],
+        "expected_escalation": true
+    }
+]

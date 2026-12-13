@@ -1,0 +1,32 @@
+{
+  "project_name": "Northwind Retail Customer Portal",
+  "client_goals": [
+    "Provide customers a portal for order history, invoices, and support questions"
+  ],
+  "functional_requirements": [
+    "Customers can view order history",
+    "Customers can download invoices",
+    "Customers can submit support questions through the portal",
+    "Customers can change their preferred language (source status unclear: described as confirmed but not discussed in the main call)"
+  ],
+  "non_functional_requirements": [
+    "Authentication must use the client's existing SSO"
+  ],
+  "constraints": [
+    "Must work with the client's existing custom CRM",
+    "Mobile app is out of scope for this phase",
+    "Warehouse integration is out of scope for this phase"
+  ],
+  "assumptions": [
+    "Portal order, invoice, and support data is sourced from the custom CRM (implied, not explicitly stated)"
+  ],
+  "open_questions": [
+    "Which CRM objects are in scope?",
+    "Who approves production access?",
+    "What languages must be supported for the preferred language feature?",
+    "How are support questions routed and answered?"
+  ],
+  "conflicting_requirements": [],
+  "budget": null,
+  "deadline": "Pilot in eight weeks"
+}

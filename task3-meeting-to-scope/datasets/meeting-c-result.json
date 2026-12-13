@@ -1,0 +1,77 @@
+{
+  "project_name": "Northwind Retail Customer Portal",
+  "meeting_summary": "The client confirmed SSO (IN-04) and invoice download (IN-02) stay in the pilot. They removed the in-portal support form (IN-03) in favor of email support for phase one. They requested CSV export of orders, which was previously out of scope and is not yet approved. CRM write-back is undecided, and read-only customer lookup is acceptable for the pilot.",
+  "new_requirements": [
+    "None confirmed. CSV order export is a requested addition, not an approved requirement (see out_of_scope_requests)."
+  ],
+  "changed_requirements": [
+    {
+      "feature_id": "IN-01",
+      "previous_requirement": "Authenticated customers can view their own order history via custom CRM integration (CRM access pending verification).",
+      "requested_change": "Limit CRM access to read-only customer lookup for the pilot.",
+      "reason": "CRM write-back is undecided, and read-only lookup is acceptable to the client for the pilot.",
+      "impact": "Reduces integration scope and risk. No write-back logic is required. CRM read access must still be verified."
+    },
+    {
+      "feature_id": "IN-02",
+      "previous_requirement": "Authenticated customers can download their own invoices via CRM document retrieval (data availability and storage pending verification).",
+      "requested_change": "Limit CRM access to read-only retrieval for the pilot.",
+      "reason": "CRM write-back is undecided, and read-only lookup is acceptable to the client for the pilot.",
+      "impact": "Reduces integration scope. Document retrieval still depends on CRM verification, so timeline risk remains."
+    }
+  ],
+  "removed_requirements": [
+    {
+      "feature_id": "IN-03",
+      "requirement": "Support question submission through an in-portal form, routed to a confirmed support system.",
+      "reason": "Client dropped the in-portal support form; email support is sufficient for phase one."
+    }
+  ],
+  "out_of_scope_requests": [
+    {
+      "request": "Export orders as CSV.",
+      "reason": "Not in original scope. Falls under 'Any functionality not listed in the client's functional requirements'. Requested in the meeting but not confirmed.",
+      "recommended_action": "Treat as a formal change request. Estimate effort and timeline impact, then have the client approve or defer before adding to scope."
+    },
+    {
+      "request": "CRM write-back.",
+      "reason": "Client has not decided. It is not in the original scope and would expand CRM integration.",
+      "recommended_action": "Exclude from pilot scope until the client decides. Document as deferred."
+    }
+  ],
+  "unchanged_requirements": [
+    "IN-01 order history viewing: feature and acceptance criteria unchanged (except the read-only CRM access clarification above).",
+    "IN-02 invoice download: feature and acceptance criteria unchanged; confirmed in pilot (except the read-only clarification above).",
+    "IN-04 SSO authentication: confirmed in pilot; feature and acceptance criteria unchanged.",
+    "Out-of-scope items: mobile app and warehouse integration remain excluded."
+  ],
+  "timeline_impact": "Removing IN-03 reduces scope and may shorten the timeline. Adding CSV export and any CRM write-back would extend the eight-week window. Pilot start date remains unconfirmed.",
+  "effort_impact": "Removing the support form and limiting CRM access to read-only reduces effort. CSV export adds a moderate, unestimated effort, including field definition, file generation, and testing. CRM verification effort is unchanged.",
+  "new_dependencies": [
+    "Email support mailbox or process owner and address, to be confirmed by the client.",
+    "CSV field specification for order export, if CSV is approved."
+  ],
+  "risks": [
+    "CRM read access and data structure are still unverified and could block IN-01 and IN-02.",
+    "Email support may lack tracking or confirmation, so the portal would not confirm delivery of questions.",
+    "CSV export, if approved, could add scope pressure on the eight-week timeline.",
+    "The read-only lookup scope may not meet client expectations if it is interpreted differently than intended."
+  ],
+  "open_questions": [
+    "Is CSV export approved for the pilot, and if so, which order fields are required?",
+    "What does 'read-only customer lookup' include, and is it customer-facing or internal?",
+    "Which email address and team will receive support requests?",
+    "When will the client decide on CRM write-back?",
+    "Which CRM objects are in scope for orders and invoices?",
+    "Who approves production access, and what is the pilot start date?"
+  ],
+  "recommended_scope_updates": [
+    "Remove IN-03 and its deliverable (support routing to a confirmed system). Replace it with an email support reference outside the portal.",
+    "Update IN-01 and IN-02 to specify read-only CRM access for the pilot.",
+    "Add CSV export as a pending change request. Do not add it to in-scope items until approved and estimated.",
+    "Record CRM write-back as deferred and out of pilot scope.",
+    "Update dependencies to remove the support system dependency and add the email support owner.",
+    "Confirm IN-02 and IN-04 as in-scope pilot items and update their priority from 'to be confirmed'."
+  ],
+  "approval_status": "pending_approval"
+}

@@ -1,0 +1,7 @@
+Discovery call — Harbor Clinic
+
+Client wants appointment reminders by email and a simple staff view of today's schedule.
+They asked about patient chat. Clinical data must stay in their current records system.
+Constraint: no storing diagnosis text in the new app.
+Timeline they mentioned: first clinic live next quarter.
+Open: reminder lead time, and whether SMS is required or email is enough.

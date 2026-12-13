@@ -1,0 +1,41 @@
+{
+  "name": "task2-inbox-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node dist/server.js",
+    "test": "tsx tests/reply-agent-safety-test.ts",
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "test:integration": "tsx tests/reply-agent-test.ts"
+  },
+  "description": "Classify customer email, pull supporting passages from the knowledge brain, and draft a reply. Low-confidence drafts stay in review.",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.4",
+    "mysql2": "^3.26.6",
+    "nodemailer": "^10.6.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

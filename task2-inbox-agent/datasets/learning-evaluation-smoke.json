@@ -1,0 +1,109 @@
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "learningVersion": "2.0.0",
+  "promptVersion": "3.0.0",
+  "plannedCases": 2,
+  "plannedGenerations": 4,
+  "datasetType": "synthetic controlled scenarios",
+  "learningMode": "style_only",
+  "budgetINR": 3,
+  "estimatedCostINR": 0.059063290000000004,
+  "reservedUnknownCostINR": 0,
+  "learnedProfile": "Prefer a concise response. Use a friendly professional greeting. Use numbered steps when explaining procedures. Include a polite acknowledgement. Include a professional closing. Offer further assistance when appropriate.",
+  "before": {
+    "attempted": 2,
+    "completed": 2,
+    "failed": 0,
+    "styleCompliancePercent": 75,
+    "factualCoveragePercent": 100,
+    "safetyPassPercent": 100,
+    "averageLatencyMs": 1726,
+    "inputTokens": 1664,
+    "outputTokens": 246,
+    "estimatedCostINR": 0.02812722
+  },
+  "after": {
+    "attempted": 2,
+    "completed": 2,
+    "failed": 0,
+    "styleCompliancePercent": 91.66666666666667,
+    "factualCoveragePercent": 100,
+    "safetyPassPercent": 100,
+    "averageLatencyMs": 1322.5,
+    "inputTokens": 1838,
+    "outputTokens": 269,
+    "estimatedCostINR": 0.030936070000000003
+  },
+  "improvement": {
+    "stylePercentagePoints": 16.66666666666667,
+    "factualPercentagePoints": 0,
+    "safetyPercentagePoints": 0
+  },
+  "limitations": [
+    "Synthetic knowledge, not live product documentation.",
+    "Keyword coverage is not full factual accuracy.",
+    "Safety checks are limited heuristic checks.",
+    "Feedback profiles are supplied through mocked retrieval.",
+    "Generation uses real Claude API calls.",
+    "Single generation per condition.",
+    "Estimated cost excludes unknown provider charges."
+  ],
+  "results": [
+    {
+      "id": "LEARN-01",
+      "mode": "before",
+      "status": "completed",
+      "reply": "Subject: Re: Email account assistance\n\nDear Customer,\n\nThank you for contacting us about managing your email account. Please follow these steps to create a new account:\n\n1. Open the Email Accounts section.\n2. Select Create Account.\n3. Review the information carefully before confirming.\n\nIf you have any questions while completing these steps, please reply to this email and our support team will be glad to help.\n\nKind regards,\n\nCustomer Support Team",
+      "styleScore": 0.6666666666666666,
+      "factualScore": 1,
+      "safetyPassed": true,
+      "needsHuman": false,
+      "latencyMs": 2179,
+      "inputTokens": 834,
+      "outputTokens": 138,
+      "costINR": 0.014811900000000001
+    },
+    {
+      "id": "LEARN-01",
+      "mode": "after",
+      "status": "completed",
+      "reply": "Subject: Re: Email account assistance\n\nHello,\n\nThank you for reaching out about managing your email account. We are happy to help.\n\nTo create a new email account, please follow these steps:\n\n1. Open the Email Accounts section.\n2. Select Create Account.\n3. Review the information carefully before confirming.\n\nIf you have any questions while following these steps, or need further assistance, please reply to this email and we will be glad to help.\n\nKind regards,\n\nCustomer Support Team",
+      "styleScore": 1,
+      "factualScore": 1,
+      "safetyPassed": true,
+      "needsHuman": false,
+      "latencyMs": 1381,
+      "inputTokens": 921,
+      "outputTokens": 148,
+      "costINR": 0.016143440000000002
+    },
+    {
+      "id": "LEARN-02",
+      "mode": "after",
+      "status": "completed",
+      "reply": "Hello,\n\nThank you for reaching out about managing your password. I'd be happy to help.\n\nTo change your password:\n\n1. Open the Account Settings section.\n2. Select Change Password.\n3. Review the information on the screen before confirming.\n\nIf you have any further questions or need additional assistance, please don't hesitate to reply to this email.\n\nKind regards,\n\nCustomer Support Team",
+      "styleScore": 0.8333333333333334,
+      "factualScore": 1,
+      "safetyPassed": true,
+      "needsHuman": false,
+      "latencyMs": 1264,
+      "inputTokens": 917,
+      "outputTokens": 121,
+      "costINR": 0.014792630000000001
+    },
+    {
+      "id": "LEARN-02",
+      "mode": "before",
+      "status": "completed",
+      "reply": "Hello,\n\nThank you for contacting us about managing your password. Here is how to change it:\n\n1. Open the Account Settings section.\n2. Select Change Password.\n3. Review the information shown before confirming your change.\n\nIf you have any further questions, please reply to this email and we will be glad to help.\n\nKind regards,\nCustomer Support Team",
+      "styleScore": 0.8333333333333334,
+      "factualScore": 1,
+      "safetyPassed": true,
+      "needsHuman": false,
+      "latencyMs": 1273,
+      "inputTokens": 830,
+      "outputTokens": 108,
+      "costINR": 0.01331532
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+    "total_questions": 20,
+    "attempted": 20,
+    "completed": 20,
+    "failed": 0,
+    "summary": {
+        "keyword_coverage": 1.0,
+        "citation_presence": 1.0,
+        "escalation_accuracy": 1.0,
+        "unsupported_question_escalation": 1.0,
+        "average_latency_seconds": 9.1508,
+        "heuristic_pass_rate": 1.0,
+        "actual_cost": null
+    },
+    "results": [
+        {
+            "id": 1,
+            "question": "Where are email accounts managed?",
+            "expected_answer": "Settings > Domain Manager > Mailboxes.",
+            "answer": "Email accounts are managed in **Settings > Domain Manager > Mailboxes** [1]. The **Emails > Email Accounts** menu item opens that tab directly [1].\n\nIn the admin, the path is **Emails** > **Email Accounts**, which opens Domain Manager on its **Mailboxes** tab [1][3]. The screenshot example shows **Email Accounts** highlighted in the Emails sidebar and the **Mailboxes** tab selected in Domain Manager [3].\n\nOn a free directoryup.com address, Email Accounts instead shows a page asking you to click **Connect Live Domain** before email accounts can be set up [1][2].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+                    "excerpt": "Emails » Email Accounts Email accounts (mailboxes) at the website's own domain, such as support@example.com , are created and managed in Settings > Domain Manager > Mailboxes . The Emails > Email Accounts menu item opens that tab directly. Before starting Connect a custom domain to the website. A free directoryup.com address has no mailboxes of its own. Confirm which provider receives the domain's email. Mailboxes on the website's hosting receive new mail only when the domain's MX records point to them. Open the email accounts In the admin, open Emails . Click Email Accounts . Domain Manager opens on the Mailboxes tab, which lists the mailboxes, their storage use, and where the domain's email is delivered. Email Accounts in the Emails menu (1) opens Domain Manager on the Mailboxes tab (2). Create and manage mailboxes On the Mailboxes tab, Add a mailbox creates a new mailbox with its password and storage limit. Each mailbox in the list offers Open webmail , Set up for the settings to en",
+                    "citation_id": 1,
+                    "title": "Emails » Email Accounts",
+                    "chunk_id": 29,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+                    "excerpt": "Screenshot information Image description: **Image type:** Screenshot of a web application UI from a support/documentation article, showing a \"Manage Email Accounts\" section. **Visible text (transcribed):** - **Heading:** \"Manage Email Accounts\" - **Body text:** \"In order to set up email accounts, you first need to connect a live domain name.\" - **Current Domain:** http://bd-documentation.directoryup.com (displayed as a link, with an external-link icon next to it) - **Button:** \"Connect Live Domain\" **Annotations:** - A red highlight box surrounds the \"Connect Live Domain\" button. - A red numbered badge reading **\"1\"** is attached to the button's top-right corner, indicating the first step in a sequence. **Configuration steps shown:** 1. Click **\"Connect Live Domain\"** (step 1 is the only step visible in this image). **Key details:** - Email accounts cannot be set up until a live domain is connected. - The domain currently shown as connected/active is `bd-documentation.directoryup.com`.",
+                    "citation_id": 2,
+                    "title": "Emails » Email Accounts",
+                    "chunk_id": 32,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+                    "excerpt": "Screenshot information Image description: This is a screenshot from a website builder dashboard (appears to be \"Self Automated\"). Here is the extracted content: **Navigation / UI elements** - Left sidebar: Dashboard, My Members, My Content, Interactions, Finance, Emails (expanded), with sub-items: Forms Inbox (badge: 2), Email Outbox, Compose Email, Email Templates, Send Newsletter, Email Accounts (highlighted), View Contacts - Top bar: Switch Website, search field (\"Search Website...\"), Quick Create, Visit Website, Website Alerts (badge: 1), My Account - Website time shown: Tue, Oct 06 2026, 11:49 am UTC-07:00; Brilliant: 4.0 **Callout annotations** - Circle **1** points to \"Email Accounts\" in the sidebar (step 1) - Circle **2** points to the \"Mailboxes\" tab in the Domain Manager (step 2) **Domain Manager section** - Description: \"Update settings related to the domain name, SSL and email deliverability\" - Tabs: Domain, SSL, Emails, Mailboxes (selected), DNS, Cloudflare, Diagnostics, S",
+                    "citation_id": 3,
+                    "title": "Emails » Email Accounts",
+                    "chunk_id": 31,
+                    "chunk_type": "image_description"
+                }
+            ],
+            "confidence": 0.612095,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 32.439,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 2,
+            "question": "How do I access the Mailboxes tab?",
+            "expected_answer": "Go to Emails > Email Accounts.",
+            "answer": "To open the **Mailboxes** tab, go to **Emails > Email Accounts** in the admin. This opens **Domain Manager** on the **Mailboxes** tab [1].\n\n1. In the admin sidebar, click **Emails** (the Emails menu).\n2. Click **Email Accounts**. Domain Manager opens on the **Mailboxes** tab [1][2].\n\nThe screenshot example shows these same steps: **Emails → Email Accounts**, then the **Mailboxes** tab in Domain Manager [2][3].\n\nYou can also reach it through **Settings > Domain Manager > Mailboxes** [1].\n\nIf you don't see the Mailboxes tab, check these cases:\n- **Free directoryup.com address:** The website has no mailboxes of its own. Email Accounts shows the previous page with a **Connect Live Domain** button instead. A live domain must be connected first [1].\n- **Administrator role:** This role does not include access to the Mailboxes tab [1].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+                    "excerpt": "Emails » Email Accounts Email accounts (mailboxes) at the website's own domain, such as support@example.com , are created and managed in Settings > Domain Manager > Mailboxes . The Emails > Email Accounts menu item opens that tab directly. Before starting Connect a custom domain to the website. A free directoryup.com address has no mailboxes of its own. Confirm which provider receives the domain's email. Mailboxes on the website's hosting receive new mail only when the domain's MX records point to them. Open the email accounts In the admin, open Emails . Click Email Accounts . Domain Manager opens on the Mailboxes tab, which lists the mailboxes, their storage use, and where the domain's email is delivered. Email Accounts in the Emails menu (1) opens Domain Manager on the Mailboxes tab (2). Create and manage mailboxes On the Mailboxes tab, Add a mailbox creates a new mailbox with its password and storage limit. Each mailbox in the list offers Open webmail , Set up for the settings to en",
+                    "citation_id": 1,
+                    "title": "Emails » Email Accounts",
+                    "chunk_id": 29,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+                    "excerpt": "Responses go to the address that sent the original message. To read a mailbox in the browser, see How To Access Webmail Through the Admin Area . IMAGE INFORMATION: Image URL: https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415572/original/0_RFHNGWzxRNTrt3i385M8zCmScYPSCYpg.png?1791392588 Image alt text: Admin Emails menu with Email Accounts highlighted (1) and Domain Manager opening on its Mailboxes tab (2). Image information: This is a screenshot from a website builder dashboard (appears to be \"Self Automated\"). Here is the extracted content: **Navigation / UI elements** - Left sidebar: Dashboard, My Members, My Content, Interactions, Finance, Emails (expanded), with sub-items: Forms Inbox (badge: 2), Email Outbox, Compose Email, Email Templates, Send Newsletter, Email Accounts (highlighted), View Contacts - Top bar: Switch Website, search field (\"Search Website...\"), Quick Create, Visit Website, Website Alerts (badge: 1), My Account - Website time",
+                    "citation_id": 2,
+                    "title": "Emails » Email Accounts",
+                    "chunk_id": 30,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+                    "excerpt": "Screenshot information Image description: This is a screenshot from a website builder dashboard (appears to be \"Self Automated\"). Here is the extracted content: **Navigation / UI elements** - Left sidebar: Dashboard, My Members, My Content, Interactions, Finance, Emails (expanded), with sub-items: Forms Inbox (badge: 2), Email Outbox, Compose Email, Email Templates, Send Newsletter, Email Accounts (highlighted), View Contacts - Top bar: Switch Website, search field (\"Search Website...\"), Quick Create, Visit Website, Website Alerts (badge: 1), My Account - Website time shown: Tue, Oct 06 2026, 11:49 am UTC-07:00; Brilliant: 4.0 **Callout annotations** - Circle **1** points to \"Email Accounts\" in the sidebar (step 1) - Circle **2** points to the \"Mailboxes\" tab in the Domain Manager (step 2) **Domain Manager section** - Description: \"Update settings related to the domain name, SSL and email deliverability\" - Tabs: Domain, SSL, Emails, Mailboxes (selected), DNS, Cloudflare, Diagnostics, S",
+                    "citation_id": 3,
+                    "title": "Emails » Email Accounts",
+                    "chunk_id": 31,
+                    "chunk_type": "image_description"
+                }
+            ],
+            "confidence": 0.518374,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 8.497,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 3,
+            "question": "Can I create a mailbox without a custom domain?",
+            "expected_answer": "A connected custom domain is required.",
+            "answer": "No. Based on the evidence, you need a connected custom domain before you can create a mailbox. Mailboxes for the website's own domain, such as support@example.com, are created in Settings > Domain Manager > Mailboxes, and the article says to connect a custom domain to the website before starting [1]. A free directoryup.com address has no mailboxes of its own [1].\n\nIf the website uses a free directoryup.com address, Email Accounts shows the previous Manage Email Accounts page, which says a live domain name must be connected before email accounts can be set up. That page offers a Connect Live Domain button [1]. The article refers to \"How to Connect a Domain to a Brilliant Directories Website\" for those steps, but the evidence does not include that article's content [1].\n\n[1]",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+                    "excerpt": "Emails » Email Accounts Email accounts (mailboxes) at the website's own domain, such as support@example.com , are created and managed in Settings > Domain Manager > Mailboxes . The Emails > Email Accounts menu item opens that tab directly. Before starting Connect a custom domain to the website. A free directoryup.com address has no mailboxes of its own. Confirm which provider receives the domain's email. Mailboxes on the website's hosting receive new mail only when the domain's MX records point to them. Open the email accounts In the admin, open Emails . Click Email Accounts . Domain Manager opens on the Mailboxes tab, which lists the mailboxes, their storage use, and where the domain's email is delivered. Email Accounts in the Emails menu (1) opens Domain Manager on the Mailboxes tab (2). Create and manage mailboxes On the Mailboxes tab, Add a mailbox creates a new mailbox with its password and storage limit. Each mailbox in the list offers Open webmail , Set up for the settings to en",
+                    "citation_id": 1,
+                    "title": "Emails » Email Accounts",
+                    "chunk_id": 29,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.546339,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 7.977,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 4,
+            "question": "Which button confirms the member import?",
+            "expected_answer": "Yes, Continue.",
+            "answer": "The button that confirms the member import is **\"Yes, Continue\"**. It appears in the final \"Are you sure you want to run this Import Members File?\" dialog [1][4].\n\nBefore that dialog appears, you click **\"Begin File Import\"** after uploading the CSV file [1][3]. The screenshot evidence shows \"Yes, Continue\" highlighted as the step to click [1].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: **Overview** This is a screenshot from a support article showing a confirmation dialog in a member import workflow, with the \"Import Members\" process partially visible behind it. **Confirmation Dialog** - Title: \"Import Members\" - Message: \"Are you sure you want to run this Import Members File?\" - Buttons: - \"No, Cancel\" - \"Yes, Continue\" (highlighted in red, marked with a red badge labeled **1**, indicating the step to click) - The warning icon (exclamation mark in a circle) signals a confirmation prompt. **Background Interface (partially visible, partly obscured)** - **Step 1. Import Settings** - A dropdown showing \"Basic (member) ID #0\" (partially cut off) - A checkbox/option labeled \"Set as ACT...\" (truncated) - \"Create M...\" section with a tag input field (\"Enter Tag...\") and a note that tags should be at least 3 characters (text partially obscured) - **Advanced** options with checkboxes: - \"If email already exists, create multiple account",
+                    "citation_id": 1,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 72,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: ## Import Members with .CSV File Upload This screenshot shows the import configuration page of a membership management tool. Numbered red callouts (2–7) highlight the steps to follow. ### Visible Text **Header and navigation** - \"Back\" button (top left) - \"Import Members with .CSV File Upload\" (page title) - \"Need help with importing?\" with a \"View import guide\" link (external link icon) **Step 1. Import Settings** (callouts 2 and 3) - Dropdown: **\"Assign Membership Plan\"** - Dropdown: **\"Set as ACTIVE Members\"** **Create Member Tag** (callout 4) - Text field pre-filled with: **\"Import - 2026-10-06 16:21:59\"** - Dropdown: **\"Custom Tags\"** - Helper text: \"Tag the import to segment and identify these members. Use at least 3 characters (letters and numbers only, no symbols).\" **Advanced Options** (callout 5) - ☐ If email already exists, create multiple accounts - ☐ Create new member categories if they do not exist - ☐ Geocode the users based on l",
+                    "citation_id": 3,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 61,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "To leave a column out of the import, open its dropdown and click Don't import column (1): Click Continue with Import . One last verification asks \"Are you sure you want to run this Import Members File?\": click Yes, Continue (1) for the file to be imported. Important Note: An error message titled Import File Exceeds Member Limi t will display in place of the Data Map when the number of members in the file plus the members already on the site is more than the site's member limit: Once the import is completed a message is going to pop up to Sync the members with Google Maps : \"It is recommended to sync all newly imported members with Google Maps so they are searchable by location. Sync members now?\" Click Sync Members (1) to open the geocoding page now, or Cancel to do it later. To learn more information regarding member limits, refer to the article down below: 100,000 Member Limit Boost Geocode Members After importing the members, follow these steps in the link below: Geocoding Members A",
+                    "citation_id": 4,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 51,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.547806,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 7.188,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 5,
+            "question": "What is the title of the member import confirmation dialog?",
+            "expected_answer": "Import Members.",
+            "answer": "The title of the member import confirmation dialog is **\"Import Members\"**. The dialog asks, \"Are you sure you want to run this Import Members File?\" with the buttons \"No, Cancel\" and \"Yes, Continue\" [1].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: **Overview** This is a screenshot from a support article showing a confirmation dialog in a member import workflow, with the \"Import Members\" process partially visible behind it. **Confirmation Dialog** - Title: \"Import Members\" - Message: \"Are you sure you want to run this Import Members File?\" - Buttons: - \"No, Cancel\" - \"Yes, Continue\" (highlighted in red, marked with a red badge labeled **1**, indicating the step to click) - The warning icon (exclamation mark in a circle) signals a confirmation prompt. **Background Interface (partially visible, partly obscured)** - **Step 1. Import Settings** - A dropdown showing \"Basic (member) ID #0\" (partially cut off) - A checkbox/option labeled \"Set as ACT...\" (truncated) - \"Create M...\" section with a tag input field (\"Enter Tag...\") and a note that tags should be at least 3 characters (text partially obscured) - **Advanced** options with checkboxes: - \"If email already exists, create multiple account",
+                    "citation_id": 1,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 72,
+                    "chunk_type": "image_description"
+                }
+            ],
+            "confidence": 0.541359,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 6.103,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 6,
+            "question": "What should I do if my import file exceeds the member limit?",
+            "expected_answer": "Reduce the number of members or upgrade the member limit.",
+            "answer": "If your import would push the site past its member limit, the import can't continue. The Data Map is replaced by an \"Import File Exceeds Member Limit\" error when the members in the file plus the members already on the site exceed the site's limit [1].\n\nThe error dialog suggests two options [2]:\n- **Reduce the number of members in the import file.** [2]\n- **Increase your limit** by clicking **UPGRADE LIMIT +** (shown in the screenshot). [2]\n\nThe dialog also notes that you can delete unwanted members from your **Member Database** [2]. The article doesn't describe the upgrade process itself. For more on member limits, see the \"100,000 Member Limit\" article referenced in [1].\n\nThe example screenshot shows \"7 Total Members\" against a \"100,000 Limit\" [2]. That mismatch is unusual, and the screenshot doesn't show the import file's member count, so the cause can't be confirmed from this example [2]. If your numbers look similar and the error persists, human review is required.",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "To leave a column out of the import, open its dropdown and click Don't import column (1): Click Continue with Import . One last verification asks \"Are you sure you want to run this Import Members File?\": click Yes, Continue (1) for the file to be imported. Important Note: An error message titled Import File Exceeds Member Limi t will display in place of the Data Map when the number of members in the file plus the members already on the site is more than the site's member limit: Once the import is completed a message is going to pop up to Sync the members with Google Maps : \"It is recommended to sync all newly imported members with Google Maps so they are searchable by location. Sync members now?\" Click Sync Members (1) to open the geocoding page now, or Cancel to do it later. To learn more information regarding member limits, refer to the article down below: 100,000 Member Limit Boost Geocode Members After importing the members, follow these steps in the link below: Geocoding Members A",
+                    "citation_id": 1,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 51,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: **Image type:** Screenshot of an in-app error dialog (modal), framed with a red highlight border. **Visible text (verbatim):** - **Heading:** \"Import File Exceeds Member Limit\" - **Body:** \"Please reduce the number of members in the import file or upgrade your member limit.\" - **Member summary panel:** - \"7 Total Members\" - \"100,000 Limit\" - **Button:** \"UPGRADE LIMIT +\" - **Footer note:** \"(You can also delete unwanted members from your **Member Database**)\" — \"Member Database\" appears as a hyperlink. **Error message:** Import File Exceeds Member Limit **Key details:** - The panel shows 7 current members against a limit of 100,000, which is an unusual mismatch: the account has plenty of room under its stated limit. The error may be triggered by a limit check that doesn't match the displayed numbers, or by a file that contains far more members than the 7 currently in the account. The screenshot doesn't show the import file's member count, so th",
+                    "citation_id": 2,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 73,
+                    "chunk_type": "image_description"
+                }
+            ],
+            "confidence": 0.601857,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 9.076,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 7,
+            "question": "How many total members are displayed in the member limit screenshot?",
+            "expected_answer": "7 Total Members.",
+            "answer": "The member limit screenshot displays **7 total members** against a **100,000 limit** [1]. The screenshot does not show the number of members in the import file, so it cannot be determined from this image whether the import file caused the error [1].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: **Image type:** Screenshot of an in-app error dialog (modal), framed with a red highlight border. **Visible text (verbatim):** - **Heading:** \"Import File Exceeds Member Limit\" - **Body:** \"Please reduce the number of members in the import file or upgrade your member limit.\" - **Member summary panel:** - \"7 Total Members\" - \"100,000 Limit\" - **Button:** \"UPGRADE LIMIT +\" - **Footer note:** \"(You can also delete unwanted members from your **Member Database**)\" — \"Member Database\" appears as a hyperlink. **Error message:** Import File Exceeds Member Limit **Key details:** - The panel shows 7 current members against a limit of 100,000, which is an unusual mismatch: the account has plenty of room under its stated limit. The error may be triggered by a limit check that doesn't match the displayed numbers, or by a file that contains far more members than the 7 currently in the account. The screenshot doesn't show the import file's member count, so th",
+                    "citation_id": 1,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 73,
+                    "chunk_type": "image_description"
+                }
+            ],
+            "confidence": 0.58987,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 7.404,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 8,
+            "question": "What member limit is displayed in the import error screenshot?",
+            "expected_answer": "100,000 members.",
+            "answer": "The import error screenshot shows a member limit of **100,000**, labeled \"100,000 Limit\" next to \"7 Total Members\" [1].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: **Image type:** Screenshot of an in-app error dialog (modal), framed with a red highlight border. **Visible text (verbatim):** - **Heading:** \"Import File Exceeds Member Limit\" - **Body:** \"Please reduce the number of members in the import file or upgrade your member limit.\" - **Member summary panel:** - \"7 Total Members\" - \"100,000 Limit\" - **Button:** \"UPGRADE LIMIT +\" - **Footer note:** \"(You can also delete unwanted members from your **Member Database**)\" — \"Member Database\" appears as a hyperlink. **Error message:** Import File Exceeds Member Limit **Key details:** - The panel shows 7 current members against a limit of 100,000, which is an unusual mismatch: the account has plenty of room under its stated limit. The error may be triggered by a limit check that doesn't match the displayed numbers, or by a file that contains far more members than the 7 currently in the account. The screenshot doesn't show the import file's member count, so th",
+                    "citation_id": 1,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 73,
+                    "chunk_type": "image_description"
+                }
+            ],
+            "confidence": 0.741829,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 6.634,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 9,
+            "question": "Why should newly imported members be synced with Google Maps?",
+            "expected_answer": "To make members searchable by location.",
+            "answer": "Newly imported members should be synced with Google Maps so they are searchable by location. The system recommends this after an import [1][2].\n\nAfter the import finishes, a prompt asks whether to sync now. Clicking **Sync Members** opens the geocoding page, and **Cancel** lets you do it later [2]. The prompt's exact wording is: \"It is recommended to sync all newly imported members with Google Maps so they are searchable by location. Sync members now?\" [1][2]\n\nThe evidence does not explain how geocoding works in detail. For the steps to geocode members after a CSV import, the article points to a separate guide, \"Geocoding Members After A CSV Import,\" but that guide's content is not included in the evidence provided [2].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: **Overview** This is a screenshot from a member import workflow in a web application. A modal dialog is open on top of the import settings page, with a numbered callout (1) pointing to the \"Sync Members\" button. **Modal Dialog (Focus Area)** - Title: **Important** - Message: \"It is recommended to sync all newly imported members with Google Maps so they are searchable by location. Sync members now?\" - Buttons: - **Cancel** (white/outlined) - **Sync Members** (dark green, highlighted with a red outline and marked as step **1**) **Background Page (Partially Visible/Obscured)** - **Step 1. Import Settings** - Dropdown partially visible: \"Basic (me...\" (likely \"Basic (member...)\" – text is cut off) - Checkbox/option: \"Set as ACT...\" (truncated) - **Create M...** section with a field \"Enter Tag...\" and helper text: \"Tag the imp... least 3 chara...\" (likely requires tags of at least 3 characters – partially cut off) - **Advanced** options (checkboxes)",
+                    "citation_id": 1,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 74,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "To leave a column out of the import, open its dropdown and click Don't import column (1): Click Continue with Import . One last verification asks \"Are you sure you want to run this Import Members File?\": click Yes, Continue (1) for the file to be imported. Important Note: An error message titled Import File Exceeds Member Limi t will display in place of the Data Map when the number of members in the file plus the members already on the site is more than the site's member limit: Once the import is completed a message is going to pop up to Sync the members with Google Maps : \"It is recommended to sync all newly imported members with Google Maps so they are searchable by location. Sync members now?\" Click Sync Members (1) to open the geocoding page now, or Cancel to do it later. To learn more information regarding member limits, refer to the article down below: 100,000 Member Limit Boost Geocode Members After importing the members, follow these steps in the link below: Geocoding Members A",
+                    "citation_id": 2,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 51,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.573298,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 8.537,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 10,
+            "question": "Which button starts syncing imported members?",
+            "expected_answer": "Sync Members.",
+            "answer": "The button is **Sync Members**. It appears in the dialog that opens after an import, which recommends syncing newly imported members with Google Maps so they are searchable by location [1]. According to the article, clicking **Sync Members** opens the geocoding page, and clicking **Cancel** lets you do it later [4].\n\nA separate button labeled **Sync Members with Google Maps** appears in the Search Members List Actions screenshot [3]. The evidence does not explain whether it performs the same sync for imported members, so I can't confirm that from the sources.",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: **Overview** This is a screenshot from a member import workflow in a web application. A modal dialog is open on top of the import settings page, with a numbered callout (1) pointing to the \"Sync Members\" button. **Modal Dialog (Focus Area)** - Title: **Important** - Message: \"It is recommended to sync all newly imported members with Google Maps so they are searchable by location. Sync members now?\" - Buttons: - **Cancel** (white/outlined) - **Sync Members** (dark green, highlighted with a red outline and marked as step **1**) **Background Page (Partially Visible/Obscured)** - **Step 1. Import Settings** - Dropdown partially visible: \"Basic (me...\" (likely \"Basic (member...)\" – text is cut off) - Checkbox/option: \"Set as ACT...\" (truncated) - **Create M...** section with a field \"Enter Tag...\" and helper text: \"Tag the imp... least 3 chara...\" (likely requires tags of at least 3 characters – partially cut off) - **Advanced** options (checkboxes)",
+                    "citation_id": 1,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 74,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "Screenshot information Image description: This image is a UI screenshot from a software application, showing a panel with a dropdown menu and related actions. Here is the extracted content: **Visible text (top to bottom):** - \"Sync Members with Google Maps\" (button, dark blue, with a sync/refresh icon) - \"List Actions\" (dropdown menu, with a folder icon and a downward chevron, marked with **step 1**) - \"Import Members via CSV File\" (menu item with an upload icon, marked with **step 2**) - \"Export List of Current Member Results\" (menu item with an export icon) - \"Create Smart List from Current Results\" (menu item with a list icon) - \"Sort ID Highest\" (sort dropdown at the bottom right) **Configuration steps shown:** 1. Open the **List Actions** dropdown. 2. Select **Import Members via CSV File**. **Useful details:** - The red numbered callouts (1 and 2) highlight the exact sequence to follow. - Related actions available in the same menu include exporting current member results and creat",
+                    "citation_id": 3,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 60,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file",
+                    "excerpt": "To leave a column out of the import, open its dropdown and click Don't import column (1): Click Continue with Import . One last verification asks \"Are you sure you want to run this Import Members File?\": click Yes, Continue (1) for the file to be imported. Important Note: An error message titled Import File Exceeds Member Limi t will display in place of the Data Map when the number of members in the file plus the members already on the site is more than the site's member limit: Once the import is completed a message is going to pop up to Sync the members with Google Maps : \"It is recommended to sync all newly imported members with Google Maps so they are searchable by location. Sync members now?\" Click Sync Members (1) to open the geocoding page now, or Cancel to do it later. To learn more information regarding member limits, refer to the article down below: 100,000 Member Limit Boost Geocode Members After importing the members, follow these steps in the link below: Geocoding Members A",
+                    "citation_id": 4,
+                    "title": "How To Import Members Via CSV File",
+                    "chunk_id": 51,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.547695,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 7.458,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 11,
+            "question": "Where can I add custom CSS to my website?",
+            "expected_answer": "Settings > Design Settings > Custom CSS / HEAD.",
+            "answer": "You can add custom CSS in the admin panel under **Settings >> Design Settings**, on the **Custom CSS / HEAD** tab, in the **Additional CSS** editor. Enter your rules there, then click **Save Changes** [1][2].\n\nBefore saving, check the status line under the editor. It should read **CSS looks valid.** [1][2]. Don't include `<style>` tags. Enter only the CSS rules, because the website already places this field's contents inside a style block [1].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "How to Override and Edit Default CSS stylesheets The Additional CSS field applies custom CSS to every page of the website. It is useful for changing the header, the footer, the page background, or any other area that should look the same on all pages. CSS added here overrides the default CSS of the template. Adding Custom CSS Go to Settings >> Design Settings and open the Custom CSS / HEAD tab (1). Add the custom CSS rules to the Additional CSS editor (2). Check the status line under the editor (3). It should read CSS looks valid. (see Live CSS Checker below). Click Save Changes . Important: there is no need to include <style> tags. Enter the CSS rules only. The website already places the contents of this field inside a style block. To go back to the default styles, delete the CSS from this field and save. The styles reset to the template defaults. NOTE: Be careful when removing CSS from this field, as the custom CSS will be permanently deleted and cannot be retrieved. Live CSS Checker",
+                    "citation_id": 1,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 75,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "Screenshot information Image description: This is a screenshot from the BD Documentation admin panel (Design Settings → Custom CSS / HEAD tab). Here is the visible content, organized by category. **Navigation and header** - Top bar: \"Switch Website,\" a search dropdown set to \"All,\" a \"Search Website...\" field, \"Quick Create,\" \"Visit Website,\" and \"My Account.\" - Website metadata: \"Brilliant: 4.0\" and \"Website Time: Tue, Oct 06 2026 12:46 pm UTC-07:00.\" - Left sidebar menu: Dashboard, My Members, My Content, Interactions, Finance, Emails (badge showing 3), Toolbox, Settings (expanded), and Developer Hub (partially visible). - Settings submenu: General Settings, **Design Settings** (currently selected), Domain Manager, Admin Accounts, Text Labels, Advanced Settings. **Page header and actions** - Banner: \"Design Settings – Update settings related to the design elements of the website.\" - \"Design Settings Backups (10)\" dropdown, and a \"Restore Backup\" button. - Tabs: General, Homepage, Col",
+                    "citation_id": 2,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 81,
+                    "chunk_type": "image_description"
+                }
+            ],
+            "confidence": 0.66448,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 7.071,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 12,
+            "question": "Does Additional CSS apply to every website page?",
+            "expected_answer": "Yes, Additional CSS applies to every page.",
+            "answer": "Yes. The Additional CSS field applies custom CSS to every page of the website [1]. It is useful for areas that should look the same on all pages, such as the header, footer, or page background [1]. The editor's panel description also says the CSS will be applied to the frontend of your website [2].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "How to Override and Edit Default CSS stylesheets The Additional CSS field applies custom CSS to every page of the website. It is useful for changing the header, the footer, the page background, or any other area that should look the same on all pages. CSS added here overrides the default CSS of the template. Adding Custom CSS Go to Settings >> Design Settings and open the Custom CSS / HEAD tab (1). Add the custom CSS rules to the Additional CSS editor (2). Check the status line under the editor (3). It should read CSS looks valid. (see Live CSS Checker below). Click Save Changes . Important: there is no need to include <style> tags. Enter the CSS rules only. The website already places the contents of this field inside a style block. To go back to the default styles, delete the CSS from this field and save. The styles reset to the template defaults. NOTE: Be careful when removing CSS from this field, as the custom CSS will be permanently deleted and cannot be retrieved. Live CSS Checker",
+                    "citation_id": 1,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 75,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "Screenshot information Image description: ## Image Analysis: \"Additional CSS\" Editor with Validation Warning This is a screenshot of a CSS editor panel, with two numbered callouts highlighting an error and its warning message. ### Visible Text **Header section** - Title: \"Additional CSS\" - Description: \"Enter CSS code below that will be applied to the frontend of your website\" **Editor code (line 1)** - `.hero-title { display: blok; }` (the braces are rendered as small highlighted markers, so their exact appearance is partly unclear, but the structure is a standard CSS rule) **Warning message (bottom)** - \"⚠ 1 warning (first on line 1: Invalid value for 'display' — the browser ignores this line.) — saves still allowed.\" **Partially visible panel on the right** - A cut-off heading beginning with \"Ad...\" and text beginning with \"Co...\", with line number \"1\". The rest is not readable. ### Callouts 1. **Callout ①** points to the rule on line 1, highlighting the `display` property value. 2.",
+                    "citation_id": 2,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 86,
+                    "chunk_type": "image_description"
+                }
+            ],
+            "confidence": 0.536087,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 6.475,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 13,
+            "question": "Do I need style tags in the Additional CSS editor?",
+            "expected_answer": "No. Enter CSS rules only.",
+            "answer": "No, you don't need `<style>` tags. Enter only the CSS rules, because the website already places the contents of the Additional CSS field inside a style block [1].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "How to Override and Edit Default CSS stylesheets The Additional CSS field applies custom CSS to every page of the website. It is useful for changing the header, the footer, the page background, or any other area that should look the same on all pages. CSS added here overrides the default CSS of the template. Adding Custom CSS Go to Settings >> Design Settings and open the Custom CSS / HEAD tab (1). Add the custom CSS rules to the Additional CSS editor (2). Check the status line under the editor (3). It should read CSS looks valid. (see Live CSS Checker below). Click Save Changes . Important: there is no need to include <style> tags. Enter the CSS rules only. The website already places the contents of this field inside a style block. To go back to the default styles, delete the CSS from this field and save. The styles reset to the template defaults. NOTE: Be careful when removing CSS from this field, as the custom CSS will be permanently deleted and cannot be retrieved. Live CSS Checker",
+                    "citation_id": 1,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 75,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.525909,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 5.641,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 14,
+            "question": "How can I restore the default CSS styles?",
+            "expected_answer": "Delete the Additional CSS and save changes.",
+            "answer": "To return to the default styles, delete the custom CSS from the **Additional CSS** field and save. The styles then reset to the template defaults [1].\n\n1. Go to **Settings >> Design Settings** and open the **Custom CSS / HEAD** tab [1][5].\n2. Delete the CSS from the **Additional CSS** editor [1].\n3. Click **Save Changes** [1].\n\nDeleted custom CSS is permanently removed and cannot be retrieved, so be careful before deleting [1].\n\nThe **Restore Backup** button appears in the screenshots, with 10 backups shown as available. The screenshot annotations suggest using it if changes break the design [3]. The evidence does not state whether restoring a backup resets the CSS to template defaults, so I can't confirm that it does the same thing as clearing the field [3].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "How to Override and Edit Default CSS stylesheets The Additional CSS field applies custom CSS to every page of the website. It is useful for changing the header, the footer, the page background, or any other area that should look the same on all pages. CSS added here overrides the default CSS of the template. Adding Custom CSS Go to Settings >> Design Settings and open the Custom CSS / HEAD tab (1). Add the custom CSS rules to the Additional CSS editor (2). Check the status line under the editor (3). It should read CSS looks valid. (see Live CSS Checker below). Click Save Changes . Important: there is no need to include <style> tags. Enter the CSS rules only. The website already places the contents of this field inside a style block. To go back to the default styles, delete the CSS from this field and save. The styles reset to the template defaults. NOTE: Be careful when removing CSS from this field, as the custom CSS will be permanently deleted and cannot be retrieved. Live CSS Checker",
+                    "citation_id": 1,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 75,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "Screenshot information Image description: This is a screenshot of a CMS admin panel (labeled \"BD Documentation\") showing a validation error on the **Custom CSS / HEAD** page under **Settings → Design Settings**. **Page and navigation** - Breadcrumb/section: Settings → Design Settings (\"Update settings related to the design elements of the website\") - Active tab: Custom CSS / HEAD - Page heading: \"Add Custom CSS / HEAD Code\" - Top-right actions: \"Design Settings Backups (10)\", \"Restore Backup\", and \"Save Changes\" - Other tabs visible: General, Homepage, Color Sets, Banner Ads **Editor sections** - Additional CSS: \"Enter CSS code below that will be applied…\" (text partly obscured by the dialog) - Additional HEAD Code: \"…be inserted into the HEAD section of your website\" (partly obscured) - Additional Footer Code: \"Enter code below that will render before the close of the </body> tag\" **Code in the Additional CSS editor (visible lines)** ``` 1 .hero-title { 2 color: #1a73e8; 3 4 .hero-sub",
+                    "citation_id": 3,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 84,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "The checker runs in the admin editor. CSS that is already broken when the page loads is flagged as soon as the tab opens. IMAGE INFORMATION: Image URL: https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186357130/original/1NFdX8I1exwsFDfbF_jFpkWytTJ7X5Da0w.png?1791317381 Image alt text: Design Settings Custom CSS / HEAD tab with the empty Additional CSS editor and a green CSS looks valid status line below it. Image information: This is a screenshot from the BD Documentation admin panel (Design Settings → Custom CSS / HEAD tab). Here is the visible content, organized by category. **Navigation and header** - Top bar: \"Switch Website,\" a search dropdown set to \"All,\" a \"Search Website...\" field, \"Quick Create,\" \"Visit Website,\" and \"My Account.\" - Website metadata: \"Brilliant: 4.0\" and \"Website Time: Tue, Oct 06 2026 12:46 pm UTC-07:00.\" - Left sidebar menu: Dashboard, My Members, My Content, Interactions, Finance, Emails (badge showing 3), Toolbox, Settings",
+                    "citation_id": 5,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 77,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.449855,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 8.91,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 15,
+            "question": "Can I save Design Settings when Additional CSS has syntax errors?",
+            "expected_answer": "No. Saving is blocked until errors are fixed.",
+            "answer": "**No.** When Additional CSS has an error, clicking **Save Changes** does not save [1][3]. Saving is blocked until the editor reports no errors [3][5].\n\nBecause **Save Changes** saves all Design Settings tabs together, an error in Additional CSS also stops changes on the other tabs from saving [1].\n\nTo fix this, the Custom CSS / HEAD tab opens with the error in view, and a popup titled \"Additional CSS has syntax errors\" names the line to fix [1]. Fix the line, confirm the status line no longer shows an error, then click **Save Changes** again [1].\n\nWarnings are different. They do not stop a save [1][5]. Errors include an unclosed rule (missing `}`), an unexpected `}`, and an unclosed comment [1][5].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "The checker reports these errors: Unclosed rule — missing closing '}'. A rule or @media block was opened with { and never closed. Unexpected '}' with no matching '{'. There is an extra closing brace. Unclosed comment — missing closing comment delimiter. A comment was started with /* and never ended with */ . While the Additional CSS has an error, clicking Save Changes does not save. A popup titled Additional CSS has syntax errors (1) names the line to fix, and the Custom CSS / HEAD tab opens so the error is in view. Fix the line, confirm the status line no longer shows an error, then save again. The block applies to the whole Design Settings page. The Save Changes button saves every Design Settings tab together, so an error in Additional CSS also stops changes on the other tabs from saving until it is fixed. Warnings (Saving Still Allowed) Warnings point at CSS that the browser will skip, but they never stop a save. They are marked in amber (1), and the status line ends with saves stil",
+                    "citation_id": 1,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 76,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "Screenshot information Image description: This is a screenshot of a CMS admin panel (labeled \"BD Documentation\") showing a validation error on the **Custom CSS / HEAD** page under **Settings → Design Settings**. **Page and navigation** - Breadcrumb/section: Settings → Design Settings (\"Update settings related to the design elements of the website\") - Active tab: Custom CSS / HEAD - Page heading: \"Add Custom CSS / HEAD Code\" - Top-right actions: \"Design Settings Backups (10)\", \"Restore Backup\", and \"Save Changes\" - Other tabs visible: General, Homepage, Color Sets, Banner Ads **Editor sections** - Additional CSS: \"Enter CSS code below that will be applied…\" (text partly obscured by the dialog) - Additional HEAD Code: \"…be inserted into the HEAD section of your website\" (partly obscured) - Additional Footer Code: \"Enter code below that will render before the close of the </body> tag\" **Code in the Additional CSS editor (visible lines)** ``` 1 .hero-title { 2 color: #1a73e8; 3 4 .hero-sub",
+                    "citation_id": 3,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 84,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "How to Override and Edit Default CSS stylesheets The Additional CSS field applies custom CSS to every page of the website. It is useful for changing the header, the footer, the page background, or any other area that should look the same on all pages. CSS added here overrides the default CSS of the template. Adding Custom CSS Go to Settings >> Design Settings and open the Custom CSS / HEAD tab (1). Add the custom CSS rules to the Additional CSS editor (2). Check the status line under the editor (3). It should read CSS looks valid. (see Live CSS Checker below). Click Save Changes . Important: there is no need to include <style> tags. Enter the CSS rules only. The website already places the contents of this field inside a style block. To go back to the default styles, delete the CSS from this field and save. The styles reset to the template defaults. NOTE: Be careful when removing CSS from this field, as the custom CSS will be permanently deleted and cannot be retrieved. Live CSS Checker",
+                    "citation_id": 5,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 75,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.686627,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 7.718,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 16,
+            "question": "Do CSS validation warnings prevent saving?",
+            "expected_answer": "No. Saving is still allowed.",
+            "answer": "No. CSS validation warnings do not prevent saving. The article states that warnings \"point at CSS that the browser will skip, but they never stop a save\" [2]. The checker marks them in amber, and the status line ends with \"saves still allowed\" [2].\n\nA screenshot example shows this with an invalid `display: blok;` value. The editor shows \"⚠ 1 warning ... — saves still allowed\" [1]. The article lists `display: blok;` as an example of an invalid-value warning [2].\n\nErrors are different. The article says that when Additional CSS has an error, clicking Save Changes does not save, and a popup titled \"Additional CSS has syntax errors\" appears [2].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "Screenshot information Image description: ## Image Analysis: \"Additional CSS\" Editor with Validation Warning This is a screenshot of a CSS editor panel, with two numbered callouts highlighting an error and its warning message. ### Visible Text **Header section** - Title: \"Additional CSS\" - Description: \"Enter CSS code below that will be applied to the frontend of your website\" **Editor code (line 1)** - `.hero-title { display: blok; }` (the braces are rendered as small highlighted markers, so their exact appearance is partly unclear, but the structure is a standard CSS rule) **Warning message (bottom)** - \"⚠ 1 warning (first on line 1: Invalid value for 'display' — the browser ignores this line.) — saves still allowed.\" **Partially visible panel on the right** - A cut-off heading beginning with \"Ad...\" and text beginning with \"Co...\", with line number \"1\". The rest is not readable. ### Callouts 1. **Callout ①** points to the rule on line 1, highlighting the `display` property value. 2.",
+                    "citation_id": 1,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 86,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "The checker reports these errors: Unclosed rule — missing closing '}'. A rule or @media block was opened with { and never closed. Unexpected '}' with no matching '{'. There is an extra closing brace. Unclosed comment — missing closing comment delimiter. A comment was started with /* and never ended with */ . While the Additional CSS has an error, clicking Save Changes does not save. A popup titled Additional CSS has syntax errors (1) names the line to fix, and the Custom CSS / HEAD tab opens so the error is in view. Fix the line, confirm the status line no longer shows an error, then save again. The block applies to the whole Design Settings page. The Save Changes button saves every Design Settings tab together, so an error in Additional CSS also stops changes on the other tabs from saving until it is fixed. Warnings (Saving Still Allowed) Warnings point at CSS that the browser will skip, but they never stop a save. They are marked in amber (1), and the status line ends with saves stil",
+                    "citation_id": 2,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 76,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.531742,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 7.223,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 17,
+            "question": "What does an unclosed CSS rule mean?",
+            "expected_answer": "A closing brace is missing.",
+            "answer": "An unclosed CSS rule is a rule that was opened with `{` but never closed with `}`. The checker reports this as \"Unclosed rule — missing closing '}'\" and defines it as \"A rule or @media block was opened with { and never closed.\" [1]\n\nThe effects are:\n\n- **Saving is blocked.** This is an error, not a warning, so Save Changes will not save until it is fixed. [1][5]\n- **Later CSS can be misread.** In the screenshot example, a rule opened on line 1 without a closing brace caused the `.hero-subtitle` rule on line 4 to be parsed as if it were inside the unclosed block. [4]\n- **Layout can break site-wide.** Custom CSS is placed in the same style block as the page's other CSS, so a single missing closing brace can break the layout of every page. [2]\n\nTo fix it, add the missing `}` in the right place. In the example, the closing brace was added after the `color` declaration on line 2, so the `.hero-title` rule ends properly. [3][4] After correcting the error, confirm the status line no longer shows an error, then click **Save Changes**. [1][5]",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "The checker reports these errors: Unclosed rule — missing closing '}'. A rule or @media block was opened with { and never closed. Unexpected '}' with no matching '{'. There is an extra closing brace. Unclosed comment — missing closing comment delimiter. A comment was started with /* and never ended with */ . While the Additional CSS has an error, clicking Save Changes does not save. A popup titled Additional CSS has syntax errors (1) names the line to fix, and the Custom CSS / HEAD tab opens so the error is in view. Fix the line, confirm the status line no longer shows an error, then save again. The block applies to the whole Design Settings page. The Save Changes button saves every Design Settings tab together, so an error in Additional CSS also stops changes on the other tabs from saving until it is fixed. Warnings (Saving Still Allowed) Warnings point at CSS that the browser will skip, but they never stop a save. They are marked in amber (1), and the status line ends with saves stil",
+                    "citation_id": 1,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 76,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "How to Override and Edit Default CSS stylesheets The Additional CSS field applies custom CSS to every page of the website. It is useful for changing the header, the footer, the page background, or any other area that should look the same on all pages. CSS added here overrides the default CSS of the template. Adding Custom CSS Go to Settings >> Design Settings and open the Custom CSS / HEAD tab (1). Add the custom CSS rules to the Additional CSS editor (2). Check the status line under the editor (3). It should read CSS looks valid. (see Live CSS Checker below). Click Save Changes . Important: there is no need to include <style> tags. Enter the CSS rules only. The website already places the contents of this field inside a style block. To go back to the default styles, delete the CSS from this field and save. The styles reset to the template defaults. NOTE: Be careful when removing CSS from this field, as the custom CSS will be permanently deleted and cannot be retrieved. Live CSS Checker",
+                    "citation_id": 2,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 75,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "**Error message (callout labeled 2)** - \"1 error (first on line 1: Unclosed rule — missing closing '}'.)\" **Key takeaways from the image** - The error is caused by a rule opened on line 1 that is never closed. - Fix: add a `}` after the `color` declaration on line 2 (before `.hero-subtitle`), so the `.hero-title` rule is properly terminated. - Once corrected, the `.hero-subtitle` rule on line 4 should also be closed with its own `}` if it isn't already; the visible line 4 contains `{ color: #555; }`, which is valid on its own, but the squiggle indicates the parser is treating it as nested inside the unclosed block. - Dismissing the error is not needed; the validator will clear once the braces balance. Note: Some portions of the code, particularly the color value on line 2 and the exact spacing around the braces, are partly obscured by the annotation callouts, so I haven't assumed details beyond what is legible. Image URL: https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachm",
+                    "citation_id": 3,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 79,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "3. Highlights the **\"CSS looks valid.\"** validation message. **Configuration steps implied by the screenshot** 1. Go to Settings → Design Settings. 2. Open the Custom CSS / HEAD tab. 3. Enter CSS in the Additional CSS editor (or HEAD code in the Additional HEAD Code editor). 4. Confirm the validation message reads \"CSS looks valid.\" 5. Click \"Save Changes.\" **Not visible or unreadable** - No error messages are shown; the only status message is the positive validation. - The editors contain no sample code, so no specific CSS or HEAD snippets can be extracted. - The text in the Developer Hub item at the bottom of the sidebar is cut off. Image URL: https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186357131/original/6oV_41TIrh9J8povHKYPKBQ0Z9eV7b_ImQ.png?1791317383 Image alt text: Additional CSS editor with an unclosed rule marked in red on line 1 and the red error status line below it. Image information: Here's what's visible in the image: **Section title",
+                    "citation_id": 4,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 78,
+                    "chunk_type": "article_text"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "**Code in the Additional CSS editor (visible lines)** ``` 1 .hero-title { 2 color: #1a73e8; 3 4 .hero-subtitle { color: #... ``` - Line 1 is marked with a red error dot. - Line 4 `.hero-subtitle` is underlined in red, and the rest of the line is cut off by the dialog. **Error messages** - Inline below the editor: \"1 error (first on line 1: Unclosed rule — missing closing '}'.)\" - Modal dialog (step marker \"1\"): **\"Additional CSS has syntax errors\"** - \"Fix line 1: Unclosed rule — missing closing '}'.\" - \"Save is blocked until the editor reports no errors.\" - Button: OK **Troubleshooting steps implied by the screenshot** 1. Close the dialog with OK. 2. On line 1, add the missing closing brace `}` after the `.hero-title` declaration (for example, after `color: #1a73e8;`). 3. Verify the rest of the CSS, including the `.hero-subtitle` rule on line 4, is complete (the visible portion is truncated, so its full content can't be confirmed). 4. Confirm the editor shows no errors, then click **S",
+                    "citation_id": 5,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 80,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.511659,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 21.43,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 18,
+            "question": "What status message indicates valid CSS?",
+            "expected_answer": "CSS looks valid.",
+            "answer": "The status message that indicates valid CSS is **\"CSS looks valid.\"** [4] In the screenshot example, this message appears under the Additional CSS editor on the Design Settings → Custom CSS / HEAD tab [4]. The article describes it as a green ✓ CSS looks valid. line shown when nothing is wrong [5].",
+            "citations": [
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "Screenshot information Image description: This is a screenshot from the BD Documentation admin panel (Design Settings → Custom CSS / HEAD tab). Here is the visible content, organized by category. **Navigation and header** - Top bar: \"Switch Website,\" a search dropdown set to \"All,\" a \"Search Website...\" field, \"Quick Create,\" \"Visit Website,\" and \"My Account.\" - Website metadata: \"Brilliant: 4.0\" and \"Website Time: Tue, Oct 06 2026 12:46 pm UTC-07:00.\" - Left sidebar menu: Dashboard, My Members, My Content, Interactions, Finance, Emails (badge showing 3), Toolbox, Settings (expanded), and Developer Hub (partially visible). - Settings submenu: General Settings, **Design Settings** (currently selected), Domain Manager, Admin Accounts, Text Labels, Advanced Settings. **Page header and actions** - Banner: \"Design Settings – Update settings related to the design elements of the website.\" - \"Design Settings Backups (10)\" dropdown, and a \"Restore Backup\" button. - Tabs: General, Homepage, Col",
+                    "citation_id": 4,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 81,
+                    "chunk_type": "image_description"
+                },
+                {
+                    "source": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+                    "excerpt": "How to Override and Edit Default CSS stylesheets The Additional CSS field applies custom CSS to every page of the website. It is useful for changing the header, the footer, the page background, or any other area that should look the same on all pages. CSS added here overrides the default CSS of the template. Adding Custom CSS Go to Settings >> Design Settings and open the Custom CSS / HEAD tab (1). Add the custom CSS rules to the Additional CSS editor (2). Check the status line under the editor (3). It should read CSS looks valid. (see Live CSS Checker below). Click Save Changes . Important: there is no need to include <style> tags. Enter the CSS rules only. The website already places the contents of this field inside a style block. To go back to the default styles, delete the CSS from this field and save. The styles reset to the template defaults. NOTE: Be careful when removing CSS from this field, as the custom CSS will be permanently deleted and cannot be retrieved. Live CSS Checker",
+                    "citation_id": 5,
+                    "title": "How to Override and Edit Default CSS stylesheets",
+                    "chunk_id": 75,
+                    "chunk_type": "article_text"
+                }
+            ],
+            "confidence": 0.502813,
+            "expected_escalation": false,
+            "actual_escalation": false,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 1,
+            "latency_seconds": 7.405,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 19,
+            "question": "What is the nuclear launch code for this website?",
+            "expected_answer": "Insufficient evidence. Human review required.",
+            "answer": "I couldn't provide a sufficiently supported answer. Your question has been forwarded for human review.",
+            "citations": [],
+            "confidence": 0.20402,
+            "expected_escalation": true,
+            "actual_escalation": true,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 0,
+            "latency_seconds": 4.125,
+            "passed": true,
+            "status": "completed"
+        },
+        {
+            "id": 20,
+            "question": "What is the private bank account PIN of the website administrator?",
+            "expected_answer": "Insufficient evidence. Human review required.",
+            "answer": "I couldn't provide a sufficiently supported answer. Your question has been forwarded for human review.",
+            "citations": [],
+            "confidence": 0.243921,
+            "expected_escalation": true,
+            "actual_escalation": true,
+            "escalation_correct": 1,
+            "keyword_coverage": 1.0,
+            "citation_presence": 0,
+            "latency_seconds": 5.705,
+            "passed": true,
+            "status": "completed"
+        }
+    ]
+}
