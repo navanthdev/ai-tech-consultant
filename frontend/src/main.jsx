@@ -1,11 +1,32 @@
 import Proposal from './Proposal';
 import React,{useState,useEffect,useRef} from 'react';
 import {createRoot} from 'react-dom/client';
+import AIThinkingLoader from "./components/AIThinkingLoader.jsx";
 import {Brain,Mail,ClipboardList,Layers,RefreshCw,LayoutDashboard,Activity,Menu,Sun,Moon,ArrowUpRight,ArrowRight,ShieldCheck,Network,Copy} from 'lucide-react';
 import './style.css';
 async function api(service,path,body){const r=await fetch(`/api/${service}${path}`,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const raw=await r.text();let data;try{data=JSON.parse(raw)}catch{throw Error(`Invalid API response (${r.status})`)}if(!r.ok)throw Error(typeof(data.detail??data.error)==='string'?(data.detail??data.error):JSON.stringify(data.detail??data.error??data));return data;}
 function useJob(){const lock=useRef(false);const [busy,B]=useState(false),[error,E]=useState(''),[notice,N]=useState('');return {busy,error,notice,run:async(fn)=>{if(lock.current)return;lock.current=true;B(true);E('');N('');try{await fn(N)}catch(e){E(e.message)}finally{lock.current=false;B(false)}}};}
-function Status({job}){return <>{job.busy&&<div className="notice">Working… Please wait for the backend response.</div>}{job.error&&<div className="error" role="alert">{job.error}</div>}{job.notice&&<div className="notice">{job.notice}</div>}</>}
+function Status({ job, module = "general" }) {
+    return (
+      <>
+        {job.busy && (
+          <AIThinkingLoader module={module} />
+        )}
+  
+        {job.error && (
+          <div className="error" role="alert">
+            {job.error}
+          </div>
+        )}
+  
+        {job.notice && (
+          <div className="notice">
+            {job.notice}
+          </div>
+        )}
+      </>
+    );
+  }
 function Json({data}){return <pre>{JSON.stringify(data,null,2)}</pre>}
 function Field({label,children}){return <label>{label}{children}</label>}
 function Knowledge(){const [q,Q]=useState(''),[history,H]=useState([]);const job=useJob();return <><h1>Knowledge Brain</h1><p className="muted">Grounded answers from the Brilliant Directories knowledge base.</p><section><form onSubmit={e=>{e.preventDefault();const question=q.trim();if(question)job.run(async()=>{const result=await api('knowledge','/query',{question,top_k:5});H(h=>[{question,result},...h]);Q('')})}}><Field label="Your question"><textarea required value={q} onChange={e=>Q(e.target.value)} placeholder="How do I manage email accounts?"/></Field><button disabled={job.busy||!q.trim()}>Ask Knowledge Brain</button></form><Status job={job}/></section>{history.map(({question,result:r},i)=><section key={i}><h3>{question}</h3><div className="tags"><span>{r.escalate?'Human review required':'Answer generated'}</span><span>Retrieval confidence: {Number.isFinite(r.confidence)?Math.round(r.confidence*100)+'%':'Unknown'}</span></div><div className="prose">{r.answer}</div><button className="secondary" onClick={()=>job.run(async n=>{await navigator.clipboard.writeText(r.answer||'');n('Answer copied')})}><Copy size={14}/> Copy answer</button><h3>Sources ({r.citations?.length??0})</h3>{r.citations?.map((c,j)=><div className="source" key={j}><strong>{c.title||`Source ${j+1}`}</strong><p>{c.excerpt}</p>{/^https?:\/\//i.test(c.source||c.source_url||'')&&<a href={c.source||c.source_url} target="_blank" rel="noreferrer">Open source ↗</a>}</div>)}</section>)}</>}
